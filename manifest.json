@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "app_id": "com.example.minicut",
+  "app_name": "MiniCut",
+  "updated_at": "2026-12-16T00:55:00+07:00",
+  "channels": {
+    "stable": {
+      "latest_version": "1.0.0",
+      "min_supported_version": "1.0.0"
+    },
+    "beta": {
+      "latest_version": "1.0.0",
+      "min_supported_version": "1.0.0"
+    }
+  },
+  "releases": [
+    {
+      "version": "1.0.0",
+      "build_number": 1,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-16T00:55:00+07:00",
+      "notes": {
+        "en": "Initial public release of MiniCut.",
+        "vi": "Phiên bản phát hành đầu tiên của MiniCut."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "installer_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "installer_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "installer_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "installer_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "installer_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "installer_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        }
+      }
+    }
+  ]
+}
