@@ -1,0 +1,58 @@
+# Distributor release configuration for MiniCut (https://github.com/vantu03/minicut)
+app:
+  id: com.vantu.minicut
+  name: MiniCut
+  version: 1.0.0
+  publisher: Van Tu
+  entry: minicut
+  icon: share/icons/hicolor/scalable/apps/com.vantu.minicut.svg
+  cli:
+    name: minicut
+    entry: bin/minicut
+
+build:
+  provider: prebuilt
+  mode: release
+  output: build/release
+
+targets:
+  linux:
+    entry: minicut
+    cli:
+      name: minicut
+      entry: bin/minicut
+    formats: [distpkg, setup, deb, rpm, tar.zst]
+  windows:
+    entry: minicut.exe
+    cli:
+      name: minicut
+      entry: bin/minicut.exe
+    formats: [distpkg, setup, zip]
+  macos:
+    entry: minicut.app/Contents/MacOS/minicut
+    cli:
+      name: minicut
+      entry: minicut.app/Contents/Resources/cli/bin/minicut
+    formats: [distpkg, zip, dmg, pkg]
+
+updates:
+  channel: stable
+  repository: https://raw.githubusercontent.com/vantu03/minicut/main/
+  metadata_expiry_days: 90
+  root_expiry_days: 3650
+
+signing:
+  release_key: keys/release.key
+  root_key: keys/root.key
+  root_metadata: keys/root.json
+
+output:
+  dir: dist
+  repository: dist/repository
+
+publish:
+  provider: local
+  path: dist/published
+
+package:
+  zstd_level: 9

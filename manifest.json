@@ -2,8 +2,8 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T01:25:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut",
+  "updated_at": "2026-12-16T04:05:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.0",
   "channels": {
     "stable": {
       "latest_version": "1.0.0",
@@ -21,8 +21,8 @@
       "channel": "stable",
       "status": "active",
       "update_mode": "optional",
-      "published_at": "2026-12-16T01:25:00+07:00",
-      "download_page_url": "https://github.com/vantu03/minicut",
+      "published_at": "2026-12-16T04:05:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.0",
       "notes": {
         "en": "Initial public release of MiniCut.",
         "vi": "Phiên bản phát hành đầu tiên của MiniCut."
@@ -31,12 +31,12 @@
       "platforms": {
         "windows-x64": {
           "format": "distpkg",
-          "download_url": "",
-          "download_page_url": "",
-          "sha256": "",
-          "size": 0,
-          "signature": "",
-          "key_id": "",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.0/com.vantu.minicut-1.0.0-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.0/com.vantu.minicut-1.0.0-windows-x64-setup.exe",
+          "sha256": "231d02c2943f42c36432db90875b6fb51e1e9875e54decf6ca40cae9dbaaa20e",
+          "size": 52928926,
+          "signature": "3oES9m21esNFFzqFk1mwiGFKPEToc9yQyvrj4ZWeqzFlteA0Wbxo9BExJmcxwPgG5xp6G9ebydhcnZ8sz/nmDA==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
           "in_app_install": true,
           "min_os_version": "10.0.19041",
           "deltas": []
@@ -55,14 +55,14 @@
         },
         "macos-arm64": {
           "format": "distpkg",
-          "download_url": "",
-          "download_page_url": "",
-          "sha256": "",
-          "size": 0,
-          "signature": "",
-          "key_id": "",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.0/com.vantu.minicut-1.0.0-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.0/com.vantu.minicut-1.0.0-macos-arm64.dmg",
+          "sha256": "f68d678af0104d46ce5078285da25216447fe44e62ff30ff2938184d58ebcf14",
+          "size": 50016398,
+          "signature": "4F1fjtMTeTquPe8A8ZjSO5O8k0OTt/+XNywE32t1Yr32FW4sSMb1Pssl5BomelLRggAd9/jUgRn3YxGOWJRYDw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
           "in_app_install": true,
-          "min_os_version": "13.0",
+          "min_os_version": "13.3",
           "deltas": []
         },
         "macos-x64": {
@@ -79,12 +79,12 @@
         },
         "linux-x64": {
           "format": "distpkg",
-          "download_url": "",
-          "download_page_url": "",
-          "sha256": "",
-          "size": 0,
-          "signature": "",
-          "key_id": "",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.0/com.vantu.minicut-1.0.0-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.0/com.vantu.minicut-1.0.0-linux-x64-setup",
+          "sha256": "a4a7a39f8dccbefdd9e1698ca1d66433f0d9567af374f078c9239c8c80f733d7",
+          "size": 87138465,
+          "signature": "SurGezr0fbSuUN9fs1zsJZzTD8Rl6V27lIS0ZXxEb0JEqXk6MZDamnhLzZjONIPkqxIxJF1yFaANvUXGpST0CA==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
           "in_app_install": true,
           "min_os_version": "glibc-2.31",
           "deltas": []

@@ -1,65 +1,51 @@
 # MiniCut
 
-Public update manifest and release catalogue for **MiniCut**.
+**MiniCut** is a fast, modern cross-platform video editor for Windows, macOS, and Linux. Designed with a clean, distraction-free workspace and a GPU-accelerated media engine, MiniCut brings multi-track editing, vector shapes, rich typography, color grading, and visual effects together in one lightweight desktop app.
 
-## Update API Endpoint
+[Download Latest Release](https://github.com/vantu03/minicut/releases/latest) · [All Releases](https://github.com/vantu03/minicut/releases) · [Changelog](CHANGELOG.md) · [Report an Issue](https://github.com/vantu03/minicut/issues)
 
-- **Manifest JSON:**
-  https://raw.githubusercontent.com/vantu03/minicut/main/manifest.json
+---
 
-## Schema Overview
+## Highlights
 
-### Top-Level Fields
+- **Multi-Track Editing & Real-Time Preview** — Edit video, audio, image, text, sticker, shape, effect, and filter tracks with smooth GPU-accelerated playback, compound clips, and nested projects.
+- **Direct Canvas Manipulation & Keyframes** — Move, scale, rotate, mask, and animate clips right on the preview canvas with hold, linear, and cubic Bezier keyframes.
+- **Vector Shapes & Freehand Drawing** — Build editable multi-path vector graphics, Bezier contours, and freehand strokes with solid/gradient fills, customizable strokes, and animated Trim Path.
+- **Rich Text & Typography** — Style titles and subtitles with custom fonts, per-range formatting, outlines, shadows, backgrounds, and animated text presets.
+- **Effects, Filters, Transitions & Motion** — Combine visual effects, clip transitions, in/out/combo motion animations, stickers, and AI visual tools such as background and object removal.
+- **Color Grading & Audio Control** — Fine-tune color with 3D LUTs and adjustments, control clip speed, mix audio tracks, and apply voice effects.
+- **Organized Media Library** — Manage project and shared assets with folders, drag-and-drop import, instant hover/click preview, and streamlined multi-format export.
+- **Clean Themes & Multilingual UI** — Includes *Light*, *Graphite*, *Midnight*, and *Forest* themes (with system appearance sync) and 10 languages: English, Tiếng Việt, 中文, 日本語, 한국어, Français, Deutsch, Español, Português, and Русский.
 
-| Field | Type | Description |
+## Download
+
+Official builds are distributed through [GitHub Releases](https://github.com/vantu03/minicut/releases). Every installation is self-contained and requires no external runtime or developer dependencies.
+
+| Platform | Requirements | Supported Architectures |
 | --- | --- | --- |
-| `schema_version` | `int` | Manifest schema version (`1`). |
-| `app_id` | `string` | Application identifier (`com.vantu.minicut`). |
-| `app_name` | `string` | Display name (`MiniCut`). |
-| `updated_at` | `string` (ISO-8601) | Last manifest update timestamp. |
-| `channels` | `object` | Per-channel pointers (`stable`, `beta`) with `latest_version` and `min_supported_version`. |
-| `releases` | `array` | Ordered list of releases (newest first). |
+| **Windows** | Windows 10 (19041+) / Windows 11 | `x64`, `arm64` |
+| **macOS** | macOS 13.0 (Ventura) or later | Apple Silicon (`arm64`), Intel (`x64`), Universal |
+| **Linux** | glibc 2.31+ (Ubuntu 20.04+ / equivalent) | `x64`, `arm64` |
 
-### Release Entry Fields
+- **Latest Stable:** https://github.com/vantu03/minicut/releases/latest
+- **All Releases (Stable & Beta):** https://github.com/vantu03/minicut/releases
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `version` | `string` (SemVer) | Release version (e.g. `1.0.0`, `1.1.0-beta.1`). |
-| `build_number` | `int` | Strictly monotonic integer build number. |
-| `channel` | `string` | `"stable"` or `"beta"`. |
-| `status` | `string` | `"active"` (offered to clients) or `"inactive"` (hidden/yanked from update checks while keeping history). |
-| `update_mode` | `string` | `"optional"` (update available, user can defer) or `"required"` (mandatory update, blocks all app interaction until updated). |
-| `published_at` | `string` (ISO-8601) | Release publish timestamp. |
-| `notes` | `object \| string` | Localized release notes map (`en`, `vi`, …) or plain text. |
-| `notes_url` | `string` | Link to full release notes / changelog. |
-| `platforms` | `object` | Per-target package entries (`windows-x64`, `windows-arm64`, `macos-arm64`, `macos-x64`, `linux-x64`, `linux-arm64`, plus optional `android` / `ios` / `web`). |
+## Updates & Safety
 
-### Platform Package Fields
-
-| Field | Type | Description |
-| --- | --- | --- |
-| `format` | `string` | Package format (e.g. `distpkg`, `setup`, `dmg`, `appimage`, `apk`). |
-| `download_url` | `string` | Direct URL (or path relative to `manifest.json`) to the full update package. |
-| `installer_url` | `string` | Optional standalone installer or store URL for manual downloads (`in_app_install: false`). |
-| `sha256` | `string` | Lowercase 64-character SHA-256 hex digest of `download_url`. |
-| `size` | `int` | File size in bytes. |
-| `signature` | `string` | Base64 Ed25519 signature (compatible with custom `distributor` verification). |
-| `key_id` | `string` | Signing key identifier (hex SHA-256 of public key). |
-| `in_app_install` | `bool` | `true` for desktop in-app updater support; `false` for check-only/manual download targets. |
-| `min_os_version` | `string` | Minimum OS version supported by this build. |
-| `deltas` | `array` | Optional incremental patch list (`from_version`, `download_url`, `sha256`, `size`, `signature`). |
-
-## Client Evaluation Rules
-
-1. Filter `releases` where `channel` matches the app track, `status == "active"`, `version > current_version`, and `platforms[target]` has a non-empty `download_url` or `installer_url`.
-2. Select the highest eligible release as the target update. If none exists, the app is **up to date**.
-3. Determine enforcement state:
-   - **`required` (blocking — no app interaction allowed)** if:
-     - `current_version < channels[channel].min_supported_version`, **OR**
-     - target release (or platform override) has `update_mode == "required"`, **OR**
-     - any intermediate active release in `(current_version, target_version]` has `update_mode == "required"`.
-   - **`optional` (deferrable)** otherwise — show update prompt with "Update" and "Later" actions.
+- **Seamless In-App Updates** — MiniCut supports both **Stable** and **Beta** release channels directly from the app.
+- **Verified Packages** — Every update package is verified with SHA-256 checksums and Ed25519 digital signatures before installation, with automatic rollback protection if a new version fails to launch.
+- **Your Data Stays Safe** — Updating replaces only the application binaries; your projects, media catalogue, and preferences are always preserved.
 
 ## Changelog
 
-Release history is tracked in [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](CHANGELOG.md) for release notes and version history.
+
+## Feedback & Support
+
+Found a bug or have a feature request? Open an issue on GitHub:
+
+https://github.com/vantu03/minicut/issues
+
+---
+
+> **Note:** This repository is the official public landing page and release hub for **MiniCut**. Application and engine source code are maintained privately.

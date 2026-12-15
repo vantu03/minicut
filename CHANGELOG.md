@@ -5,6 +5,11 @@ All notable changes to official **MiniCut** releases will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.0.0] - 2026-12-16
 
-- Initialized the official public distribution repository for Windows, macOS, and Linux releases.
+### Added
+- Initial public release of **MiniCut** for **Windows (x64)**, **macOS (Apple Silicon `arm64`)**, and **Linux (x64)**.
+- Multi-track desktop video editor powered by the native **MC Engine `1.0.0`** (hardware-accelerated preview, keyframes, bezier curves, vector ShapeClips & freehand drawing, masks, effects, transitions, color grading, audio/voice changers, and MP4/MOV/WebM/MKV export).
+- Bundled **`minicut` CLI** for programmatic project inspection, timeline editing, and headless export (installed automatically via `/usr/bin/minicut` on Linux `.deb`/`.rpm`, `~/.local/bin/minicut` on Linux per-user setup, `/usr/local/bin/minicut` on macOS `.pkg`, and `<install_root>\bin\minicut.exe` on Windows).
+- Native Ed25519-verified in-app updates with HTTP Range resume, binary delta support (`.distdelta` with automatic full `.distpkg` fallback), and automatic rollback via **Distributor `1.0.2`**.
+- Unified v1 catalogue database schema, v1 project document schema, and v1 remote asset packages (414 effects, 90 stickers, 25 shapes).
