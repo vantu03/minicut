@@ -2,7 +2,7 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T01:15:00+07:00",
+  "updated_at": "2026-12-16T01:25:00+07:00",
   "download_page_url": "https://github.com/vantu03/minicut",
   "channels": {
     "stable": {
@@ -21,7 +21,7 @@
       "channel": "stable",
       "status": "active",
       "update_mode": "optional",
-      "published_at": "2026-12-16T01:15:00+07:00",
+      "published_at": "2026-12-16T01:25:00+07:00",
       "download_page_url": "https://github.com/vantu03/minicut",
       "notes": {
         "en": "Initial public release of MiniCut.",
@@ -32,7 +32,7 @@
         "windows-x64": {
           "format": "distpkg",
           "download_url": "",
-          "installer_url": "",
+          "download_page_url": "",
           "sha256": "",
           "size": 0,
           "signature": "",
@@ -44,7 +44,7 @@
         "windows-arm64": {
           "format": "distpkg",
           "download_url": "",
-          "installer_url": "",
+          "download_page_url": "",
           "sha256": "",
           "size": 0,
           "signature": "",
@@ -56,7 +56,7 @@
         "macos-arm64": {
           "format": "distpkg",
           "download_url": "",
-          "installer_url": "",
+          "download_page_url": "",
           "sha256": "",
           "size": 0,
           "signature": "",
@@ -68,7 +68,7 @@
         "macos-x64": {
           "format": "distpkg",
           "download_url": "",
-          "installer_url": "",
+          "download_page_url": "",
           "sha256": "",
           "size": 0,
           "signature": "",
@@ -80,7 +80,7 @@
         "linux-x64": {
           "format": "distpkg",
           "download_url": "",
-          "installer_url": "",
+          "download_page_url": "",
           "sha256": "",
           "size": 0,
           "signature": "",
@@ -92,7 +92,7 @@
         "linux-arm64": {
           "format": "distpkg",
           "download_url": "",
-          "installer_url": "",
+          "download_page_url": "",
           "sha256": "",
           "size": 0,
           "signature": "",
@@ -103,16 +103,13 @@
         },
         "android": {
           "format": "google_play",
-          "store_url": "",
-          "installer_url": "",
-          "download_url": "",
+          "download_page_url": "",
           "in_app_install": false,
           "min_os_version": "8.0"
         },
         "ios": {
           "format": "app_store",
-          "store_url": "",
-          "download_url": "",
+          "download_page_url": "",
           "in_app_install": false,
           "min_os_version": "15.0"
         }
