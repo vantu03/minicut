@@ -2,7 +2,8 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T00:55:00+07:00",
+  "updated_at": "2026-12-16T01:15:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut",
   "channels": {
     "stable": {
       "latest_version": "1.0.0",
@@ -20,7 +21,8 @@
       "channel": "stable",
       "status": "active",
       "update_mode": "optional",
-      "published_at": "2026-12-16T00:55:00+07:00",
+      "published_at": "2026-12-16T01:15:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut",
       "notes": {
         "en": "Initial public release of MiniCut.",
         "vi": "Phiên bản phát hành đầu tiên của MiniCut."
@@ -98,6 +100,21 @@
           "in_app_install": true,
           "min_os_version": "glibc-2.31",
           "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "store_url": "",
+          "installer_url": "",
+          "download_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "store_url": "",
+          "download_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
         }
       }
     }
