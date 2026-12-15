@@ -14,7 +14,7 @@ Public update manifest and release catalogue for **MiniCut**.
 | Field | Type | Description |
 | --- | --- | --- |
 | `schema_version` | `int` | Manifest schema version (`1`). |
-| `app_id` | `string` | Application identifier (`com.example.minicut`). |
+| `app_id` | `string` | Application identifier (`com.vantu.minicut`). |
 | `app_name` | `string` | Display name (`MiniCut`). |
 | `updated_at` | `string` (ISO-8601) | Last manifest update timestamp. |
 | `channels` | `object` | Per-channel pointers (`stable`, `beta`) with `latest_version` and `min_supported_version`. |
