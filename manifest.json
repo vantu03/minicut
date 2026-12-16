@@ -2,19 +2,140 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T04:05:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.0",
+  "updated_at": "2026-12-16T17:17:44+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.1",
   "channels": {
     "stable": {
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.1",
       "min_supported_version": "1.0.0"
     },
     "beta": {
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.1",
       "min_supported_version": "1.0.0"
     }
   },
   "releases": [
+    {
+      "version": "1.0.1",
+      "build_number": 2,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-16T17:17:44+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.1",
+      "notes": {
+        "en": "Added recursive folder media import with resilient batch reporting, consolidated SQLite v1 schema baseline, native Firebase Analytics on macOS, and upgraded installers & updater to Distributor 1.0.3 (clean filenames, app icons, drag-and-drop DMG, Windows GUI setup, and small binary deltas).",
+        "vi": "Bổ sung nhập thư mục media đệ quy với báo cáo lô ổn định, hợp nhất schema SQLite v1, tích hợp Firebase Analytics SDK chính thức trên macOS, và nâng cấp bộ cài/cập nhật lên Distributor 1.0.3 (tên file gọn, đầy đủ icon, DMG kéo-thả, Windows GUI setup và bản cập nhật delta nhẹ)."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-windows-x64-setup.exe",
+          "sha256": "bcdf62d87f42f6519017f565f2d50398e6ba8a14f379f7beab27a23f8e9f3eeb",
+          "size": 53289386,
+          "signature": "Mi33KtPj6Q+EHB3yt1iruxx6huKkwZf7NSlMLivhU1EodQuW9MZj3fkiHmQtguoFO9bNZ4q58ul6inuFtNfyCw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.0",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-from-1.0.0-windows-x64.distdelta",
+              "sha256": "dfbc06291ddf7ae196215ccb9485a05253943c142412bfd4353d68796150602e",
+              "size": 4632463
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-macos-arm64.dmg",
+          "sha256": "a00ca093e2cde5ac4227f9211b9762fa43c58cc7a6c5be18efee0fab8b658944",
+          "size": 50744785,
+          "signature": "Mf4iMpJPWL5X5qsR6aad1JX7n+Z8DzM6dsP4oR6MCuMZUZhITrxZchOQywFY8WsFAPB7TmOET2lj4pbIVR1VBQ==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.0",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-from-1.0.0-macos-arm64.distdelta",
+              "sha256": "e2e2d1a0de8fb80067fe10d8b543615d5507ff9c1fabb6572639b600f60e4a09",
+              "size": 4885211
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-linux-x64-setup",
+          "sha256": "776fbbcf327ac438e7ab66ef141b26022196b2a5715541340fac942ff5ce6b2a",
+          "size": 87044597,
+          "signature": "Do+K1znIShwOJ46O1iOe9sOBMywSULwJa6wDDOXtjeJy3ymJj1Jq2ZPGcHNGNO+KRyAxbYiLTSz13rO0GwHjDQ==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.0",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-from-1.0.0-linux-x64.distdelta",
+              "sha256": "439938928704ceb0b000c2b8fff58c7637a61933d2f794071b7210ece4849df2",
+              "size": 3651662
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.0",
       "build_number": 1,

@@ -5,6 +5,21 @@ All notable changes to official **MiniCut** releases will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-16
+
+### Added
+- Recursive **folder media import** (picker & drag-and-drop) with resilient batch reporting across desktop editors.
+- Native **Firebase Analytics** telemetry on macOS via official FlutterFire `firebase_analytics` SDK (app launches, export outcomes/timing, project lifecycle, and core feature usage; privacy-safe, offline-resilient, and disabled/no-op on Windows/Linux).
+- Binary delta packages (`.distdelta`) upgrading directly from `1.0.0` to `1.0.1` with automatic full-package fallback.
+
+### Changed
+- Consolidated catalogue/app SQLite schema baseline to clean **v1**.
+- Upgraded native updater & installers to **Distributor `1.0.3`**:
+  - Clean release artifact naming (`MiniCut-1.0.1-...`).
+  - macOS drag-and-drop `.dmg` with `Applications` shortcut & custom volume icon (`.VolumeIcon.icns`) and non-relocatable `.pkg`.
+  - Windows GUI subsystem `setup.exe` & launcher with embedded MiniCut icon, `VERSIONINFO` metadata, and `asInvoker` manifest.
+  - Linux `.deb` and `.rpm` installing standard hicolor icons (`/usr/share/icons/hicolor/scalable/apps/com.vantu.minicut.svg`).
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

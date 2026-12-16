@@ -2,10 +2,9 @@
 app:
   id: com.vantu.minicut
   name: MiniCut
-  version: 1.0.0
+  version: 1.0.1
   publisher: Van Tu
   entry: minicut
-  icon: share/icons/hicolor/scalable/apps/com.vantu.minicut.svg
   cli:
     name: minicut
     entry: bin/minicut
@@ -18,6 +17,7 @@ build:
 targets:
   linux:
     entry: minicut
+    icon: share/icons/hicolor/scalable/apps/com.vantu.minicut.svg
     cli:
       name: minicut
       entry: bin/minicut
