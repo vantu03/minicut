@@ -2,19 +2,148 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T17:40:32+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.1",
+  "updated_at": "2026-12-16T19:07:36+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.2",
   "channels": {
     "stable": {
-      "latest_version": "1.0.1",
+      "latest_version": "1.0.2",
       "min_supported_version": "1.0.0"
     },
     "beta": {
-      "latest_version": "1.0.1",
+      "latest_version": "1.0.2",
       "min_supported_version": "1.0.0"
     }
   },
   "releases": [
+    {
+      "version": "1.0.2",
+      "build_number": 3,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-16T19:07:36+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.2",
+      "notes": {
+        "vi": "• Sửa cửa sổ kéo-thả macOS DMG gọn 540×320 đúng chiều trái → phải (MiniCut.app → Applications) kèm icon ổ đĩa.\n• Bổ sung hộp thoại tiến trình & thông báo gốc trên Windows/Linux khi cài đặt, cập nhật và gỡ bỏ.\n• Kiểm tra luồng cập nhật trực tiếp trong ứng dụng (từ v1.0.1 → v1.0.2 với gói delta siêu nhẹ).",
+        "en": "• Compact 540×320 macOS drag-and-drop DMG layout (left-to-right MiniCut.app → Applications) with custom volume icon.\n• Native installer, updater, and uninstaller progress & confirmation dialogs on Windows and Linux.\n• End-to-end in-app update verification release from v1.0.1 → v1.0.2 via tiny binary delta patches.",
+        "zh": "• 优化 macOS DMG 拖放窗口为紧凑的 540×320 从左到右布局（MiniCut.app → Applications）并附带自定义卷图标。\n• 在 Windows 和 Linux 上新增原生安装、更新与卸载进度和确认对话框。\n• 验证从 v1.0.1 到 v1.0.2 的轻量级差分补丁应用内更新流程。",
+        "ja": "• macOS DMG のウィンドウをコンパクトな 540×320・左から右レイアウト（MiniCut.app → Applications）とカスタムボリュームアイコンに改善。\n• Windows および Linux のインストール・更新・アンインストールにネイティブ進捗・確認ダイアログを追加。\n• v1.0.1 から v1.0.2 への超軽量デルタパッチによるアプリ内更新フローを検証。",
+        "ko": "• macOS DMG 창을 깔끔한 540×320 왼쪽→오른쪽 배치(MiniCut.app → Applications)와 사용자 지정 볼륨 아이콘으로 개선.\n• Windows 및 Linux 설치/업데이트/제거 시 기본 진행률 및 확인 대화 상자 추가.\n• v1.0.1 → v1.0.2 초경량 델타 패치 인앱 업데이트 흐름 검증.",
+        "fr": "• Fenêtre DMG macOS compacte 540×320 de gauche à droite (MiniCut.app → Applications) avec icône de volume personnalisée.\n• Boîtes de dialogue natives de progression et de confirmation pour l'installation, la mise à jour et la désinstallation sur Windows et Linux.\n• Version de vérification de la mise à jour intégrée v1.0.1 → v1.0.2 via patch delta compact.",
+        "de": "• Kompaktes 540×320 macOS-DMG-Fenster von links nach rechts (MiniCut.app → Applications) mit benutzerdefiniertem Volume-Symbol.\n• Native Fortschritts- und Bestätigungsdialoge für Installation, Update und Deinstallation unter Windows und Linux.\n• Verifizierungs-Release für In-App-Updates von v1.0.1 → v1.0.2 über winzige Delta-Patches.",
+        "es": "• Ventana DMG de macOS compacta de 540×320 de izquierda a derecha (MiniCut.app → Applications) con icono de volumen personalizado.\n• Diálogos nativos de progreso y confirmación al instalar, actualizar y desinstalar en Windows y Linux.\n• Versión de verificación de actualización dentro de la app de v1.0.1 → v1.0.2 mediante parches delta ligeros.",
+        "pt": "• Janela DMG do macOS compacta 540×320 da esquerda para a direita (MiniCut.app → Applications) com ícone de volume personalizado.\n• Diálogos nativos de progresso e confirmação para instalação, atualização e desinstalação no Windows e Linux.\n• Versão de verificação de atualização no aplicativo de v1.0.1 → v1.0.2 via patches delta leves.",
+        "ru": "• Компактное окно macOS DMG 540×320 слева направо (MiniCut.app → Applications) со значком тома.\n• Нативные диалоги прогресса и подтверждения при установке, обновлении и удалении в Windows и Linux.\n• Проверочный выпуск для обновления внутри приложения с v1.0.1 → v1.0.2 через компактные дельта-патчи."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-windows-x64-setup.exe",
+          "sha256": "b44fd76f06ebedd84dd161552adcda90e6e5063bb04a09a973f1db3db439e84d",
+          "size": 53289381,
+          "signature": "HLtEZHrZLlm9HoUMDhUW7s67HoTrOkaypBg5PuzFxnuGZlbdu6K+/SldmC0tAhpMqE3FN1aEaMjJxDlOqBwEBg==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-from-1.0.1-windows-x64.distdelta",
+              "sha256": "ed0d21fe465d5d9d1195fe4be5956acf45c1e876d8229b0ea8ea619695ea4f13",
+              "size": 6637
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-macos-arm64.dmg",
+          "sha256": "1b3fb7f182bcb43c61b2b308d89a5beb4b2946748a8463b54d3c533a8706c8f2",
+          "size": 50744381,
+          "signature": "vDi8mzbTKRtSDVne43SIUY8pl6k9OQWiPY1Bm9uIGPhWeRhisGFND+Ov9Zf/9vHa3cHHZRWFMl51wNuWHVCGAw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-from-1.0.1-macos-arm64.distdelta",
+              "sha256": "499fa4964d64dfb9ec61f0e63588258a9b7dde02d25ff97f0d976ac1cb4a69ab",
+              "size": 54278
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-linux-x64-setup",
+          "sha256": "bfd0b79f6aec3f93e2428e24dd4d97e9479e3a89bbdfbb39d102e59c367cba7c",
+          "size": 87044474,
+          "signature": "pDxulOd4qdSYiDGs7Ykf/WG1duWeGGwxWPDxBor5QQ1OodFtb6qccahBfystAlu2tAmYoFkKsZwP4iGdmvt3Ag==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.2/MiniCut-1.0.2-from-1.0.1-linux-x64.distdelta",
+              "sha256": "477a4e5277c09d9122da1031fdd053782028fb46a9a43ae40ff660fbaf3c05c8",
+              "size": 16274
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.1",
       "build_number": 2,

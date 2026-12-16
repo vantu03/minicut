@@ -5,6 +5,13 @@ All notable changes to official **MiniCut** releases will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-16
+
+### Improved
+- Compact **540×320** macOS drag-and-drop `.dmg` Finder layout (`MiniCut.app` on the left → `Applications` on the right, toolbar/sidebar hidden) with embedded HFS+ custom volume icon (`kHasCustomIcon`).
+- Native installer, updater, and uninstaller progress, already-installed, confirmation, and error dialogs on **Windows** (`TaskDialogIndirect`) and **Linux** (`zenity`/`kdialog`), plus clean self-uninstall & automatic remnant recovery on Windows.
+- Ultra-compact signed binary delta patches (`.distdelta`) upgrading directly from `1.0.1` to `1.0.2`.
+
 ## [1.0.1] - 2026-12-16
 
 ### Added
