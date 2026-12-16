@@ -29,10 +29,10 @@ targets:
       entry: bin/minicut.exe
     formats: [distpkg, setup, zip]
   macos:
-    entry: minicut.app/Contents/MacOS/minicut
+    entry: MiniCut.app/Contents/MacOS/MiniCut
     cli:
       name: minicut
-      entry: minicut.app/Contents/Resources/cli/bin/minicut
+      entry: MiniCut.app/Contents/Resources/cli/bin/minicut
     formats: [distpkg, zip, dmg, pkg]
 
 updates:

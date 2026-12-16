@@ -2,7 +2,7 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T17:17:44+07:00",
+  "updated_at": "2026-12-16T17:40:32+07:00",
   "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.1",
   "channels": {
     "stable": {
@@ -21,11 +21,19 @@
       "channel": "stable",
       "status": "active",
       "update_mode": "optional",
-      "published_at": "2026-12-16T17:17:44+07:00",
+      "published_at": "2026-12-16T17:40:32+07:00",
       "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.1",
       "notes": {
-        "en": "Added recursive folder media import with resilient batch reporting, consolidated SQLite v1 schema baseline, native Firebase Analytics on macOS, and upgraded installers & updater to Distributor 1.0.3 (clean filenames, app icons, drag-and-drop DMG, Windows GUI setup, and small binary deltas).",
-        "vi": "Bổ sung nhập thư mục media đệ quy với báo cáo lô ổn định, hợp nhất schema SQLite v1, tích hợp Firebase Analytics SDK chính thức trên macOS, và nâng cấp bộ cài/cập nhật lên Distributor 1.0.3 (tên file gọn, đầy đủ icon, DMG kéo-thả, Windows GUI setup và bản cập nhật delta nhẹ)."
+        "vi": "• Hỗ trợ nhập cả thư mục media (chọn thư mục hoặc kéo-thả) kèm báo cáo chi tiết các tệp hợp lệ/lỗi.\n• Chuẩn hóa cơ sở dữ liệu dự án và thư viện hiệu ứng sang phiên bản v1 gọn nhẹ, ổn định hơn.\n• Cải thiện gói cài đặt macOS (MiniCut.app, kéo-thả vào Applications kèm icon), Windows và Linux.\n• Hỗ trợ cập nhật nhanh bằng gói delta nhỏ gọn trực tiếp từ v1.0.0.",
+        "en": "• Import entire media folders (via picker or drag-and-drop) with resilient batch reporting.\n• Consolidated project and asset catalogue database to a cleaner, more reliable v1 schema.\n• Improved desktop installers for macOS (MiniCut.app drag-and-drop DMG with icon), Windows, and Linux.\n• Faster in-app updates from v1.0.0 via compact binary delta patches.",
+        "zh": "• 支持导入整个媒体文件夹（选择文件夹或拖放），并提供批量导入结果报告。\n• 统一并精简项目与素材目录数据库至更稳定的 v1 结构。\n• 优化 macOS（MiniCut.app 拖放 DMG 与图标）、Windows 和 Linux 安装包。\n• 支持从 v1.0.0 通过轻量级增量补丁快速完成应用内更新。",
+        "ja": "• メディアフォルダ全体の一括インポート（選択・ドラッグ＆ドロップ）と詳細な結果レポートを追加。\n• プロジェクトおよびアセットデータベースを安定した v1 スキーマに統合。\n• macOS（MiniCut.app のドラッグ＆ドロップ DMG・アイコン）、Windows、Linux インストーラーを改善。\n• v1.0.0 からの高速な差分アップデート（デルタパッチ）に対応。",
+        "ko": "• 전체 미디어 폴더 가져오기(폴더 선택 및 드래그 앤 드롭)와 일괄 가져오기 리포트 추가.\n• 프로젝트 및 에셋 데이터베이스를 더 안정적인 v1 스키마로 통합.\n• macOS(MiniCut.app 드래그 앤 드롭 DMG 및 아이콘), Windows, Linux 설치 프로그램 개선.\n• v1.0.0에서 소형 델타 패치로 빠른 인앱 업데이트 지원.",
+        "fr": "• Importation complète de dossiers média (sélecteur ou glisser-déposer) avec rapport détaillé.\n• Base de données projets et ressources unifiée vers un schéma v1 plus fiable.\n• Installateurs améliorés pour macOS (DMG glisser-déposer MiniCut.app avec icône), Windows et Linux.\n• Mises à jour rapides depuis la v1.0.0 grâce aux correctifs delta compacts.",
+        "de": "• Komplette Medienordner importieren (Auswahl oder Drag-and-Drop) mit detailliertem Batch-Bericht.\n• Projekt- und Asset-Datenbank auf ein bereinigtes, zuverlässigeres v1-Schema vereinheitlicht.\n• Verbesserte Installer für macOS (MiniCut.app Drag-and-Drop-DMG mit Symbol), Windows und Linux.\n• Schnellere In-App-Updates ab v1.0.0 über kompakte Delta-Patches.",
+        "es": "• Importa carpetas completas de medios (selector o arrastrar y soltar) con informe detallado por lotes.\n• Base de datos de proyectos y recursos consolidada en un esquema v1 más limpio y estable.\n• Instaladores mejorados para macOS (DMG arrastrar y soltar MiniCut.app con icono), Windows y Linux.\n• Actualizaciones rápidas dentro de la app desde v1.0.0 mediante parches delta compactos.",
+        "pt": "• Importe pastas inteiras de mídia (seletor ou arrastar e soltar) com relatório detalhado em lote.\n• Banco de dados de projetos e recursos consolidado em um esquema v1 mais limpo e estável.\n• Instaladores aprimorados para macOS (DMG arrastar e soltar MiniCut.app com ícone), Windows e Linux.\n• Atualizações rápidas no aplicativo a partir da v1.0.0 via patches delta compactos.",
+        "ru": "• Импорт целых папок с медиафайлами (через выбор или перетаскивание) с отчётом по пакету.\n• База данных проектов и каталога ассетов объединена в более стабильную схему v1.\n• Улучшены установщики для macOS (DMG с MiniCut.app и значком), Windows и Linux.\n• Быстрые обновления внутри приложения с v1.0.0 с помощью компактных дельта-патчей."
       },
       "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
       "platforms": {
@@ -64,9 +72,9 @@
           "format": "distpkg",
           "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-macos-arm64-full.distpkg",
           "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-macos-arm64.dmg",
-          "sha256": "a00ca093e2cde5ac4227f9211b9762fa43c58cc7a6c5be18efee0fab8b658944",
-          "size": 50744785,
-          "signature": "Mf4iMpJPWL5X5qsR6aad1JX7n+Z8DzM6dsP4oR6MCuMZUZhITrxZchOQywFY8WsFAPB7TmOET2lj4pbIVR1VBQ==",
+          "sha256": "8213e5034469e08c1311ce081be14a482c926ef7131444ff269e40d74abe2881",
+          "size": 50744839,
+          "signature": "nkqqXiuApdrUKCEmv0+OzKnCUfXQLNPDDMGYrYeKVoeyqoa3sSwekgtbaUYkQboIqWgctKpGyJDhUQESumreCw==",
           "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
           "in_app_install": true,
           "min_os_version": "13.3",
@@ -74,8 +82,8 @@
             {
               "from_version": "1.0.0",
               "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.1/MiniCut-1.0.1-from-1.0.0-macos-arm64.distdelta",
-              "sha256": "e2e2d1a0de8fb80067fe10d8b543615d5507ff9c1fabb6572639b600f60e4a09",
-              "size": 4885211
+              "sha256": "ebccd2f04f61f658b489c3b567ac8cd1fad5cfadd8540dad81ff51f3226c4334",
+              "size": 10501441
             }
           ]
         },
