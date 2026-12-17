@@ -5,9 +5,6 @@ app:
   version: 1.0.3
   publisher: Van Tu
   entry: minicut
-  cli:
-    name: minicut
-    entry: bin/minicut
 
 build:
   provider: prebuilt
@@ -18,21 +15,12 @@ targets:
   linux:
     entry: minicut
     icon: share/icons/hicolor/scalable/apps/com.vantu.minicut.svg
-    cli:
-      name: minicut
-      entry: bin/minicut
     formats: [distpkg, setup, deb, rpm, tar.zst]
   windows:
     entry: minicut.exe
-    cli:
-      name: minicut
-      entry: bin/minicut.exe
     formats: [distpkg, setup, zip]
   macos:
     entry: MiniCut.app/Contents/MacOS/MiniCut
-    cli:
-      name: minicut
-      entry: MiniCut.app/Contents/Resources/cli/bin/minicut
     formats: [distpkg, zip, dmg, pkg]
 
 updates:
