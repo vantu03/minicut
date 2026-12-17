@@ -2,19 +2,148 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-16T19:49:19+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.2",
+  "updated_at": "2026-12-17T21:00:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.3",
   "channels": {
     "stable": {
-      "latest_version": "1.0.2",
+      "latest_version": "1.0.3",
       "min_supported_version": "1.0.0"
     },
     "beta": {
-      "latest_version": "1.0.2",
+      "latest_version": "1.0.3",
       "min_supported_version": "1.0.0"
     }
   },
   "releases": [
+    {
+      "version": "1.0.3",
+      "build_number": 4,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-17T21:00:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.3",
+      "notes": {
+        "vi": "• Bổ sung kho Mặt nạ (Mattes) gồm 35 mẫu mặt nạ vector tải theo nhu cầu, nổi bật với mẫu xé giấy thủ công (Torn Paper).\n• Bổ sung Phụ đề (Captions) theo từng từ với các hiệu ứng chữ động, kho Phông chữ (Fonts), điểm neo biến đổi (Pivot X/Y) và chỉnh kích thước W/H cho Shape.\n• Nâng cấp lõi xử lý MC Engine lên ABI v2 (hỗ trợ HDR BT.2390/BT.2408, RGBA16, xuất ảnh động WebP) cùng các lệnh minicut CLI mở rộng.\n• Hỗ trợ cập nhật nhanh từ v1.0.2 qua gói delta siêu gọn trên Windows, macOS và Linux.",
+        "en": "• Added the remote Mattes mask catalogue with 35 curated vector masks—including hand-drawn Torn Paper—with on-demand download in Inspector and CLI.\n• Added word-timed animated Text Captions, remote Fonts catalogue, clip-level transform anchor point (Pivot X/Y), and Shape canvas W/H controls.\n• Upgraded the native MC Engine to C ABI v2 (HDR BT.2390/BT.2408 pipeline, RGBA16 compositing, animated WebP export) and expanded minicut CLI commands.\n• Fast in-app updates from v1.0.2 via compact signed binary delta patches on Windows, macOS, and Linux.",
+        "zh": "• 新增远程遮罩（Mattes）素材库，包含 35 款精选矢量遮罩（含手绘撕纸效果 Torn Paper），支持按需下载与 CLI 调用。\n• 新增逐词动态字幕（Captions）、远程字体库（Fonts）、片段级变换锚点（Pivot X/Y）以及形状画布宽高（W/H）调节。\n• 原生 MC Engine 升级至 C ABI v2（支持 HDR BT.2390/BT.2408、RGBA16 合成与动态 WebP 导出），并扩展 minicut CLI 功能。\n• 支持在 Windows、macOS 和 Linux 上通过轻量级签名差分补丁从 v1.0.2 快速升级。",
+        "ja": "• 手描き風の破れ紙（Torn Paper）を含む35種類のベクターマスクを提供するリモート Mattes カタログを追加（インスペクターおよび CLI 対応）。\n• 単語タイミング対応のアニメーション字幕（Captions）、リモートフォントカタログ、クリップ単位の変換ピボット（Pivot X/Y）、シェイプの W/H サイズ調整を追加。\n• ネイティブ MC Engine を C ABI v2 へ刷新（HDR BT.2390/BT.2408、RGBA16 合成、アニメーション WebP 書き出し）し、minicut CLI を拡張。\n• Windows・macOS・Linux 向けに v1.0.2 からの軽量署名付きデルタパッチで高速アップデートに対応。",
+        "ko": "• 손그림 찢어진 종이(Torn Paper)를 포함한 35종의 벡터 마스크를 온디맨드로 제공하는 원격 Mattes 카탈로그 추가(인스펙터 및 CLI 지원).\n• 단어 단위 애니메이션 자막(Captions), 원격 폰트 카탈로그, 클립별 변형 기준점(Pivot X/Y), 도형 캔버스 W/H 크기 조절 추가.\n• 네이티브 MC Engine을 C ABI v2로 업그레이드(HDR BT.2390/BT.2408, RGBA16 합성, 애니메이션 WebP 내보내기)하고 minicut CLI 기능 확장.\n• Windows, macOS, Linux에서 v1.0.2 → v1.0.3 초경량 서명 델타 패치로 빠른 인앱 업데이트 지원.",
+        "fr": "• Nouveau catalogue distant de masques (Mattes) avec 35 masques vectoriels à la demande, dont l'effet papier déchiré (Torn Paper), dans l'inspecteur et le CLI.\n• Sous-titres animés mot à mot (Captions), catalogue de polices distant, point d'ancrage par clip (Pivot X/Y) et contrôle L/H des formes.\n• Mise à niveau du moteur natif MC Engine vers C ABI v2 (pipeline HDR BT.2390/BT.2408, compositing RGBA16, export WebP animé) et CLI minicut enrichi.\n• Mises à jour rapides depuis la v1.0.2 via des correctifs delta signés compacts sur Windows, macOS et Linux.",
+        "de": "• Neuer Remote-Maskenkatalog (Mattes) mit 35 kuratierten Vektormasken — inklusive handgerissenem Papier (Torn Paper) — im Inspektor und CLI.\n• Wortgenaue animierte Untertitel (Captions), Remote-Schriftartenkatalog, Clip-Ankerpunkt (Pivot X/Y) und B/H-Steuerung für Formen.\n• Upgrade der nativen MC Engine auf C ABI v2 (HDR BT.2390/BT.2408, RGBA16-Compositing, animierter WebP-Export) sowie erweiterte minicut-CLI-Befehle.\n• Schnelle In-App-Updates ab v1.0.2 über kompakte signierte Delta-Patches für Windows, macOS und Linux.",
+        "es": "• Nuevo catálogo remoto de máscaras (Mattes) con 35 máscaras vectoriales bajo demanda —incluido papel rasgado a mano (Torn Paper)— en el Inspector y CLI.\n• Subtítulos animados palabra por palabra (Captions), catálogo remoto de fuentes, punto de anclaje por clip (Pivot X/Y) y controles W/H de formas.\n• Actualización del motor nativo MC Engine a C ABI v2 (pipeline HDR BT.2390/BT.2408, composición RGBA16, exportación WebP animado) y comandos ampliados en minicut CLI.\n• Actualizaciones rápidas desde v1.0.2 mediante parches delta firmados compactos en Windows, macOS y Linux.",
+        "pt": "• Novo catálogo remoto de máscaras (Mattes) com 35 máscaras vetoriais sob demanda — incluindo papel rasgado (Torn Paper) — no Inspetor e na CLI.\n• Legendas animadas palavra por palavra (Captions), catálogo remoto de fontes, ponto de ancoragem por clipe (Pivot X/Y) e controle L/A de formas.\n• Atualização do motor nativo MC Engine para C ABI v2 (pipeline HDR BT.2390/BT.2408, composição RGBA16, exportação WebP animado) e comandos expandidos na minicut CLI.\n• Atualizações rápidas a partir da v1.0.2 via patches delta assinados compactos no Windows, macOS e Linux.",
+        "ru": "• Добавлен удалённый каталог масок (Mattes) из 35 векторных пресетов, включая эффект рваной бумаги (Torn Paper), в инспекторе и CLI.\n• Добавлены пословные анимированные субтитры (Captions), удалённый каталог шрифтов, точка опоры трансформации клипа (Pivot X/Y) и настройка W/H для фигур.\n• Нативный движок MC Engine обновлён до C ABI v2 (HDR BT.2390/BT.2408, композитинг RGBA16, экспорт анимированного WebP) и расширен minicut CLI.\n• Быстрое обновление с v1.0.2 через компактные подписанные дельта-патчи на Windows, macOS и Linux."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-windows-x64-setup.exe",
+          "sha256": "24217d68361f23e2a00e572364aa1d3c9c0f9290afd868c59aecc2dd1388d0e0",
+          "size": 55542244,
+          "signature": "v4PBbeAw0Q2kvUHOpSFPITGZTq7Q0Q3qKFWXwVu6TQyQFe88DbTI6c/HYBG7X89VaNfewi90aF3Db8GWh36CBA==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-from-1.0.2-windows-x64.distdelta",
+              "sha256": "4a6d4df4d4b8bbd0dcfd118ff5da50044c409beb4d4f687949131d07e56264ca",
+              "size": 8431815
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-macos-arm64.dmg",
+          "sha256": "d39bf1463daf0f8adf1874661f38fbdba62f6fb1b8cd25c375726abba47cef89",
+          "size": 51163552,
+          "signature": "x7mbagnIrUoEbyfZbizvsDxUYEXvkF76mGCi5PIgraihYH6g5uPZ061PfTiEaJzfx7MqVy3xrqEwoIDAMbehCA==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-from-1.0.2-macos-arm64.distdelta",
+              "sha256": "77033528eaf17b0487420121f11e80e5c26483fa84fe8eeab7dd9e6078d8dd34",
+              "size": 6416308
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-linux-x64-setup",
+          "sha256": "78ca0047527e23612497b6d84b628013bcd724a91e122f349e0c50c5f4d49846",
+          "size": 59643095,
+          "signature": "EZWBkRY+AM2gDr1bpOg8TpDII8roklpnnuYb4FyWdmZYkMWFXRz7ULhMNqYX+vYQaZsDwLYyxSYiJMu9Tt2JCg==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.3/MiniCut-1.0.3-from-1.0.2-linux-x64.distdelta",
+              "sha256": "e4e51d091502561ad87d3ebf82b3c4f579205a5e460b197aa1eff2797b39de42",
+              "size": 6750359
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.2",
       "build_number": 3,

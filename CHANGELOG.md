@@ -5,6 +5,19 @@ All notable changes to official **MiniCut** releases will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.3] - 2026-12-17
+
+### Added
+- Remote **Mattes** mask catalogue (35 curated vector mask presets including hand-drawn **Torn Paper** `torn-paper`) backed by `minicut-assets`, Drift DB schema v5, on-demand Inspector Mask download/apply, and full `minicut` CLI support (`catalogue list --type matte`, `timeline mask presets`, remote matte `--preset`).
+- **Text Captions** workflow with word-level timings, animated caption presets, and mutually exclusive Motion/Caption toggles in the Text Inspector.
+- Remote **Fonts** catalogue, **Shape** canvas width/height controls, doodle shapes, and clip-level transform anchor point (**`pivotX` / `pivotY`**) support across UI, native engine, and CLI.
+- Expanded **`minicut` CLI** commands for asset/folder management, sequential track placement, and animated **WebP** export.
+- Compact signed binary delta patches (`.distdelta`) upgrading directly from `1.0.2` to `1.0.3` across Windows, macOS, and Linux.
+
+### Changed
+- Upgraded native **MC Engine** to **C ABI v2** (pure C++26, HDR BT.2390/BT.2408 pipeline, RGBA16 compositing, animated WebP muxing, `mc-libtess2` vector tessellation, and clip-level transform pivots).
+- Upgraded packaging & native updater runtime to **Distributor `1.0.4`**.
+
 ## [1.0.2] - 2026-12-16
 
 ### Improved
