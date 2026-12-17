@@ -2,19 +2,148 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-17T21:00:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.3",
+  "updated_at": "2026-12-18T00:40:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.4",
   "channels": {
     "stable": {
-      "latest_version": "1.0.3",
-      "min_supported_version": "1.0.0"
+      "latest_version": "1.0.4",
+      "min_supported_version": "1.0.4"
     },
     "beta": {
-      "latest_version": "1.0.3",
-      "min_supported_version": "1.0.0"
+      "latest_version": "1.0.4",
+      "min_supported_version": "1.0.4"
     }
   },
   "releases": [
+    {
+      "version": "1.0.4",
+      "build_number": 5,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "required",
+      "published_at": "2026-12-18T00:40:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.4",
+      "notes": {
+        "vi": "• Thay thế CLI độc lập bằng máy chủ MCP Streamable HTTP tích hợp sẵn (29 công cụ AI bao gồm đóng/quản lý đa cửa sổ & modal, 4 tài nguyên live, trả thẳng ảnh PNG frame/screenshot) cùng tab Settings → MCP mặc định tắt, bảo vệ Bearer token và 1-click Copy MCP config.\n• Đồng bộ giao diện toàn bộ 5 tab Cài đặt (General, Editor, System, MCP, Updates) theo nhóm đóng/mở gọn gàng như Inspector.\n• Cập nhật lõi MC Engine mới nhất: tăng ổn định luồng preview D3D11 & MSAA trên Windows, sửa căn chỉnh ImageResize, gia cố PathTessellator và tối ưu hình học vector không khóa.\n• Nâng cấp trình cập nhật Distributor 1.0.5, gỡ App Sandbox trên macOS để hỗ trợ tự cập nhật mượt mà từ bản này trở đi và bổ sung nút tải bộ cài dự phòng.",
+        "en": "• Replaced the standalone CLI with an embedded MCP Streamable HTTP server (29 typed AI tools including multi-window & modal close/focus control, 4 live resources, inline PNG frame/screenshot capture) managed in Settings → MCP with opt-in toggle, Bearer token auth, and 1-click Copy MCP config.\n• Unified all 5 Settings tabs (General, Editor, System, MCP, Updates) with collapsible Inspector-style sections.\n• Bundled the latest MC Engine: hardened Windows D3D11 preview multithreading & MSAA pipeline, ImageResize alignment, PathTessellator stability, and lock-free canvas vector geometry evaluation.\n• Upgraded to Distributor 1.0.5, removed macOS App Sandbox for seamless future in-app updates, and added direct installer fallback with ~4.2–4.7 MB signed deltas from v1.0.3.",
+        "zh": "• 用内置 MCP Streamable HTTP 服务器取代独立 CLI（29 个 AI 工具、4 个实时资源、直出 PNG 预览帧与截图），并在 Settings → MCP 中提供默认关闭开关、Bearer 令牌与一键复制配置。\n• 统一全部 5 个设置标签页（常规、编辑器、系统、MCP、更新）为可折叠分组布局。\n• 升级至最新 MC Engine：加固 Windows D3D11 预览多线程与 MSAA 管线、修复 ImageResize 内存对齐与 PathTessellator 稳定性，并优化无锁矢量几何计算。\n• 升级至 Distributor 1.0.5，移除 macOS App Sandbox 以确保后续应用内自动更新顺畅，并支持从 v1.0.3 的 4.2–4.7 MB 签名差分更新。",
+        "ja": "• 独立 CLI を廃止し、内蔵 MCP Streamable HTTP サーバー（29 種類の AI ツール、4 つのライブリソース、PNG フレーム／スクリーンショット直接返却）を追加。Settings → MCP からオプトイン設定・トークン管理・ワンクリック設定コピーが可能です。\n• 全 5 つの設定タブ（一般・エディター・システム・MCP・アップデート）を折りたたみ可能な統一セクション UI へ刷新。\n• 最新の MC Engine を搭載：Windows D3D11 プレビューのスレッド安全性と MSAA 強化、ImageResize のアラインメント修正、PathTessellator 安定化、ロックフリーなベクタージオメトリ評価。\n• Distributor 1.0.5 へ更新し、macOS の App Sandbox を解除して今後のアプリ内自動更新を円滑化（v1.0.3 からの約 4.2〜4.7 MB 署名付きデルタ更新に対応）。",
+        "ko": "• 독립 CLI를 제거하고 내장 MCP Streamable HTTP 서버(AI 도구 29종, 라이브 리소스 4종, 인라인 PNG 프레임/스크린샷 반환)를 도입했습니다. Settings → MCP에서 옵트인 토글, Bearer 토큰 관리, 원클릭 설정 복사를 지원합니다.\n• 5개 설정 탭(일반, 편집기, 시스템, MCP, 업데이트) 전체를 접고 펼 수 있는 통합 섹션 레이아웃으로 정리했습니다.\n• 최신 MC Engine 적용: Windows D3D11 프리뷰 멀티스레드·MSAA 안정화, ImageResize 정렬 수정, PathTessellator 보강, 락프리 벡터 지오메트리 평가.\n• Distributor 1.0.5로 업그레이드하고 macOS App Sandbox를 해제해 향후 인앱 자동 업데이트를 원활하게 지원하며, v1.0.3 대비 4.2~4.7 MB 서명 델타 패치를 제공합니다.",
+        "fr": "• Remplacement du CLI autonome par un serveur MCP Streamable HTTP intégré (29 outils IA typés, 4 ressources en direct, captures PNG intégrées) configurable dans Paramètres → MCP avec jeton Bearer et copie de configuration en un clic.\n• Unification des 5 onglets de Paramètres (Général, Éditeur, Système, MCP, Mises à jour) avec des sections repliables cohérentes avec l'Inspecteur.\n• Dernier moteur MC Engine intégré : durcissement multithread et MSAA D3D11 sur Windows, alignement ImageResize, stabilité PathTessellator et géométrie vectorielle sans verrou.\n• Passage à Distributor 1.0.5, suppression du bac à sable macOS pour les futures mises à jour intégrées, et patchs delta signés de 4,2 à 4,7 Mo depuis la v1.0.3.",
+        "de": "• Eigenständige CLI durch einen eingebetteten MCP Streamable HTTP-Server ersetzt (29 typisierte KI-Tools, 4 Live-Ressourcen, direkte PNG-Frames/Screenshots) – opt-in konfigurierbar unter Einstellungen → MCP mit Bearer-Token und 1-Klick-Konfigurationskopie.\n• Alle 5 Einstellungs-Tabs (Allgemein, Editor, System, MCP, Updates) mit einheitlichen einklappbaren Abschnitten im Inspector-Stil überarbeitet.\n• Neueste MC Engine integriert: gehärtetes Windows-D3D11-Threading & MSAA, ImageResize-Alignment, stabilerer PathTessellator und lock-freie Vektorgeometrie.\n• Upgrade auf Distributor 1.0.5, Entfernung der macOS App Sandbox für reibungslose zukünftige In-App-Updates sowie kompakte 4,2–4,7 MB Delta-Patches ab v1.0.3.",
+        "es": "• Se reemplazó la CLI independiente por un servidor MCP Streamable HTTP integrado (29 herramientas de IA, 4 recursos en vivo y capturas PNG en línea), configurable en Ajustes → MCP con token Bearer y copia en un clic.\n• Se unificaron las 5 pestañas de Ajustes (General, Editor, Sistema, MCP y Actualizaciones) con secciones plegables al estilo del Inspector.\n• Última versión de MC Engine incluida: mejoras de concurrencia y MSAA en D3D11 para Windows, alineación de ImageResize, estabilidad de PathTessellator y geometría vectorial sin bloqueos.\n• Actualización a Distributor 1.0.5, eliminación del App Sandbox en macOS para futuras actualizaciones integradas y parches delta firmados de 4,2–4,7 MB desde v1.0.3.",
+        "pt": "• CLI independente substituída por um servidor MCP Streamable HTTP integrado (29 ferramentas de IA, 4 recursos ao vivo e capturas PNG embutidas), configurável em Configurações → MCP com token Bearer e cópia em um clique.\n• Todas as 5 abas de Configurações (Geral, Editor, Sistema, MCP e Atualizações) unificadas com seções recolhíveis no estilo do Inspetor.\n• Última versão do MC Engine incluída: preview D3D11 multithread e MSAA reforçados no Windows, alinhamento do ImageResize, estabilidade do PathTessellator e geometria vetorial sem bloqueios.\n• Atualizado para o Distributor 1.0.5, remoção do App Sandbox no macOS para futuras atualizações integradas e patches delta assinados de 4,2–4,7 MB a partir da v1.0.3.",
+        "ru": "• Автономный CLI заменён встроенным сервером MCP Streamable HTTP (29 типизированных ИИ-инструментов, 4 живых ресурса, прямая передача PNG-кадров и скриншотов) с настройкой в Настройки → MCP, Bearer-токеном и копированием конфига в один клик.\n• Все 5 вкладок настроек (Основные, Редактор, Система, MCP, Обновления) приведены к единому стилю сворачиваемых секций.\n• Обновлён движок MC Engine: усилена многопоточность и MSAA для D3D11 на Windows, исправлено выравнивание ImageResize, повышена стабильность PathTessellator и ускорена геометрия векторов без блокировок.\n• Переход на Distributor 1.0.5, отключение App Sandbox на macOS для бесшовных будущих обновлений и компактные подписанные дельта-патчи 4,2–4,7 МБ с v1.0.3."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-windows-x64-setup.exe",
+          "sha256": "7f5867ab88fe04320f64e45247bcec1d9b19196dc4abe0921375eb05fa9e36bf",
+          "size": 53531965,
+          "signature": "LF3gnsLCxoK/zilVizhUhmG0fEbz0guPi+Y/jJYi5mS7lC75qS5Jec3PxvVW1tGpknzpQyVwRVXCSTSQxfUJDQ==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-from-1.0.3-windows-x64.distdelta",
+              "sha256": "bf83dbc5d1c22df9e1859ecdb766de9e902f035a91bee85a280267fd701474b4",
+              "size": 4319578
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-macos-arm64.dmg",
+          "sha256": "439e3932e25acc64fc4f1706ae57b90011d217fde173df6db14bd07af6146eb6",
+          "size": 49415659,
+          "signature": "bYpwVUdl9PxNPodHqfYpWoJeDVu+c/yUph4xBlyOMGK32anoBaxxwq9TTXsbnkTatHdZzxP09WUW4WVBrhV9Bg==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": false,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-from-1.0.3-macos-arm64.distdelta",
+              "sha256": "660cdd91631ffc96b2f2f63cd5ff4dad216e5a5c9c4dc6152388cc5744c99006",
+              "size": 4581635
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": false,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-linux-x64-setup",
+          "sha256": "de1ee91727a7013e8ee21c007839d8fc47ab256be6c740737918e7e7c77e4952",
+          "size": 57384551,
+          "signature": "G/OeBaibLBSYJQqnGQoy/IdYKUZyaHYqlfc8WfJqfWQaBc5aykWK7nAJQAeCagmr44vTaMpbW+HeheFA6Bq2BQ==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.4/MiniCut-1.0.4-from-1.0.3-linux-x64.distdelta",
+              "sha256": "ecc09294cbd1a91936f93269cb463d8a6b3e666aa21c4647f41d943c0e467c68",
+              "size": 4908784
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.3",
       "build_number": 4,

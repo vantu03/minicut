@@ -1,21 +1,65 @@
 # MiniCut
 
-**MiniCut** is a fast, modern cross-platform video editor for Windows, macOS, and Linux. Designed with a clean, distraction-free workspace and a GPU-accelerated media engine, MiniCut brings multi-track editing, vector shapes, rich typography, color grading, and visual effects together in one lightweight desktop app.
+**MiniCut** is a fast, modern cross-platform video editor for Windows, macOS, and Linux. Designed with a clean, distraction-free workspace and a GPU-accelerated native media engine (**MC Engine**), MiniCut brings multi-track editing, procedural vector shapes, word-timed animated captions, color grading, visual effects, and built-in **MCP** AI automation together in one lightweight desktop app.
 
 [Download Latest Release](https://github.com/vantu03/minicut/releases/latest) · [All Releases](https://github.com/vantu03/minicut/releases) · [Changelog](CHANGELOG.md) · [Report an Issue](https://github.com/vantu03/minicut/issues)
+
+<p align="center">
+  <img src="assets/editor-workspace.webp" alt="MiniCut Desktop Editor — Multi-Track Timeline, Effects Catalogue, Color Grading & Real-Time GPU Preview" width="100%">
+</p>
+
+---
+
+## Feature Showcase
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Effects, Filters, Transitions, Motion &amp; Matte Masks</h3>
+      <p align="center">
+        <img src="assets/effects-filters-motion.webp" alt="Effects, Filters, Transitions, Motion Presets, and 35+ Matte Masks" width="100%">
+      </p>
+      <p>Browse 90+ visual effects, color filters, transitions, 240+ In/Out/Combo motion animations, and 35+ remote vector <strong>Mattes</strong> (including hand-drawn <em>Torn Paper</em>) with live GPU preview.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Vector Shapes &amp; Word-Timed Captions</h3>
+      <p align="center">
+        <img src="assets/shapes-captions.webp" alt="Procedural Multi-Path Vector Shapes, Trim Path, Pivot Keyframes, and Word-Timed Animated Captions" width="100%">
+      </p>
+      <p>Author multi-path vector graphics with solid/gradient fills, Trim Path, clip-level pivot anchors (<code>Pivot X/Y</code>), and Bezier keyframes alongside karaoke-style word-timed animated captions and 90+ stickers.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Highlights
 
-- **Multi-Track Editing & Real-Time Preview** — Edit video, audio, image, text, sticker, shape, effect, and filter tracks with smooth GPU-accelerated playback, compound clips, and nested projects.
-- **Direct Canvas Manipulation & Keyframes** — Move, scale, rotate, mask, and animate clips right on the preview canvas with hold, linear, and cubic Bezier keyframes.
-- **Vector Shapes & Freehand Drawing** — Build editable multi-path vector graphics, Bezier contours, and freehand strokes with solid/gradient fills, customizable strokes, and animated Trim Path.
-- **Rich Text & Typography** — Style titles and subtitles with custom fonts, per-range formatting, outlines, shadows, backgrounds, and animated text presets.
+- **Multi-Track Editing & Real-Time GPU Preview** — Edit video, audio, image, text, sticker, shape, effect, and filter tracks with smooth GPU-accelerated playback, compound clips, and nested projects.
+- **Direct Canvas Manipulation & Keyframes** — Move, scale, rotate around custom pivot anchors (`Pivot X/Y`), mask with 35+ vector **Mattes** (including hand-drawn *Torn Paper*), and animate clips with hold, linear, and cubic Bezier keyframes.
+- **Vector Shapes & Freehand Drawing** — Author multi-path vector graphics, Bezier contours, and freehand strokes with solid/gradient fills, customizable strokes, canvas W/H controls, and animated Trim Path.
+- **Rich Text, Remote Fonts & Word-Timed Captions** — Style titles and subtitles with remote fonts, per-range formatting, outlines, shadows, backgrounds, and animated word-timed caption presets.
 - **Effects, Filters, Transitions & Motion** — Combine visual effects, clip transitions, in/out/combo motion animations, stickers, and AI visual tools such as background and object removal.
-- **Color Grading & Audio Control** — Fine-tune color with 3D LUTs and adjustments, control clip speed, mix audio tracks, and apply voice effects.
-- **Organized Media Library** — Manage project and shared assets with folders, drag-and-drop import, instant hover/click preview, and streamlined multi-format export.
-- **Clean Themes & Multilingual UI** — Includes *Light*, *Graphite*, *Midnight*, and *Forest* themes (with system appearance sync) and 10 languages: English, Tiếng Việt, 中文, 日本語, 한국어, Français, Deutsch, Español, Português, and Русский.
+- **Built-In MCP Server for AI Assistants** — Opt-in loopback **Model Context Protocol (MCP) Streamable HTTP** server (`127.0.0.1:<port>/mcp`) built right into **Settings → MCP** with 29 typed tools (including multi-window & modal lifecycle control), 4 live project/timeline resources, Bearer token auth, and inline PNG frame/screenshot capture for visual AI workflows.
+- **Color Grading, HDR & Audio Control** — Fine-tune color with 3D LUTs and HDR pipelines (BT.2390 / BT.2408), control clip speed, mix audio tracks, apply voice changers, and export MP4, MOV, WebM, MKV, GIF, or animated WebP.
+- **Organized Media Library & Multilingual Themes** — Manage assets with recursive folder import, instant hover/click preview, *Light* / *Graphite* / *Midnight* / *Forest* themes, and 10 languages: English, Tiếng Việt, 中文, 日本語, 한국어, Français, Deutsch, Español, Português, and Русский.
+
+## AI Automation via Built-In MCP
+
+Enable the local MCP server in **Settings → MCP** (disabled by default) and click **Copy MCP config** to connect any MCP Streamable HTTP client (Claude, Cursor, Antigravity, Codex, etc.):
+
+```json
+{
+  "mcpServers": {
+    "minicut": {
+      "url": "http://127.0.0.1:47831/mcp",
+      "headers": {
+        "Authorization": "Bearer <your-token-from-settings>"
+      }
+    }
+  }
+}
+```
 
 ## Download
 
@@ -23,22 +67,22 @@ Official builds are distributed through [GitHub Releases](https://github.com/van
 
 | Platform | Requirements | Supported Architectures |
 | --- | --- | --- |
-| **Windows** | Windows 10 (19041+) / Windows 11 | `x64`, `arm64` |
-| **macOS** | macOS 13.0 (Ventura) or later | Apple Silicon (`arm64`), Intel (`x64`), Universal |
-| **Linux** | glibc 2.31+ (Ubuntu 20.04+ / equivalent) | `x64`, `arm64` |
+| **Windows** | Windows 10 (19041+) / Windows 11 | `x64` |
+| **macOS** | macOS 13.3 (Ventura) or later | Apple Silicon (`arm64`) |
+| **Linux** | glibc 2.31+ (Ubuntu 20.04+ / equivalent) | `x64` |
 
 - **Latest Stable:** https://github.com/vantu03/minicut/releases/latest
 - **All Releases (Stable & Beta):** https://github.com/vantu03/minicut/releases
 
 ## Updates & Safety
 
-- **Seamless In-App Updates** — MiniCut supports both **Stable** and **Beta** release channels directly from the app.
+- **Seamless In-App Updates** — MiniCut supports **Stable** and **Beta** release channels with compact signed binary delta patches (`.distdelta`) directly inside the app.
 - **Verified Packages** — Every update package is verified with SHA-256 checksums and Ed25519 digital signatures before installation, with automatic rollback protection if a new version fails to launch.
 - **Your Data Stays Safe** — Updating replaces only the application binaries; your projects, media catalogue, and preferences are always preserved.
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for release notes and version history.
+See [CHANGELOG.md](CHANGELOG.md) for full release notes and version history.
 
 ## Feedback & Support
 

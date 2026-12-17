@@ -5,6 +5,22 @@ All notable changes to official **MiniCut** releases will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4] - 2026-12-18
+
+> **Required Update:** This release is marked mandatory across Windows, macOS, and Linux. Existing macOS (`v1.0.3`) users are guided directly to the `v1.0.4` `.dmg` installer to migrate out of the legacy App Sandbox so future macOS updates apply seamlessly in-app.
+
+### Added
+- **Embedded MCP Streamable HTTP Server** (`127.0.0.1:<port>/mcp`) built directly into MiniCut Desktop with **29 typed AI tools** (including `project_close`, `window_manage` for multi-window editor & modal lifecycle control, and `project_manage(delete, closeIfOpen)`), **4 live resources**, inline PNG `ImageContent` frame/screenshot capture, strict loopback `Host`/`Origin` hardening, and constant-time Bearer token authentication.
+- **Settings → MCP** tab (default **OFF**, persisted across restarts) with enable toggle, port selector (`1024–65535`), rotatable 64-hex access token, and 1-click **Copy MCP config** across all 10 languages.
+- **Download installer** fallback action in the update modal when an in-app updater run cannot execute.
+- Compact signed binary delta patches (`.distdelta`, `4.2–4.7 MB`) upgrading directly from `1.0.3` to `1.0.4`.
+
+### Changed
+- **Removed standalone `minicut` CLI** (`packages/minicut_cli/`, secondary CLI binary, and installer CLI shims) in favor of the embedded MCP server.
+- Unified all 5 desktop **Settings** tabs (`General`, `Editor`, `System`, `MCP`, `Updates`) with collapsible Inspector-style sections (`SettingsSection`) and dimmed disabled states.
+- Upgraded native **MC Engine** (`e0d9568c`, C ABI v2): hardened Windows D3D11 preview multithreading (`ID3D11Multithread`) & MSAA rasterizer/blend states, aligned `ImageResize` buffers, improved `PathTessellator` stability, and lock-free canvas vector geometry evaluation.
+- Upgraded packaging & native updater runtime to **Distributor `1.0.5`** and disabled legacy macOS Release App Sandbox so future macOS releases self-update in-app cleanly.
+
 ## [1.0.3] - 2026-12-17
 
 ### Added
