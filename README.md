@@ -1,8 +1,37 @@
-# MiniCut
+<p align="center">
+  <img src="assets/app-icon.svg" alt="MiniCut Logo" width="76" height="76">
+</p>
 
-**MiniCut** is a fast, modern cross-platform video editor for Windows, macOS, and Linux. Designed with a clean, distraction-free workspace and a GPU-accelerated native media engine (**MC Engine**), MiniCut brings multi-track editing, procedural vector shapes, word-timed animated captions, color grading, visual effects, and built-in **MCP** AI automation together in one lightweight desktop app.
+<h1 align="center">MiniCut</h1>
 
-[Download Latest Release](https://github.com/vantu03/minicut/releases/latest) · [All Releases](https://github.com/vantu03/minicut/releases) · [Changelog](CHANGELOG.md) · [Report an Issue](https://github.com/vantu03/minicut/issues)
+<p align="center">
+  <strong>Fast, free cross-platform video editor with GPU-accelerated MC Engine &amp; built-in MCP AI automation.</strong><br>
+  <sub>Trình chỉnh sửa video đa nền tảng miễn phí — tăng tốc GPU (MC Engine) &amp; điều khiển bằng AI qua MCP.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe">
+    <img src="assets/download-windows.svg" alt="Download MiniCut for Windows (.exe x64)" width="236">
+  </a>
+  &nbsp;
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg">
+    <img src="assets/download-macos.svg" alt="Download MiniCut for macOS (.dmg Apple Silicon)" width="236">
+  </a>
+  &nbsp;
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.deb">
+    <img src="assets/download-linux.svg" alt="Download MiniCut for Linux (.deb x64)" width="236">
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>v1.0.5</strong> ·
+    <a href="#download">Portable &amp; Other Formats (.zip / .pkg / .rpm / setup)</a> ·
+    <a href="https://github.com/vantu03/minicut/releases">All Releases</a> ·
+    <a href="CHANGELOG.md">Changelog</a> ·
+    <a href="https://github.com/vantu03/minicut/issues">Report an Issue</a>
+  </sub>
+</p>
 
 <p align="center">
   <img src="assets/editor-workspace.webp" alt="MiniCut Desktop Editor — Multi-Track Timeline, Effects Catalogue, Color Grading & Real-Time GPU Preview" width="100%">
@@ -61,15 +90,25 @@ Enable the local MCP server in **Settings → MCP** (disabled by default) and cl
 }
 ```
 
-## Download
+<a id="download"></a>
+## Download / Tải xuống (v1.0.5)
 
 Official builds are distributed through [GitHub Releases](https://github.com/vantu03/minicut/releases). Every installation is self-contained and requires no external runtime or developer dependencies.
 
-| Platform | Requirements | Supported Architectures |
-| --- | --- | --- |
-| **Windows** | Windows 10 (19041+) / Windows 11 | `x64` |
-| **macOS** | macOS 13.3 (Ventura) or later | Apple Silicon (`arm64`) |
-| **Linux** | glibc 2.31+ (Ubuntu 20.04+ / equivalent) | `x64` |
+| Platform | Recommended Installer | Other Formats | Requirements |
+| --- | --- | --- | --- |
+| **Windows (`x64`)** | [**Setup `.exe`** (54 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe) | [Portable `.zip` (58 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Disk Image `.dmg`** (53 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg) | [Installer `.pkg` (53 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.pkg) · [Portable `.zip` (54 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.deb) | [Fedora/RHEL `.rpm` (55 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.rpm) · [Universal `setup` (59 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-setup) · [Portable `.tar.zst` (55 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-portable.tar.zst) | glibc 2.31+ (Ubuntu 20.04+ / equivalent) |
+
+<details>
+<summary><strong>First-run security notice (Windows SmartScreen / macOS Gatekeeper) · Lưu ý khi mở lần đầu</strong></summary>
+
+Because MiniCut is an independent free release not yet signed with a paid OS code-signing certificate, your OS may show an "unrecognized app" prompt on first launch:
+- **Windows:** Click **More info** (*Thông tin khác*) → **Run anyway** (*Vẫn chạy*).
+- **macOS:** If macOS blocks opening the app, go to **System Settings → Privacy & Security** and click **Open Anyway**, or run `xattr -cr /Applications/MiniCut.app` in Terminal.
+
+</details>
 
 - **Latest Stable:** https://github.com/vantu03/minicut/releases/latest
 - **All Releases (Stable & Beta):** https://github.com/vantu03/minicut/releases
