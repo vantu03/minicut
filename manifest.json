@@ -2,19 +2,148 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-18T00:40:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.4",
+  "updated_at": "2026-12-18T20:12:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.5",
   "channels": {
     "stable": {
-      "latest_version": "1.0.4",
-      "min_supported_version": "1.0.4"
+      "latest_version": "1.0.5",
+      "min_supported_version": "1.0.5"
     },
     "beta": {
-      "latest_version": "1.0.4",
-      "min_supported_version": "1.0.4"
+      "latest_version": "1.0.5",
+      "min_supported_version": "1.0.5"
     }
   },
   "releases": [
+    {
+      "version": "1.0.5",
+      "build_number": 6,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "required",
+      "published_at": "2026-12-18T20:12:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.5",
+      "notes": {
+        "vi": "• Bổ sung tách phông màu Chroma Key (Video → Background) với lõi GPU/CPU 3 bước (Strength, Shadow, Feather edge, Clean up edge), hỗ trợ keyframe, công cụ chấm màu vòng tròn 100px và MCP mode: \"chroma\".\n• Hỗ trợ nhập tệp phụ đề (.srt / .vtt / .ass) trực tiếp vào thư viện Media kèm nhận diện thời lượng và kéo thả lên timeline tự động tách thành chuỗi TextClip nối tiếp.\n• Nâng cấp lớn lõi MC Engine: xuất video GPU song song & mã hóa HDR 10-bit zero-copy, tách nền mở rộng biên trên GPU, Metal render-pass & MTLSharedEvent, ANGLE + cache shader DXBC bền vững trên Windows, sửa giải mã HW & tua Open-GOP, tối ưu âm thanh, AVX2/NEON SIMD và biên dịch tăng dần O(1).\n• Cải tiến UX desktop: hộp thoại chọn tệp gốc luôn nổi trên cửa sổ Windows/Linux, dot chọn màu ngang sắc nét cho HSL/Curves, kéo liên tục không ngắt, chạm để đặt Pivot, đồng bộ header/keyframe tổng và hỗ trợ cập nhật trực tiếp siêu gọn (~4.7–5.5 MB từ v1.0.4) trên cả Windows, macOS và Linux.",
+        "en": "• Added Chroma Key (Green Screen) in Video → Background powered by a 3-pass GPU/CPU pipeline (Strength, Shadow, Feather edge, Clean up edge), full keyframe animation, a 100px hollow-ring color picker, and MCP mode: \"chroma\".\n• Added subtitle file import (.srt / .vtt / .ass) to the Media Library with automatic duration probing and drag-to-timeline expansion into sequential TextClips.\n• Major MC Engine upgrade: parallel GPU export & 10-bit HDR zero-copy encoding, GPU separable matte expansion, Metal render-pass compositing & MTLSharedEvent pipelining, hardened Windows ANGLE with persistent DXBC shader cache, hardware decoder binding & Open-GOP seek fixes, audio stage ordering & dissolve crossfade, AVX2/NEON SIMD, 120Hz preview coalescing, and O(1) incremental compile.\n• Refined desktop UX: native parent-modal file pickers on Windows & Linux, crisp horizontal color dots for HSL/Curves with continuous drag capture, click-to-place Pivot, unified Inspector master keyframe headers, and compact ~4.7–5.5 MB signed in-app deltas from v1.0.4 across Windows, macOS, and Linux.",
+        "zh": "• 在「视频 → 背景」中新增色度抠像（Chroma Key），内置 3 通道 GPU/CPU 管线（强度、阴影、边缘羽化、边缘清理）、关键帧动画、100px 环形取色器及 MCP mode: \"chroma\"。\n• 支持导入 .srt / .vtt / .ass 字幕文件到媒体库并自动探测时长，拖入时间线即可展开为连续的 TextClip 字幕片段。\n• MC Engine 重大升级：跨平台并行 GPU 导出与 10-bit HDR 零拷贝编码、GPU 可分离遮罩扩展、Metal 渲染通道合成与 MTLSharedEvent 流水线、Windows ANGLE 与持久化 DXBC 着色器缓存、硬件解码与 Open-GOP 寻址修复、音频阶段与交叉淡化优化、AVX2/NEON SIMD、120Hz 预览合并及 O(1) 增量编译。\n• 优化桌面端体验：Windows/Linux 原生父窗口模态文件选择器、HSL/曲线清晰横向色点与连续拖拽捕获、点击定位 Pivot、统一属性面板总关键帧标题，以及 Windows/macOS/Linux 从 v1.0.4 升级的 4.7–5.5 MB 签名差分更新。",
+        "ja": "• 「Video → Background」に 3 パス GPU/CPU パイプラインによるクロマキー（Chroma Key：Strength / Shadow / Feather edge / Clean up edge）、キーフレーム、100px リング型スポイト、MCP mode: \"chroma\" を追加。\n• 字幕ファイル（.srt / .vtt / .ass）のメディアライブラリ取り込みに対応し、タイムラインへのドラッグで連続する TextClip へ自動展開。\n• MC Engine を大幅刷新：並列 GPU 書き出し・10-bit HDR ゼロコピーエンコード、GPU 分離マット拡張、Metal レンダーパス合成と MTLSharedEvent、Windows ANGLE と永続 DXBC シェーダーキャッシュ、HW デコーダと Open-GOP シーク修正、オーディオ処理改善、AVX2/NEON SIMD、120Hz プレビュー統合、O(1) 差分コンパイル。\n• デスクトップ UX 改善：Windows/Linux の親モーダルファイル選択ダイアログ、HSL/カーブの鮮明なカラー選択ドットと連続ドラッグ保持、クリック配置 Pivot、インスペクターのマスターキーフレーム統一、v1.0.4 からの約 4.7〜5.5 MB 署名付きデルタ更新に対応（Windows/macOS/Linux）。",
+        "ko": "• Video → Background에 3패스 GPU/CPU 파이프라인 기반 크로마키(Chroma Key: 강도, 그림자, 가장자리 페더, 가장자리 정리), 키프레임, 100px 링 스포이드, MCP mode: \"chroma\"를 추가했습니다.\n• 자막 파일(.srt / .vtt / .ass) 미디어 라이브러리 가져오기 및 길이 자동 감지를 지원하며, 타임라인에 드래그하면 연속된 TextClip으로 자동 전개됩니다.\n• MC Engine 대규모 업그레이드: 병렬 GPU 내보내기 및 10비트 HDR 제로카피 인코딩, GPU 분리 매트 확장, Metal 렌더 패스 합성 및 MTLSharedEvent, Windows ANGLE 영구 DXBC 셰이더 캐시, 하드웨어 디코더/Open-GOP 시크 수정, 오디오 스테이지·크로스페이드 개선, AVX2/NEON SIMD, 120Hz 프리뷰 병합, O(1) 증분 컴파일.\n• 데스크톱 UX 개선: Windows/Linux 네이티브 부모 모달 파일 선택기, 선명한 HSL/커브 가로 색상 도트 및 끊김 없는 드래그 캡처, 클릭 Pivot 배치, 통합 인스펙터 마스터 키프레임, 그리고 Windows/macOS/Linux v1.0.4 대비 4.7~5.5 MB 서명 델타 인앱 업데이트 지원.",
+        "fr": "• Ajout de l'incrustation Chroma Key dans Vidéo → Arrière-plan avec pipeline GPU/CPU en 3 passes (Intensité, Ombre, Contour progressif, Nettoyage des bords), images clés, pipette annulaire 100 px et MCP mode: \"chroma\".\n• Import de sous-titres (.srt / .vtt / .ass) dans la médiathèque avec détection de durée et glisser-déposer sur la timeline en clips texte séquentiels.\n• Mise à niveau majeure du moteur MC Engine : export GPU parallèle et encodage HDR 10 bits zéro-copie, dilatation de masque GPU séparable, Metal render-pass et MTLSharedEvent, ANGLE Windows avec cache de shaders DXBC persistant, correctifs décodeur matériel/Open-GOP, audio, AVX2/NEON SIMD, fusion 120 Hz et compilation incrémentale O(1).\n• Améliorations desktop : sélecteurs de fichiers modaux natifs sur Windows/Linux, pastilles de couleur HSL/Courbes nettes avec glissement continu, Pivot par clic, en-têtes d'images clés unifiés et patchs delta signés de 4,7 à 5,5 Mo depuis la v1.0.4 sur Windows, macOS et Linux.",
+        "de": "• Chroma Key (Greenscreen) unter Video → Hintergrund mit 3-Pass-GPU/CPU-Pipeline (Stärke, Schatten, Kante weichzeichnen, Kantenbereinigung), Keyframes, 100px-Ring-Pipette und MCP mode: \"chroma\" hinzugefügt.\n• Untertitel-Import (.srt / .vtt / .ass) in die Mediathek mit automatischer Dauererkennung und Drag-and-Drop in sequenzielle TextClips auf der Timeline.\n• Großes MC-Engine-Upgrade: paralleler GPU-Export & 10-Bit-HDR-Zero-Copy-Encoding, GPU-separierbare Matte-Erweiterung, Metal Render-Pass & MTLSharedEvent, stabiles Windows-ANGLE mit persistentem DXBC-Shader-Cache, HW-Decoder- & Open-GOP-Seek-Fixes, Audio-Optimierungen, AVX2/NEON-SIMD, 120-Hz-Coalescing und O(1)-Inkremental-Compile.\n• Desktop-UX-Feinschliff: native modale Dateidialoge unter Windows/Linux, scharfe horizontale HSL-/Kurven-Farbpunkte mit durchgängigem Drag-Capture, Klick-Pivot, einheitliche Master-Keyframe-Header und kompakte 4,7–5,5 MB Delta-In-App-Updates ab v1.0.4 für Windows, macOS und Linux.",
+        "es": "• Nuevo Chroma Key (pantalla verde) en Vídeo → Fondo con motor GPU/CPU de 3 pasadas (Intensidad, Sombra, Difuminar borde, Limpiar borde), fotogramas clave, cuentagotas circular de 100 px y MCP mode: \"chroma\".\n• Importación de subtítulos (.srt / .vtt / .ass) a la biblioteca multimedia con detección de duración y expansión automática a TextClips secuenciales al arrastrar a la línea de tiempo.\n• Gran actualización de MC Engine: exportación GPU paralela y codificación HDR 10-bit sin copias, expansión de máscara separable en GPU, composición Metal render-pass y MTLSharedEvent, ANGLE reforzado en Windows con caché DXBC persistente, correcciones de decodificación HW y búsqueda Open-GOP, mejoras de audio, AVX2/NEON SIMD, fusión 120 Hz y compilación incremental O(1).\n• Mejoras de escritorio: selectores de archivos modales nativos en Windows y Linux, puntos de color HSL/Curvas nítidos con arrastre continuo, Pivot con un clic, cabeceras de fotogramas clave unificadas y parches delta firmados de 4,7–5,5 MB desde v1.0.4 en Windows, macOS y Linux.",
+        "pt": "• Novo Chroma Key em Vídeo → Fundo com pipeline GPU/CPU de 3 passagens (Intensidade, Sombra, Suavizar borda, Limpar borda), keyframes, conta-gotas anelar de 100 px e MCP mode: \"chroma\".\n• Importação de legendas (.srt / .vtt / .ass) na biblioteca de mídia com detecção de duração e expansão automática em TextClips sequenciais ao arrastar para a linha do tempo.\n• Grande atualização do MC Engine: exportação GPU paralela e codificação HDR 10 bits zero-copy, expansão de máscara separável em GPU, composição Metal render-pass e MTLSharedEvent, ANGLE Windows com cache DXBC persistente, correções de decodificação HW e seek Open-GOP, áudio aprimorado, AVX2/NEON SIMD, coalescing 120 Hz e compilação incremental O(1).\n• UX de desktop aprimorada: seletores de arquivos modais nativos no Windows/Linux, pontos de cor HSL/Curvas nítidos com arraste contínuo, Pivot com clique, cabeçalhos de keyframe unificados e patches delta assinados de 4,7–5,5 MB a partir da v1.0.4 no Windows, macOS e Linux.",
+        "ru": "• Добавлен хромакей (Chroma Key) в Видео → Фон на базе 3-проходного GPU/CPU конвейера (Сила, Тень, Размытие края, Очистка края), с ключевыми кадрами, кольцевой пипеткой 100px и MCP mode: \"chroma\".\n• Импорт субтитров (.srt / .vtt / .ass) в медиатеку с определением длительности и автоматическим разворачиванием в цепочку TextClip при перетаскивании на таймлайн.\n• Крупное обновление MC Engine: параллельный GPU-экспорт и 10-битное HDR zero-copy кодирование, GPU-расширение масок, Metal render-pass и MTLSharedEvent, усиленный Windows ANGLE с постоянным кэшем шейдеров DXBC, исправления HW-декодирования и перемотки Open-GOP, доработка звука, AVX2/NEON SIMD, 120 Гц коалесцинг и O(1) инкрементальная компиляция.\n• Улучшения интерфейса: нативные модальные диалоги выбора файлов в Windows и Linux, чёткие цветовые точки HSL/Кривых с непрерывным перетаскиванием, установка Pivot кликом, единые заголовки ключевых кадров и компактные дельта-патчи 4,7–5,5 МБ с v1.0.4 для Windows, macOS и Linux."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe",
+          "sha256": "d63bdae7edd0c2088468b36d2475e4041a829d1f6d336e33b720e9828d99403f",
+          "size": 53654274,
+          "signature": "qUCfCJzOyyiSMLcRRiQ3k1xzETQo2kxlReF15eNVGNvm+z6sZUyfFTMIbBQynTNqGIH20PS5EpoHpogWtp4YAQ==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-from-1.0.4-windows-x64.distdelta",
+              "sha256": "b98685ec782aee28c6939f2bcfc88db1c18f6eb557ae5334cc054c55ae25b254",
+              "size": 4940877
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg",
+          "sha256": "cf2bcc80ece2b6f793ba03e59dc0cfe1756be1e2013a5f058775342fba6c6c5f",
+          "size": 49514869,
+          "signature": "elOp8cCF6KNW/YqV21JXmYcD4A1K1+JqAmOpyTXqw4RW4gbyOczwy3ZfCnHMwvviIoWBG7yA7AvO1v5nXeuzCA==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-from-1.0.4-macos-arm64.distdelta",
+              "sha256": "e0af4eb50355c236d9475578790dcf2b2fbe417711313efe69a300118c1b2b88",
+              "size": 5321370
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-setup",
+          "sha256": "d6e8c73616f659c89999e16dad16760a466d4db286043a810a657897eb455b8f",
+          "size": 57572709,
+          "signature": "ivXiOnAVcEW9tns02Aybp9XKhKNTKqK5Yszdblc7UC4vfknHRamOQA4KWiQzBL7dyNxDKcHi1Ikbfq+Pt+JgBw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-from-1.0.4-linux-x64.distdelta",
+              "sha256": "d55501918e6b706127a73d3a392a9973dcd960fa2d2ba617dce88d94c47934af",
+              "size": 5713532
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.4",
       "build_number": 5,

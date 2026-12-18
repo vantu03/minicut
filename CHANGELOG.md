@@ -5,6 +5,25 @@ All notable changes to official **MiniCut** releases will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.5] - 2026-12-18
+
+> **Required Update:** This release is marked mandatory across Windows, macOS, and Linux (`min_supported_version: 1.0.5`). Existing `v1.0.4` installations on all three platforms—including unsandboxed macOS—upgrade seamlessly in-app using compact `4.7–5.5 MB` signed binary delta patches (`.distdelta`).
+
+### Added
+- **Chroma Key (Green Screen)** (`Video → Background` / `background.removal.chroma`) powered by a built-in 3-pass GPU/CPU CapCut-compatible pipeline (**Strength**, **Shadow**, **Feather edge**, **Clean up edge**) with keyframe animation, live parameter fast-path, a 100px hollow-ring preview color picker (click/release confirm), 10-language localization, and MCP `mode: "chroma"` support.
+- **Subtitle Import (`.srt` / `.vtt` / `.ass`)** into the Media Library with automatic duration probing and drag-to-timeline expansion into sequential `TextClip` captions.
+- Compact signed binary delta patches (`.distdelta`, `4.7–5.5 MB`) upgrading directly from `1.0.4` to `1.0.5` on Windows, macOS, and Linux.
+
+### Changed & Improved
+- **Major Native MC Engine Upgrade (`d240dcd2`, C ABI v2 — 24 engine commits since v1.0.4):**
+  - Cross-platform parallel GPU export pipeline, 1.5 B/px worker readback, and 10-bit GPU zero-copy HDR encoding with fast HDR LUTs.
+  - GPU separable matte expansion, Metal render-pass compositing with `MTLSharedEvent` pipelining, and Apple/D3D11 resource lifecycle fixes.
+  - Strict Windows ANGLE validation, persistent DXBC shader cache, and hardware decoder device binding + Open-GOP / Long-GOP seek fixes.
+  - Audio processing stage ordering & dissolve crossfade, DSP denormal guards, AVX2/NEON SIMD optimizations, static shape/sticker caching, 120Hz preview command coalescing, RAM-aware 4K image cache, and O(1) incremental compilation.
+- **Desktop UX & Reliability:**
+  - Native parent-window modal file pickers on **Windows** (`IFileDialog`) and **Linux** (`GtkFileDialog` / `GtkFileChooserNative`) so dialogs never fall behind the editor window.
+  - Crisp horizontal color dot selectors for **Color HSL** & **Curves**, unified continuous drag capture across Curves and Shape handles, click-to-place **Pivot**, and consistent Inspector master keyframe & collapsible section headers.
+
 ## [1.0.4] - 2026-12-18
 
 > **Required Update:** This release is marked mandatory across Windows, macOS, and Linux. Existing macOS (`v1.0.3`) users are guided directly to the `v1.0.4` `.dmg` installer to migrate out of the legacy App Sandbox so future macOS updates apply seamlessly in-app.
