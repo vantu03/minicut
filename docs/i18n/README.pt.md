@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Baixar MiniCut para Windows (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="Baixar MiniCut para macOS (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Baixar MiniCut para Linux (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.0.5</strong> ·
+    <strong>v1.0.6</strong> ·
     <a href="#download">Outros formatos (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">Primeiros passos</a> ·
     <a href="../features.md">Recursos</a> ·
@@ -81,18 +81,18 @@ Medidos em estação desktop (**AMD Ryzen 5 5500 · NVIDIA GeForce RTX 5070 · 3
 | **Gráficos vetoriais (1080p, 64 caminhos)** | **0,22 ms / quadro (`4.533 fps`)** | Trim Path `0,14 ms` (`7.151 fps`) · Zoom 16× `0,14 ms` |
 | **Texto e legendas animadas (1080p)** | **0,075 – 0,091 ms / quadro** | Estático `0,077 ms` · Palavra `0,075 ms` · Caractere `0,091 ms` |
 | **Efeitos de áudio e voz (20 s estéreo)** | **`35,6× – 2.168×` tempo real** | Reverb `272×` · Compressor `543×` · Cadeia voz `61,8×` |
-| **Tamanho do instalador e atualização** | **~53 – 55 MB completo · 4,7 – 5,5 MB patch** | Independente; atualização v1.0.4 → v1.0.5 = `9,2% – 10,7%` |
+| **Tamanho do instalador e atualização** | **~53 – 55 MB completo · 2,8 – 3,1 MB patch** | Independente; atualização v1.0.5 → v1.0.6 = `5,0% – 6,6%` |
 
 ---
 
 <a id="download"></a>
-## Download (v1.0.5)
+## Download (v1.0.6)
 
 | Plataforma | Instalador recomendado | Outros formatos | Requisitos |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Setup `.exe`** (54,0 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe) | [Portátil `.zip` (58,2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Imagem `.dmg`** (53,2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg) | [`.pkg` (53,4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.pkg) · [Portátil `.zip` (54,4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (54,9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.deb) | [`.rpm` (54,9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.rpm) · [`setup` (58,5 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-setup) · [`.tar.zst` (54,9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-portable.tar.zst) | Linux `x64` |
+| **Windows (`x64`)** | [**Setup `.exe`** (54,0 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-setup.exe) | [Portátil `.zip` (58,2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Imagem `.dmg`** (53,2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.dmg) | [`.pkg` (53,4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.pkg) · [Portátil `.zip` (54,4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (54,9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64.deb) | [`.rpm` (54,9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64.rpm) · [`setup` (58,5 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64-setup) · [`.tar.zst` (54,9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64-portable.tar.zst) | Linux `x64` |
 
 > **Aviso de primeira execução:** MiniCut é um lançamento gratuito independente sem certificado pago do SO. No Windows: **Mais informações → Executar mesmo assim**. No macOS: **Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim** ou `xattr -cr /Applications/MiniCut.app`.
 

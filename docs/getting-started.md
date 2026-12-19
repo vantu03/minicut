@@ -6,17 +6,17 @@ This guide walks you through installing MiniCut, understanding the editor worksp
 
 ## 1. Install MiniCut
 
-Download the latest release (`v1.0.5`) from the [MiniCut Releases page](https://github.com/vantu03/minicut/releases/latest).
+Download the latest release (`v1.0.6`) from the [MiniCut Releases page](https://github.com/vantu03/minicut/releases/latest).
 
 ### Windows (`x64` — Windows 10 19041+ / Windows 11)
-- **Recommended (`setup.exe`):** Download `MiniCut-1.0.5-windows-x64-setup.exe` and double-click to install. Creates Start Menu and Desktop shortcuts and enables seamless in-app updates.
-- **Portable (`.zip`):** Extract `MiniCut-1.0.5-windows-x64-portable.zip` to any writable folder and run `minicut.exe`.
+- **Recommended (`setup.exe`):** Download `MiniCut-1.0.6-windows-x64-setup.exe` and double-click to install. Creates Start Menu and Desktop shortcuts and enables seamless in-app updates.
+- **Portable (`.zip`):** Extract `MiniCut-1.0.6-windows-x64-portable.zip` to any writable folder and run `minicut.exe`.
 - **First-run SmartScreen prompt:** Because MiniCut is a free independent app without a paid Windows signing certificate yet, click **More info** → **Run anyway**.
 
 ### macOS (`arm64` — Apple Silicon M1/M2/M3/M4, macOS 13.3+)
-- **Recommended (`.dmg`):** Open `MiniCut-1.0.5-macos-arm64.dmg` and drag **MiniCut.app** into **Applications**.
-- **Package installer (`.pkg`):** Double-click `MiniCut-1.0.5-macos-arm64.pkg` to install directly into `/Applications`.
-- **Portable (`.zip`):** Extract `MiniCut-1.0.5-macos-arm64-portable.zip` and move `MiniCut.app` to `/Applications` or `~/Applications`.
+- **Recommended (`.dmg`):** Open `MiniCut-1.0.6-macos-arm64.dmg` and drag **MiniCut.app** into **Applications**.
+- **Package installer (`.pkg`):** Double-click `MiniCut-1.0.6-macos-arm64.pkg` to install directly into `/Applications`.
+- **Portable (`.zip`):** Extract `MiniCut-1.0.6-macos-arm64-portable.zip` and move `MiniCut.app` to `/Applications` or `~/Applications`.
 - **First-run Gatekeeper prompt:** If macOS blocks launching MiniCut on first open, go to **System Settings → Privacy & Security** and click **Open Anyway**, or run:
   ```sh
   xattr -cr /Applications/MiniCut.app
@@ -25,18 +25,18 @@ Download the latest release (`v1.0.5`) from the [MiniCut Releases page](https://
 ### Linux (`x64` — Ubuntu 20.04+ / Debian / Fedora / Arch / equivalent)
 - **Ubuntu / Debian (`.deb`):**
   ```sh
-  sudo apt install ./MiniCut-1.0.5-linux-x64.deb
+  sudo apt install ./MiniCut-1.0.6-linux-x64.deb
   ```
 - **Fedora / RHEL (`.rpm`):**
   ```sh
-  sudo dnf install ./MiniCut-1.0.5-linux-x64.rpm
+  sudo dnf install ./MiniCut-1.0.6-linux-x64.rpm
   ```
 - **Universal Per-User Installer (`-setup`, no `sudo` needed):**
   ```sh
-  chmod +x MiniCut-1.0.5-linux-x64-setup
-  ./MiniCut-1.0.5-linux-x64-setup
+  chmod +x MiniCut-1.0.6-linux-x64-setup
+  ./MiniCut-1.0.6-linux-x64-setup
   ```
-- **Portable (`.tar.zst`):** Extract `MiniCut-1.0.5-linux-x64-portable.tar.zst` and run `minicut`.
+- **Portable (`.tar.zst`):** Extract `MiniCut-1.0.6-linux-x64-portable.tar.zst` and run `minicut`.
 
 ---
 

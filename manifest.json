@@ -2,19 +2,148 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-18T20:12:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.5",
+  "updated_at": "2026-12-19T16:40:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.6",
   "channels": {
     "stable": {
-      "latest_version": "1.0.5",
+      "latest_version": "1.0.6",
       "min_supported_version": "1.0.5"
     },
     "beta": {
-      "latest_version": "1.0.5",
+      "latest_version": "1.0.6",
       "min_supported_version": "1.0.5"
     }
   },
   "releases": [
+    {
+      "version": "1.0.6",
+      "build_number": 7,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-19T16:40:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.6",
+      "notes": {
+        "vi": "• Kéo cắt/thay đổi độ dài clip, điểm chuyển cảnh và số liệu trên timeline luôn mượt và không bị ngắt khi chuột di chuyển ra ngoài vùng timeline.\n• Cải thiện thao tác trên khung xem trước: tự ẩn nút kéo góc khi clip quá nhỏ để dễ di chuyển, hỗ trợ chụm/mở 2 ngón trên trackpad để phóng to/thu nhỏ ở bất kỳ vị trí nào trong khung xem trước và thống nhất luồng tiêu điểm để phím Xóa / Hoàn tác / Làm lại luôn hoạt động ổn định.\n• Tối ưu bảng thuộc tính: các mục hiệu ứng tuỳ chọn (Nền, Mặt nạ, Viền, Đổi giọng, Phụ đề động) mặc định tắt gọn khi chưa dùng, tab Chuyển động mặc định mở sẵn để xem nhanh, Chroma Key mặc định chọn màu phông xanh (#00B140), bổ sung nút Đặt lại đồng nhất cho mọi nhóm, sửa vị trí keyframe Pivot thẳng hàng sau X/Y và thu gọn nút khóa tỷ lệ Scale.\n• Cố định thanh tiến trình tải cập nhật trong hộp thoại cập nhật và hỗ trợ bản vá siêu nhẹ (~2.8–3.1 MB từ v1.0.5).",
+        "en": "• Uninterrupted timeline editing: clip trim, roll, transition resize, and value stepper drags now stay active even when the pointer moves outside the timeline.\n• Smarter preview & focus controls: tiny selected clips automatically hide corner resize handles so moving stays effortless, two-finger trackpad pinch-to-zoom works anywhere inside the preview panel, and unified focus keeps Delete / Undo / Redo reliable after Inspector or Library actions.\n• Cleaner Inspector defaults & layout: optional effect sections (Background, Mask, Stroke, Voice Changer, Caption) start off and collapsed until enabled while Motion stays open for quick browsing, Chroma Key defaults to green screen (#00B140) with sliders ready immediately, every editable section includes a consistent Reset button, Pivot keyframes align cleanly after X/Y, and Scale uses a compact uniform-lock button.\n• Pinned update download progress outside scrollable release notes, with tiny ~2.8–3.1 MB incremental updates from v1.0.5.",
+        "zh": "• 时间线拖拽不断流：裁剪、滚移片段边缘、调整转场时长与数值微调在鼠标移出时间线区域后仍可顺畅继续。\n• 预览与快捷键体验升级：画面中过小的选中片段会自动隐藏角部缩放点以便直接拖动，在预览区任意位置均支持双指触控板缩放，统一焦点管理确保删除/撤销/重做始终响应。\n• 属性面板更整洁一致：背景、遮罩、描边、变声与动态字幕默认关闭折叠，动画标签默认展开便于浏览，色度抠像默认绿幕（#00B140）并立即可调，所有可编辑分组统一配备重置按钮，Pivot 关键帧对齐到 X/Y 后方，Scale 改为紧凑等比锁定按钮。\n• 更新弹窗进度条固定置底显示不随更新日志滚动，从 v1.0.5 升级仅需约 2.8–3.1 MB 轻量补丁。",
+        "ja": "• タイムライン操作の途切れを解消：クリップのトリム、ロール、トランジション調整、数値ステッパーはポインタがタイムライン外へ出ても操作を維持します。\n• プレビューと操作性の改善：極小クリップ選択時に四隅ハンドルを自動非表示にして移動しやすくし、プレビュー内どこでもトラックパッドのピンチ拡大縮小に対応。削除・元に戻す・やり直しのフォーカス挙動を統一しました。\n• インスペクターの整理：背景・マスク・ストローク・ボイスチェンジャー・キャプションは初期オフ＆折りたたみ、モーションは閲覧しやすいよう初期展開。クロマキーはグリーンバック（#00B140）を既定にし、全セクションにリセットボタンを統一、Pivot キーフレームを X/Y の右へ整列、Scale をコンパクトな比率ロックボタンに変更。\n• 更新ダイアログの進捗バーを固定表示し、v1.0.5 からの約 2.8〜3.1 MB の軽量差分更新に対応。",
+        "ko": "• 끊김 없는 타임라인 편집: 클립 트림, 롤, 전환 길이 조절 및 값 스테퍼 드래그가 마우스가 타임라인 밖으로 나가도 유지됩니다.\n• 프리뷰 및 포커스 개선: 매우 작은 클립 선택 시 모서리 크기 조절 점을 자동 숨김 처리해 이동이 쉬워졌으며, 프리뷰 영역 어디서나 트랙패드 두 손가락 확대/축소를 지원하고 삭제/실행 취소/다시 실행 단축키 동작을 일관되게 통합했습니다.\n• 인스펙터 정리: 배경·마스크·외곽선·보이스 체인저·자막은 기본 꺼짐/접힘 상태로 두고 모션 탭은 바로 탐색할 수 있게 열어두었습니다. 크로마키는 그린 스크린(#00B140)을 기본 선택하고, 모든 편집 섹션에 초기화 버튼을 통일했으며, Pivot 키프레임을 X/Y 뒤로 정렬하고 Scale을 간결한 비율 잠금 버튼으로 개선했습니다.\n• 업데이트 진행률 표시줄을 고정 배치했으며, v1.0.5에서 약 2.8~3.1 MB의 초경량 증분 업데이트를 지원합니다.",
+        "fr": "• Montage timeline ininterrompu : le rognage, le décalage de coupe, le redimensionnement des transitions et les boutons pas-à-pas restent actifs même hors de la timeline.\n• Aperçu et raccourcis améliorés : les très petits éléments masquent automatiquement leurs poignées d'angle pour faciliter le déplacement, le zoom par pincement au pavé tactile fonctionne partout dans l'aperçu et Supprimer / Annuler / Rétablir répondent de manière fiable.\n• Inspecteur plus clair : les sections optionnelles (Arrière-plan, Masque, Contour, Changeur de voix, Sous-titres) démarrent désactivées et repliées tandis que Mouvement reste ouvert, Chroma Key adopte le fond vert (#00B140) par défaut, chaque section dispose d'un bouton Réinitialiser cohérent, les images clés Pivot s'alignent après X/Y et Échelle adopte un bouton compact de verrouillage uniforme.\n• Barre de progression de mise à jour épinglée et patch incrémental ultra-léger (~2,8–3,1 Mo depuis la v1.0.5).",
+        "de": "• Unterbrechungsfreie Timeline-Bearbeitung: Trimmen, Rollen, Übergangslängen und Schritt-Regler bleiben auch dann aktiv, wenn der Mauszeiger die Timeline verlässt.\n• Verbesserte Vorschau & Fokussteuerung: Sehr kleine ausgewählte Clips blenden Eck-Griffe automatisch aus, Trackpad-Zoom funktioniert überall im Vorschaufenster und Löschen / Rückgängig / Wiederholen reagieren konsistent.\n• Aufgeräumter Inspector: Optionale Effektbereiche (Hintergrund, Maske, Kontur, Stimmverzerrer, Untertitel) starten deaktiviert und eingeklappt, während Bewegung zum Stöbern geöffnet bleibt; Chroma Key wählt standardmäßig Greenscreen (#00B140); jeder bearbeitbare Bereich hat einen einheitlichen Zurücksetzen-Button; Pivot-Keyframes stehen sauber hinter X/Y und Skalierung nutzt einen kompakten Sperr-Button.\n• Fixierter Update-Fortschrittsbalken und kompakte 2,8–3,1 MB Inkremental-Updates ab v1.0.5.",
+        "es": "• Edición en línea de tiempo sin interrupciones: recortar, desplazar cortes, redimensionar transiciones y ajustar valores se mantienen activos incluso si el cursor sale de la línea de tiempo.\n• Vista previa y enfoque mejorados: los clips muy pequeños ocultan automáticamente los tiradores de esquina para moverlos con facilidad, el zoom con dos dedos en trackpad funciona en cualquier parte de la vista previa y Eliminar / Deshacer / Rehacer responden siempre de forma fiable.\n• Inspector más limpio: las secciones opcionales (Fondo, Máscara, Trazo, Cambiador de voz, Subtítulos) inician desactivadas y contraídas mientras Movimiento permanece abierto, Chroma Key usa pantalla verde (#00B140) por defecto, cada sección editable tiene botón Restablecer uniforme, los fotogramas clave de Pivot se alinean tras X/Y y Escala usa un botón compacto de bloqueo proporcional.\n• Barra de progreso de actualización fija y parches ligeros de ~2,8–3,1 MB desde v1.0.5.",
+        "pt": "• Edição contínua na linha do tempo: aparar clipes, ajustar cortes, transições e botões de passo continuam ativos mesmo quando o cursor sai da linha do tempo.\n• Pré-visualização e foco aprimorados: clipes muito pequenos ocultam automaticamente as alças de canto para facilitar o movimento, o zoom com dois dedos no trackpad funciona em toda a área de pré-visualização e Excluir / Desfazer / Refazer funcionam com consistência.\n• Inspetor mais organizado: seções opcionais (Fundo, Máscara, Contorno, Modulador de voz, Legendas) iniciam desativadas e recolhidas enquanto Movimento permanece aberto, Chroma Key usa fundo verde (#00B140) por padrão, toda seção editável traz botão Redefinir consistente, keyframes de Pivot alinham-se após X/Y e Escala ganha botão compacto de trava proporcional.\n• Barra de progresso de atualização fixa e atualizações incrementais de ~2,8–3,1 MB a partir da v1.0.5.",
+        "ru": "• Непрерывная работа на таймлайне: обрезка клипов, смещение склеек, изменение длины переходов и пошаговые поля не прерываются при выходе курсора за пределы таймлайна.\n• Улучшенный предпросмотр и фокус: у очень мелких клипов автоматически скрываются угловые маркеры для удобного перемещения, масштабирование двумя пальцами на трекпаде работает по всей области предпросмотра, а Удаление / Отмена / Повтор срабатывают стабильно.\n• Упорядоченный инспектор: необязательные разделы (Фон, Маска, Обводка, Изменение голоса, Субтитры) по умолчанию выключены и свёрнуты, вкладка Движение открыта для просмотра, хромакей сразу выбирает зелёный экран (#00B140), у всех разделов единая кнопка сброса, ключевые кадры Pivot выровнены после X/Y, а Масштаб получил компактную кнопку блокировки пропорций.\n• Индикатор загрузки обновления закреплён в окне; компактное обновление ~2,8–3,1 МБ с v1.0.5."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-setup.exe",
+          "sha256": "ec488736de91e02e8c99458ca66baa1162c943ed3b988b0dec457b9731629352",
+          "size": 53661257,
+          "signature": "ZtJksHJeyEXrDkFOuQctrcp0n25NjFS0agSoqzlyVQmStRBL+XD5qa4eg3JmkCX7bAwDxkx8GkxF1wE1MlmYDw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-from-1.0.5-windows-x64.distdelta",
+              "sha256": "7170be5d2a29fbc7fd11462e890e46a9bcc013ab6a8ef19fe3b4d233d39b8d13",
+              "size": 3050511
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.dmg",
+          "sha256": "fdfd2d072815d172c871c8f1262b8709f0b542a70230c35455682566443f7e19",
+          "size": 49514696,
+          "signature": "O66NolxJJsjN4/+4ZOYn3wn42IN6M61LxgX+mCI/T/v+x1HMF0BmU6OEzECBqROAFSCbs4yX2X5jBM8j/3LoBA==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-from-1.0.5-macos-arm64.distdelta",
+              "sha256": "ef45db619fe272d7554ba3f3f01716396205ce522a434ad9b4e7ce1ee6fb7738",
+              "size": 3251102
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64-setup",
+          "sha256": "2a966234ec17b1354de1781fb5768bf8f6c0f59ff2363ec294d12cce9fa6a39e",
+          "size": 57579756,
+          "signature": "4DUNh+sYe1BbpjmoCGPQ2zvTlRycnRAMxT7erdGRFvUBR8cJEojqV5emAnpU/p6jwuB+jLwGQ4c/oQbYWvebDg==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-from-1.0.5-linux-x64.distdelta",
+              "sha256": "51fcce360f45f2385f42dbe4ded13debde032c937def54c18c4bb596f777c9eb",
+              "size": 2899801
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.5",
       "build_number": 6,

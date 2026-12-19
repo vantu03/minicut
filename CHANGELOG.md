@@ -2,6 +2,22 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.0.6] - 2026-12-19
+
+> **Recommended Update:** Existing `v1.0.5` users upgrade smoothly in-app using compact incremental updates (`2.8–3.1 MB`, only `5.0%–6.6%` of the full installer). Users on `v1.0.4` or older remain required to update.
+
+### Improved & Fixed
+- **Uninterrupted Timeline Interactions:** Clip trimming, roll edits, transition duration resizing, and numeric value steppers now keep drag capture and resize cursor feedback even when the mouse pointer moves outside the timeline area.
+- **Preview Canvas & Focus Reliability:**
+  - Automatically hides corner resize dots on very small selected clips on the preview canvas so moving stays effortless without accidental corner grabs.
+  - Enabled two-finger trackpad pinch-to-zoom anywhere inside the Preview panel for the selected clip, not just over its bounding box.
+  - Unified editor focus and keyboard shortcut routing so **Delete**, **Undo**, and **Redo** work consistently after editing Inspector properties or adding clips from the Media Library.
+- **Inspector Defaults, Chroma Key & Layout Polish:**
+  - Optional effect sections (**Background**, **Mask**, **Stroke**, **Voice Changer**, **Caption**) now start off and collapsed until enabled, while the **Motion** tab remains open by default for quick browsing with **None** selected.
+  - **Chroma Key** now defaults to green screen (`#00B140`) with all four refinement sliders ready immediately upon enabling, and removes extra overlay hint text from the color picker ring.
+  - Added consistent **Reset (`↺`)** buttons across every editable Inspector section, aligned **Pivot** keyframe controls cleanly after the `X` / `Y` inputs, and replaced the wide **Scale** mode tab with a compact uniform-lock toggle button.
+- **Updater Dialog:** Pinned the download progress bar outside the scrollable release notes so progress stays visible during updates.
+
 ## [1.0.5] - 2026-12-18
 
 > **Required Update:** This release is mandatory across Windows, macOS, and Linux. Existing `v1.0.4` users upgrade smoothly in-app using compact incremental updates (`4.7–5.5 MB`).

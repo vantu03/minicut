@@ -87,12 +87,12 @@ Workload: Processing a **20-second stereo 48 kHz** audio clip end-to-end through
 
 ---
 
-## 6. App Footprint & Update Bandwidth (`v1.0.5`)
+## 6. App Footprint & Update Bandwidth (`v1.0.6`)
 
 MiniCut ships as a compact, self-contained desktop download with small incremental updates so updating never requires re-downloading the entire app.
 
-| Platform | Full Installer Size | Portable Archive Size | Incremental Update (`v1.0.4 → v1.0.5`) | Update Bandwidth Saved |
+| Platform | Full Installer Size | Portable Archive Size | Incremental Update (`v1.0.5 → v1.0.6`) | Update Bandwidth Saved |
 | --- | ---: | ---: | ---: | ---: |
-| **Windows (`x64`)** | `54.0 MB` (`.exe`) | `58.2 MB` (`.zip`) | **`4.71 MB`** | **`90.8%` smaller** |
-| **macOS (`arm64`)** | `53.2 MB` (`.dmg`) | `54.4 MB` (`.zip`) | **`5.07 MB`** | **`89.3%` smaller** |
-| **Linux (`x64`)** | `54.9 MB` (`.deb`) | `54.9 MB` (`.tar.zst`) | **`5.45 MB`** | **`90.1%` smaller** |
+| **Windows (`x64`)** | `54.0 MB` (`.exe`) | `58.2 MB` (`.zip`) | **`2.91 MB`** | **`94.3%` smaller** |
+| **macOS (`arm64`)** | `53.2 MB` (`.dmg`) | `54.4 MB` (`.zip`) | **`3.10 MB`** | **`93.4%` smaller** |
+| **Linux (`x64`)** | `54.9 MB` (`.deb`) | `54.9 MB` (`.tar.zst`) | **`2.77 MB`** | **`95.0%` smaller** |

@@ -1,6 +1,6 @@
 # Complete Feature Guide
 
-MiniCut packs a full non-linear desktop video editing workflow into a clean, lightweight application. This guide summarizes every tool available in MiniCut `v1.0.5`.
+MiniCut packs a full non-linear desktop video editing workflow into a clean, lightweight application. This guide summarizes every tool available in MiniCut `v1.0.6`.
 
 ---
 

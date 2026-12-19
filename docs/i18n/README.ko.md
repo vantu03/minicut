@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Windows용 MiniCut 다운로드 (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="macOS용 MiniCut 다운로드 (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Linux용 MiniCut 다운로드 (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.0.5</strong> ·
+    <strong>v1.0.6</strong> ·
     <a href="#download">기타 형식 (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">시작하기</a> ·
     <a href="../features.md">전체 기능</a> ·
@@ -81,18 +81,18 @@
 | **벡터 그래픽 (1080p, 64 패스)** | **0.22 ms / 프레임 (`4,533 fps`)** | Trim Path `0.14 ms/f` (`7,151 fps`) · 16× 곡선 줌 `0.14 ms/f` |
 | **텍스트 및 애니메이션 자막 (1080p)** | **0.075 – 0.091 ms / 프레임** | 정적 제목 `0.077 ms` · 단어 자막 `0.075 ms` · 글자별 `0.091 ms` |
 | **오디오 이펙트 및 음성 변조 (20초)** | **실시간의 `35.6× – 2,168×`** | 리버브 `272×` · 컴프레서 `543×` · 음성 변조 체인 `61.8×` |
-| **설치 파일 및 증분 업데이트 크기** | **전체 ~53 – 55 MB · 업데이트 4.7 – 5.5 MB** | 외부 의존성 없음; v1.0.4 → v1.0.5 업데이트는 전체의 `9.2% – 10.7%` |
+| **설치 파일 및 증분 업데이트 크기** | **전체 ~53 – 55 MB · 업데이트 2.8 – 3.1 MB** | 외부 의존성 없음; v1.0.5 → v1.0.6 업데이트는 전체의 `5.0% – 6.6%` |
 
 ---
 
 <a id="download"></a>
-## 다운로드 (v1.0.5)
+## 다운로드 (v1.0.6)
 
 | 플랫폼 | 권장 설치 파일 | 기타 형식 | 시스템 요구사항 |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**설치 파일 `.exe`** (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-setup.exe) | [포터블 `.zip` (58.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**디스크 이미지 `.dmg`** (53.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.dmg) | [`.pkg` (53.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64.pkg) · [포터블 `.zip` (54.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.deb) | [`.rpm` (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64.rpm) · [`setup` (58.5 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-setup) · [`.tar.zst` (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.5/MiniCut-1.0.5-linux-x64-portable.tar.zst) | Linux `x64` |
+| **Windows (`x64`)** | [**설치 파일 `.exe`** (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-setup.exe) | [포터블 `.zip` (58.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**디스크 이미지 `.dmg`** (53.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.dmg) | [`.pkg` (53.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64.pkg) · [포터블 `.zip` (54.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64.deb) | [`.rpm` (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64.rpm) · [`setup` (58.5 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64-setup) · [`.tar.zst` (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.6/MiniCut-1.0.6-linux-x64-portable.tar.zst) | Linux `x64` |
 
 > **첫 실행 보안 알림:** 무료 독립 배포판으로 유료 OS 코드 서명 인증서가 아직 적용되지 않았습니다. Windows에서는 **추가 정보 → 실행**, macOS에서는 **시스템 설정 → 개인정보 보호 및 보안 → 확인 없이 열기** 또는 `xattr -cr /Applications/MiniCut.app`으로 실행할 수 있습니다.
 
