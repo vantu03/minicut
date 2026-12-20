@@ -2,19 +2,148 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-19T16:40:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.6",
+  "updated_at": "2026-12-20T17:21:23+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.7",
   "channels": {
     "stable": {
-      "latest_version": "1.0.6",
+      "latest_version": "1.0.7",
       "min_supported_version": "1.0.5"
     },
     "beta": {
-      "latest_version": "1.0.6",
+      "latest_version": "1.0.7",
       "min_supported_version": "1.0.5"
     }
   },
   "releases": [
+    {
+      "version": "1.0.7",
+      "build_number": 8,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-20T17:21:23+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.7",
+      "notes": {
+        "en": "• Draw vector paths directly on the Preview with Pen and Freehand. Confirm a Pen path with Enter, double-click, or by closing on the first anchor. Escape discards the draft; one completed path is one Undo step.\n• Expanded MCP timeline tools for replacing the timeline, batch editing, duplicate, replace source, move to new track, and roll edits.\n• Refined Inspector, waveform, timeline and preview interactions. Uses the same MC SDK as v1.0.6.",
+        "vi": "• Vẽ vector trực tiếp trên Preview bằng Pen và Freehand. Xác nhận Pen bằng Enter, nhấp đúp hoặc khép đường tại điểm đầu. Escape hủy bản nháp; mỗi đường vẽ hoàn chỉnh là một bước Undo.\n• Mở rộng công cụ MCP để thay thế timeline, chỉnh sửa nhiều clip, nhân bản, thay nguồn, chuyển track và roll edit.\n• Cải thiện Inspector, waveform, timeline và Preview. Giữ nguyên SDK MC của v1.0.6.",
+        "zh": "• 使用钢笔和自由绘制工具直接在预览中绘制矢量路径，支持确认、取消和撤销。\n• 扩展 MCP 时间线批量编辑、替换素材和轨道操作。\n• 改进属性面板、波形和预览交互，沿用 v1.0.6 的 MC SDK。",
+        "ja": "• プレビュー上でペンとフリーハンドによるベクターパス描画、確定、キャンセル、元に戻す操作に対応。\n• MCP のタイムライン一括編集、素材置換、トラック操作を拡張。\n• インスペクター、波形、プレビューを改善。MC SDK は v1.0.6 と同一です。",
+        "ko": "• 미리보기에서 펜 및 자유곡선으로 벡터 경로를 직접 그리고 확정, 취소 및 실행 취소할 수 있습니다.\n• MCP 타임라인 일괄 편집, 소스 교체, 트랙 작업을 확장했습니다.\n• 속성, 파형, 미리보기 조작을 개선했습니다. MC SDK는 v1.0.6과 동일합니다.",
+        "fr": "• Dessinez des tracés vectoriels dans l’aperçu avec les outils Plume et Main levée, avec validation, annulation et historique.\n• Outils MCP enrichis pour modifier la timeline en lot, remplacer les sources et gérer les pistes.\n• Amélioration de l’inspecteur, des formes d’onde et de l’aperçu. SDK MC identique à la v1.0.6.",
+        "de": "• Vektorpfade mit Zeichenstift und Freihand direkt in der Vorschau zeichnen, bestätigen, abbrechen und rückgängig machen.\n• Erweiterte MCP-Werkzeuge für Stapelbearbeitung, Quellenaustausch und Spuren.\n• Verbesserungen an Inspektor, Wellenform und Vorschau. Gleiches MC SDK wie v1.0.6.",
+        "es": "• Dibuja trazados vectoriales en la vista previa con Pluma y Mano alzada, con confirmación, cancelación y deshacer.\n• Nuevas herramientas MCP de edición por lotes, sustitución de fuentes y pistas.\n• Mejoras del inspector, las formas de onda y la vista previa. Mismo SDK MC que v1.0.6.",
+        "pt": "• Desenhe caminhos vetoriais na prévia com Caneta e Mão livre, com confirmação, cancelamento e desfazer.\n• Ferramentas MCP ampliadas para edição em lote, troca de fontes e gerenciamento de faixas.\n• Melhorias no inspetor, nas formas de onda e na prévia. Mesmo SDK MC da v1.0.6.",
+        "ru": "• Рисование векторных контуров в предпросмотре пером и от руки, с подтверждением, отменой и историей.\n• Расширены инструменты MCP для пакетного редактирования таймлайна, замены источника и дорожек.\n• Улучшены инспектор, форма волны и предпросмотр. SDK MC совпадает с v1.0.6."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-windows-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-windows-x64-setup.exe",
+          "sha256": "9d0ae72e0ec889d4e8378498f25cedfb756a5632454b25ca3b0c848c461083fe",
+          "size": 53687778,
+          "signature": "d1VnsPrAC66KJU2X6vEGFjufMKuPGkNjETYU8vpKFP7CxijM84F6cbC7Zi2KZM4eYMBZURZxICbwdhrDf5i8Aw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-from-1.0.6-windows-x64.distdelta",
+              "sha256": "be16493e8aee2166975c1d094c386f777c09f58a8eaa6d84f27a7507d1440f56",
+              "size": 3270181
+            }
+          ]
+        },
+        "windows-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": []
+        },
+        "macos-arm64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-macos-arm64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-macos-arm64.dmg",
+          "sha256": "e4f5cc1d10d8e6a72b983c13f5fdad18db204c0595818b86acb001544559cf3e",
+          "size": 49521857,
+          "signature": "ItpgguekAn/Ax2SULpi9mUCfi0LZjmzKsD8gxdSbpbBmUeo1wD5VIJRzjDBsNQFb6cobgmn7YNsaGYn6S1djCw==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-from-1.0.6-macos-arm64.distdelta",
+              "sha256": "65b03f7ea20e119ede6372a0b054c1e12b983116472757e4618f6d3711136cfe",
+              "size": 3605241
+            }
+          ]
+        },
+        "macos-x64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "13.0",
+          "deltas": []
+        },
+        "linux-x64": {
+          "format": "distpkg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-linux-x64-full.distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-linux-x64-setup",
+          "sha256": "cdd18e1ac04056812d7e7c2cfa41bee7bb2d3e2346067e694344041577f485fc",
+          "size": 57600961,
+          "signature": "jJwkz1HSsOQO0lOUFIHtR8gdwUDMwxsGQ+lo16CJJjGjmpjEIXETc9IZza12XRJKt/wdW585hbACbMVZQ7OWDg==",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": [
+            {
+              "from_version": "1.0.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.7/MiniCut-1.0.7-from-1.0.6-linux-x64.distdelta",
+              "sha256": "6d99d0ac6dfd5e4ad970aa895159c636a258d145dc79400eb22d08c4368f7598",
+              "size": 3021290
+            }
+          ]
+        },
+        "linux-arm64": {
+          "format": "distpkg",
+          "download_url": "",
+          "download_page_url": "",
+          "sha256": "",
+          "size": 0,
+          "signature": "",
+          "key_id": "",
+          "in_app_install": true,
+          "min_os_version": "glibc-2.31",
+          "deltas": []
+        },
+        "android": {
+          "format": "google_play",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "8.0"
+        },
+        "ios": {
+          "format": "app_store",
+          "download_page_url": "",
+          "in_app_install": false,
+          "min_os_version": "15.0"
+        }
+      }
+    },
     {
       "version": "1.0.6",
       "build_number": 7,
