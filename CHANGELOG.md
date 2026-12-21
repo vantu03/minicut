@@ -2,6 +2,21 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.1.4] - 2026-12-21
+
+**Faster preview zoom, easier path editing and a steadier Linux preview.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- Ctrl/Cmd + scroll in the preview now zooms in clear steps, and stops at exactly 100% on the way through.
+- Double-clicking the selected path on the canvas opens it for editing, even where another path lies on top of it.
+- The timeline's path list is tidier: text and icons are one size, and groups and Booleans start collapsed. Drag a path out of a group or Boolean and it leaves it when you drop it.
+- Inside a compound clip's timeline, Undo and Redo share the project's history instead of keeping a separate one.
+- An empty library shows an Upload button. You can also drag files into the library.
+- Linux: fixed the editor window sometimes showing only a black screen after you opened a project.
+- Linux: the preview hands frames over more safely and recovers from errors by itself, instead of needing the editor reopened.
+- On Linux with Wayland, your desktop decides where windows open. MiniCut still remembers the editor's size and whether it was maximized.
+
 ## [1.1.3] - 2026-12-21
 
 **Pick up where you left off.**

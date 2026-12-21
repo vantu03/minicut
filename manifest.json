@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-21T19:23:30+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.3",
+  "updated_at": "2026-12-21T23:11:14+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.4",
   "channels": {
     "stable": {
-      "latest_version": "1.1.3",
+      "latest_version": "1.1.4",
       "min_supported_version": "1.1.2"
     },
     "beta": {
-      "latest_version": "1.1.3",
+      "latest_version": "1.1.4",
       "min_supported_version": "1.1.2"
     }
   },
   "releases": [
+    {
+      "version": "1.1.4",
+      "build_number": 15,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-21T23:11:14+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.4",
+      "notes": {
+        "en": "**Faster preview zoom, easier path editing and a steadier Linux preview.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- Ctrl/Cmd + scroll in the preview now zooms in clear steps, and stops at exactly 100% on the way through.\n- Double-clicking the selected path on the canvas opens it for editing, even where another path lies on top of it.\n- The timeline's path list is tidier: text and icons are one size, and groups and Booleans start collapsed. Drag a path out of a group or Boolean and it leaves it when you drop it.\n- Inside a compound clip's timeline, Undo and Redo share the project's history instead of keeping a separate one.\n- An empty library shows an Upload button. You can also drag files into the library.\n- Linux: fixed the editor window sometimes showing only a black screen after you opened a project.\n- Linux: the preview hands frames over more safely and recovers from errors by itself, instead of needing the editor reopened.\n- On Linux with Wayland, your desktop decides where windows open. MiniCut still remembers the editor's size and whether it was maximized.",
+        "vi": "**Phóng to preview nhanh hơn, chỉnh đường vẽ dễ hơn và Linux ổn định hơn.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- Ctrl/Cmd + cuộn chuột trong preview giờ phóng to, thu nhỏ rõ ràng theo từng nấc. Cuộn qua 100% sẽ dừng đúng ở 100%.\n- Double-click vào đường vẽ đang chọn trên canvas sẽ vào chế độ chỉnh sửa đường vẽ đó, kể cả khi có đường vẽ khác nằm đè lên trên.\n- Danh sách đường vẽ trên timeline gọn hơn: chữ và icon cùng cỡ, nhóm và Boolean mặc định thu gọn. Kéo một đường vẽ ra khỏi nhóm hoặc Boolean rồi thả, đường vẽ sẽ ra theo.\n- Khi mở clip hợp nhất trên timeline, Hoàn tác và Làm lại dùng chung lịch sử với cả dự án, không còn lịch sử riêng bên trong clip.\n- Thư viện trống có nút Tải lên. Bạn cũng có thể kéo thả tệp vào thư viện.\n- Linux: sửa lỗi cửa sổ chỉnh sửa có thể chỉ hiện màn hình đen sau khi mở dự án.\n- Linux: preview nhận khung hình an toàn hơn và tự phục hồi khi gặp lỗi, thay vì phải mở lại cửa sổ chỉnh sửa.\n- Trên Linux dùng Wayland, vị trí cửa sổ do môi trường desktop quyết định. MiniCut vẫn nhớ kích thước và trạng thái phóng to của cửa sổ chỉnh sửa."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-windows-x64-full.distpkg",
+          "sha256": "f99b9239023210706d981ae8465069ef369053ff454954a3caf7c76b80e46a85",
+          "size": 53047330,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "9oq5ikjXttB+x7b9UfUx22Pn9wJYDTWAw6tzDSEJ+qadqUAAh40t1PLRatQbpIU5c44WWNHc0tw9tkp4WAlSDA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.1.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-from-1.1.3-windows-x64.distdelta",
+              "sha256": "d9a15e6c67c99f2f4b71789792a12ad87a9dd802c9819e0498662e323345e696",
+              "size": 3161359
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-macos-arm64-full.distpkg",
+          "sha256": "a0ea85aec23f245445350bd77140e6e4bd5629fc3b5a49e554e9152263b3e518",
+          "size": 50574830,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "/kRikvpnFu5PSD/KhNBt4sF1GcZMbG9xGcQnpmOdCjTBB0adCQMhGtMZ/LjKwqzTU6dwgQfwrtV/eu6MQ+mwDQ==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.1.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-from-1.1.3-macos-arm64.distdelta",
+              "sha256": "678d2a83a3b37634a449a6cbe522bb7fcc4184257e3f62f723d32b65d18c3e13",
+              "size": 3290628
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-linux-x64-full.distpkg",
+          "sha256": "851ffbd57164c09d64de59f9d6eea4aa12a9465f41eb6c9718b8a46d6fab6fe1",
+          "size": 58674685,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "JIFm9CrXTbut7sFkL8W7r3hFbW5968CINnbGR5rLq7WoSwWKXAkzy1zxl81Bzi2LVcI94Q4V5WiAw1Vo4iO1Bg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.1.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-from-1.1.3-linux-x64.distdelta",
+              "sha256": "6266f4ebfdbed32dd0a9082c6586426267daaf8d03abfbdb96e9d9e7cb6726a0",
+              "size": 2678933
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.1.4",
+      "build_number": 15,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-21T23:11:14+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.4",
+      "notes": {
+        "en": "**Faster preview zoom, easier path editing and a steadier Linux preview.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- Ctrl/Cmd + scroll in the preview now zooms in clear steps, and stops at exactly 100% on the way through.\n- Double-clicking the selected path on the canvas opens it for editing, even where another path lies on top of it.\n- The timeline's path list is tidier: text and icons are one size, and groups and Booleans start collapsed. Drag a path out of a group or Boolean and it leaves it when you drop it.\n- Inside a compound clip's timeline, Undo and Redo share the project's history instead of keeping a separate one.\n- An empty library shows an Upload button. You can also drag files into the library.\n- Linux: fixed the editor window sometimes showing only a black screen after you opened a project.\n- Linux: the preview hands frames over more safely and recovers from errors by itself, instead of needing the editor reopened.\n- On Linux with Wayland, your desktop decides where windows open. MiniCut still remembers the editor's size and whether it was maximized.",
+        "vi": "**Phóng to preview nhanh hơn, chỉnh đường vẽ dễ hơn và Linux ổn định hơn.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- Ctrl/Cmd + cuộn chuột trong preview giờ phóng to, thu nhỏ rõ ràng theo từng nấc. Cuộn qua 100% sẽ dừng đúng ở 100%.\n- Double-click vào đường vẽ đang chọn trên canvas sẽ vào chế độ chỉnh sửa đường vẽ đó, kể cả khi có đường vẽ khác nằm đè lên trên.\n- Danh sách đường vẽ trên timeline gọn hơn: chữ và icon cùng cỡ, nhóm và Boolean mặc định thu gọn. Kéo một đường vẽ ra khỏi nhóm hoặc Boolean rồi thả, đường vẽ sẽ ra theo.\n- Khi mở clip hợp nhất trên timeline, Hoàn tác và Làm lại dùng chung lịch sử với cả dự án, không còn lịch sử riêng bên trong clip.\n- Thư viện trống có nút Tải lên. Bạn cũng có thể kéo thả tệp vào thư viện.\n- Linux: sửa lỗi cửa sổ chỉnh sửa có thể chỉ hiện màn hình đen sau khi mở dự án.\n- Linux: preview nhận khung hình an toàn hơn và tự phục hồi khi gặp lỗi, thay vì phải mở lại cửa sổ chỉnh sửa.\n- Trên Linux dùng Wayland, vị trí cửa sổ do môi trường desktop quyết định. MiniCut vẫn nhớ kích thước và trạng thái phóng to của cửa sổ chỉnh sửa."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-windows-x64-full.distpkg",
+          "sha256": "f99b9239023210706d981ae8465069ef369053ff454954a3caf7c76b80e46a85",
+          "size": 53047330,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "9oq5ikjXttB+x7b9UfUx22Pn9wJYDTWAw6tzDSEJ+qadqUAAh40t1PLRatQbpIU5c44WWNHc0tw9tkp4WAlSDA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.1.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-from-1.1.3-windows-x64.distdelta",
+              "sha256": "d9a15e6c67c99f2f4b71789792a12ad87a9dd802c9819e0498662e323345e696",
+              "size": 3161359
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-macos-arm64-full.distpkg",
+          "sha256": "a0ea85aec23f245445350bd77140e6e4bd5629fc3b5a49e554e9152263b3e518",
+          "size": 50574830,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "/kRikvpnFu5PSD/KhNBt4sF1GcZMbG9xGcQnpmOdCjTBB0adCQMhGtMZ/LjKwqzTU6dwgQfwrtV/eu6MQ+mwDQ==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.1.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-from-1.1.3-macos-arm64.distdelta",
+              "sha256": "678d2a83a3b37634a449a6cbe522bb7fcc4184257e3f62f723d32b65d18c3e13",
+              "size": 3290628
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-linux-x64-full.distpkg",
+          "sha256": "851ffbd57164c09d64de59f9d6eea4aa12a9465f41eb6c9718b8a46d6fab6fe1",
+          "size": 58674685,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "JIFm9CrXTbut7sFkL8W7r3hFbW5968CINnbGR5rLq7WoSwWKXAkzy1zxl81Bzi2LVcI94Q4V5WiAw1Vo4iO1Bg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.1.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.4/MiniCut-1.1.4-from-1.1.3-linux-x64.distdelta",
+              "sha256": "6266f4ebfdbed32dd0a9082c6586426267daaf8d03abfbdb96e9d9e7cb6726a0",
+              "size": 2678933
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.1.3",
       "build_number": 14,
