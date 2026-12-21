@@ -2,23 +2,30 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.0.9] - 2026-12-21
+
+- Moved the time display to the left and simplified fullscreen preview controls.
+- The Editor remembers its window position, size, and state.
+- Opening the export folder selects the file when a single file was exported.
+- Pen and Freehand work at the end of the timeline.
+- Simplified the Vietnamese labels for grouping and ungrouping clips.
+
 ## [1.0.8] - 2026-12-21
 
 > **Required update** for Windows, macOS, and Linux. Incremental packages are available from 1.0.7.
 
 - Edit Shape paths directly on the timeline. Group, combine with Boolean operations, extract, and move paths between clips.
-- Browse a localized catalogue that loads more resources as you scroll. MiniCut stores each project in a JSON file alongside its thumbnail.
+- Browse a localized catalogue that loads more resources as you scroll.
 - Zoom the Preview, monitor stereo audio levels, and seek directly in media cards.
 - Use MCP to edit Shape paths and inspect the Preview, including its stereo peak levels.
-- Uses MC SDK 1.1.1 with ABI 3.
 
 ## [1.0.7] - 2026-12-20
 
-> **Recommended Update:** Uses the same MC SDK as v1.0.6. Incremental updates are available from v1.0.6 on Windows, macOS, and Linux.
+> **Recommended update** for Windows, macOS, and Linux.
 
 - Draw vector paths directly on the Preview with Pen and Freehand. Confirm a Pen path with Enter, double-click, or by closing on the first anchor. Escape discards the draft; one completed path is one Undo step.
 - Expanded MCP timeline tools for replacing the timeline, batch editing, duplicate, replace source, move to new track, and roll edits.
-- Refined Inspector, waveform, timeline and preview interactions. Uses the same MC SDK as v1.0.6.
+- Refined Inspector, waveform, timeline and preview interactions.
 
 ## [1.0.6] - 2026-12-19
 

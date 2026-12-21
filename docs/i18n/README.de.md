@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="MiniCut für Windows herunterladen (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="MiniCut für macOS herunterladen (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="MiniCut für Linux herunterladen (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.0.8</strong> ·
+    <strong>v1.0.9</strong> ·
     <a href="#download">Weitere Formate (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">Erste Schritte</a> ·
     <a href="../features.md">Funktionen</a> ·
@@ -86,13 +86,13 @@ Gemessen auf einer Desktop-Workstation (**AMD Ryzen 5 5500 · NVIDIA GeForce RTX
 ---
 
 <a id="download"></a>
-## Download (v1.0.8)
+## Download (v1.0.9)
 
 | Plattform | Empfohlener Installer | Weitere Formate | Anforderungen |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Setup `.exe`** (53.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-windows-x64-setup.exe) | [Portabel `.zip` (57.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Disk Image `.dmg`** (58.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-macos-arm64.dmg) | [`.pkg` (53.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-macos-arm64.pkg) · [Portabel `.zip` (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-linux-x64.deb) | [`.rpm` (55.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-linux-x64.rpm) · [`setup` (59.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-linux-x64-setup) · [`.tar.zst` (55.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.8/MiniCut-1.0.8-linux-x64-portable.tar.zst) | Linux `x64` |
+| **Windows (`x64`)** | [**Setup `.exe`** (53.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-windows-x64-setup.exe) | [Portabel `.zip` (57.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Disk Image `.dmg`** (60.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-macos-arm64.dmg) | [`.pkg` (53.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-macos-arm64.pkg) · [Portabel `.zip` (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64.deb) | [`.rpm` (55.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64.rpm) · [`setup` (59.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64-setup) · [`.tar.zst` (55.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **Hinweis beim ersten Start:** MiniCut ist ein kostenloses unabhängiges Release ohne kostenpflichtiges OS-Signaturzertifikat. Windows: **Weitere Informationen → Trotzdem ausführen**. macOS: **Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen** oder `xattr -cr /Applications/MiniCut.app`.
 

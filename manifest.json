@@ -2,19 +2,92 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-21T06:59:52+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.8",
+  "updated_at": "2026-12-21T08:10:15+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.9",
   "channels": {
     "stable": {
-      "latest_version": "1.0.8",
+      "latest_version": "1.0.9",
       "min_supported_version": "1.0.8"
     },
     "beta": {
-      "latest_version": "1.0.8",
+      "latest_version": "1.0.9",
       "min_supported_version": "1.0.8"
     }
   },
   "releases": [
+    {
+      "version": "1.0.9",
+      "build_number": 10,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-21T08:10:15+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.9",
+      "notes": {
+        "en": "• Moved the time display to the left and simplified fullscreen preview controls.\n• The Editor remembers its window position, size, and state.\n• Opening the export folder selects the file when a single file was exported.\n• Pen and Freehand work at the end of the timeline.\n• Simplified the Vietnamese labels for grouping and ungrouping clips.",
+        "vi": "• Đưa thời gian về bên trái và làm gọn thanh điều khiển khi xem toàn màn hình.\n• Ghi nhớ vị trí, kích thước và trạng thái cửa sổ Editor.\n• Chọn sẵn tệp trong thư mục sau khi xuất một tệp.\n• Có thể bắt đầu vẽ bằng Pen và Freehand ở cuối timeline.\n• Rút gọn tên lệnh Hợp nhất và Tách ra."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-windows-x64-full.distpkg",
+          "sha256": "f777d599b4ed7f78e7e599cb19ee7fc3320b77c8a4dd66fb12aa1ee0b21aff4b",
+          "size": 52796506,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yfRRkhQZwDGmBB4THquj9qDpmUVkF8USdAw2sBWCV+DvGWSsn7m+9kqwkZC3ZMZoToD+sWBVdKU3bwJpMXfuCg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.0.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-from-1.0.8-windows-x64.distdelta",
+              "sha256": "f85928b4270ac077d68779f326e6d1399dbe959a911f8f5b55954dfeeb6a0f67",
+              "size": 3282728
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-macos-arm64-full.distpkg",
+          "sha256": "ca1d57359790f1e1ac741a1ddeed3002b2e79760ba53a532714a70146671de40",
+          "size": 50055379,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "x+Eua4i/whYB81/51SmwGKpeIC46JPAh6FD7WqQ9rMzscqebkacl5ikrT3V71xR5LsEg3NE1aap+CYjSbjQJBg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.0.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-from-1.0.8-macos-arm64.distdelta",
+              "sha256": "38ebbbc08b4df67aa5128280c29de4fe9b0355077c0f39de022f0aabe93240a2",
+              "size": 3799567
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64-full.distpkg",
+          "sha256": "50b6734396f7e8b772d357b7c1568626f11223c03ea2c6ea1a6a5d44876283ef",
+          "size": 58343300,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "cIwqG3YAg25vHoDro7x55KTGqSWW/uRGw2iDuRgyr64Lx6hW12ak6jXVBDvsO9fPmSyFzgDfE6e68JQCFlWKDQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.0.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.0.9/MiniCut-1.0.9-from-1.0.8-linux-x64.distdelta",
+              "sha256": "d2befe80c0721b81de59596b2d0a99482d59932619f942fe7202917b10662dd8",
+              "size": 3098744
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.0.8",
       "build_number": 9,
@@ -24,8 +97,8 @@
       "published_at": "2026-12-21T06:59:52+07:00",
       "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.8",
       "notes": {
-        "en": "• Inline Shape Paths with Group, Boolean, Extract and moves between clips.\n• Localized catalogue, incremental loading, and project JSON storage.\n• Preview zoom, stereo dBFS and new MCP Path commands.\n• MC SDK 1.1.1 (ABI 3).",
-        "vi": "• Danh sách Path ngay trên timeline, hỗ trợ Group, Boolean, Extract và chuyển ShapeClip vào Paths.\n• Catalogue đa ngôn ngữ, tải thêm khi cuộn và lưu project bằng JSON.\n• Zoom Preview, đồng hồ âm thanh dBFS và lệnh MCP cho Path.\n• MC SDK 1.1.1 (ABI 3)."
+        "en": "• Edit, group, combine, extract, and move shape paths directly on the timeline.\n• Search the catalogue in multiple languages and load more items as you scroll.\n• Zoom the preview, monitor stereo audio levels, and seek in media cards.\n• Use automation tools to edit shape paths and check Preview status.\n• Required update for MiniCut Desktop.",
+        "vi": "• Chỉnh sửa đường vẽ ngay trên timeline. Có thể nhóm, kết hợp, tách và chuyển đường vẽ giữa các clip.\n• Tìm tài nguyên theo ngôn ngữ và tải thêm khi cuộn.\n• Thu phóng khung xem trước, xem mức âm thanh hai kênh và tua trực tiếp trên thẻ media.\n• Thêm thao tác đường vẽ và xem trạng thái Preview trong công cụ tự động hóa.\n• Bản cập nhật bắt buộc cho MiniCut Desktop."
       },
       "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
       "platforms": {
@@ -97,16 +170,16 @@
       "published_at": "2026-12-20T17:21:23+07:00",
       "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.0.7",
       "notes": {
-        "en": "• Draw vector paths directly on the Preview with Pen and Freehand. Confirm a Pen path with Enter, double-click, or by closing on the first anchor. Escape discards the draft; one completed path is one Undo step.\n• Expanded MCP timeline tools for replacing the timeline, batch editing, duplicate, replace source, move to new track, and roll edits.\n• Refined Inspector, waveform, timeline and preview interactions. Uses the same MC SDK as v1.0.6.",
-        "vi": "• Vẽ vector trực tiếp trên Preview bằng Pen và Freehand. Xác nhận Pen bằng Enter, nhấp đúp hoặc khép đường tại điểm đầu. Escape hủy bản nháp; mỗi đường vẽ hoàn chỉnh là một bước Undo.\n• Mở rộng công cụ MCP để thay thế timeline, chỉnh sửa nhiều clip, nhân bản, thay nguồn, chuyển track và roll edit.\n• Cải thiện Inspector, waveform, timeline và Preview. Giữ nguyên SDK MC của v1.0.6.",
-        "zh": "• 使用钢笔和自由绘制工具直接在预览中绘制矢量路径，支持确认、取消和撤销。\n• 扩展 MCP 时间线批量编辑、替换素材和轨道操作。\n• 改进属性面板、波形和预览交互，沿用 v1.0.6 的 MC SDK。",
-        "ja": "• プレビュー上でペンとフリーハンドによるベクターパス描画、確定、キャンセル、元に戻す操作に対応。\n• MCP のタイムライン一括編集、素材置換、トラック操作を拡張。\n• インスペクター、波形、プレビューを改善。MC SDK は v1.0.6 と同一です。",
-        "ko": "• 미리보기에서 펜 및 자유곡선으로 벡터 경로를 직접 그리고 확정, 취소 및 실행 취소할 수 있습니다.\n• MCP 타임라인 일괄 편집, 소스 교체, 트랙 작업을 확장했습니다.\n• 속성, 파형, 미리보기 조작을 개선했습니다. MC SDK는 v1.0.6과 동일합니다.",
-        "fr": "• Dessinez des tracés vectoriels dans l’aperçu avec les outils Plume et Main levée, avec validation, annulation et historique.\n• Outils MCP enrichis pour modifier la timeline en lot, remplacer les sources et gérer les pistes.\n• Amélioration de l’inspecteur, des formes d’onde et de l’aperçu. SDK MC identique à la v1.0.6.",
-        "de": "• Vektorpfade mit Zeichenstift und Freihand direkt in der Vorschau zeichnen, bestätigen, abbrechen und rückgängig machen.\n• Erweiterte MCP-Werkzeuge für Stapelbearbeitung, Quellenaustausch und Spuren.\n• Verbesserungen an Inspektor, Wellenform und Vorschau. Gleiches MC SDK wie v1.0.6.",
-        "es": "• Dibuja trazados vectoriales en la vista previa con Pluma y Mano alzada, con confirmación, cancelación y deshacer.\n• Nuevas herramientas MCP de edición por lotes, sustitución de fuentes y pistas.\n• Mejoras del inspector, las formas de onda y la vista previa. Mismo SDK MC que v1.0.6.",
-        "pt": "• Desenhe caminhos vetoriais na prévia com Caneta e Mão livre, com confirmação, cancelamento e desfazer.\n• Ferramentas MCP ampliadas para edição em lote, troca de fontes e gerenciamento de faixas.\n• Melhorias no inspetor, nas formas de onda e na prévia. Mesmo SDK MC da v1.0.6.",
-        "ru": "• Рисование векторных контуров в предпросмотре пером и от руки, с подтверждением, отменой и историей.\n• Расширены инструменты MCP для пакетного редактирования таймлайна, замены источника и дорожек.\n• Улучшены инспектор, форма волны и предпросмотр. SDK MC совпадает с v1.0.6."
+        "en": "• Draw vector paths directly on the Preview with Pen and Freehand. Confirm a Pen path with Enter, double-click, or by closing on the first anchor. Escape discards the draft; one completed path is one Undo step.\n• Expanded MCP timeline tools for replacing the timeline, batch editing, duplicate, replace source, move to new track, and roll edits.\n• Refined Inspector, waveform, timeline and preview interactions.",
+        "vi": "• Vẽ vector trực tiếp trên Preview bằng Pen và Freehand. Xác nhận Pen bằng Enter, nhấp đúp hoặc khép đường tại điểm đầu. Escape hủy bản nháp; mỗi đường vẽ hoàn chỉnh là một bước Undo.\n• Mở rộng công cụ MCP để thay thế timeline, chỉnh sửa nhiều clip, nhân bản, thay nguồn, chuyển track và roll edit.\n• Cải thiện Inspector, waveform, timeline và Preview.",
+        "zh": "• 使用钢笔和自由绘制工具直接在预览中绘制矢量路径，支持确认、取消和撤销。\n• 扩展 MCP 时间线批量编辑、替换素材和轨道操作。\n• 改进属性面板、波形和预览交互。",
+        "ja": "• プレビュー上でペンとフリーハンドによるベクターパス描画、確定、キャンセル、元に戻す操作に対応。\n• MCP のタイムライン一括編集、素材置換、トラック操作を拡張。\n• インスペクター、波形、プレビューを改善。",
+        "ko": "• 미리보기에서 펜 및 자유곡선으로 벡터 경로를 직접 그리고 확정, 취소 및 실행 취소할 수 있습니다.\n• MCP 타임라인 일괄 편집, 소스 교체, 트랙 작업을 확장했습니다.\n• 속성, 파형, 미리보기 조작을 개선했습니다.",
+        "fr": "• Dessinez des tracés vectoriels dans l’aperçu avec les outils Plume et Main levée, avec validation, annulation et historique.\n• Outils MCP enrichis pour modifier la timeline en lot, remplacer les sources et gérer les pistes.\n• Amélioration de l’inspecteur, des formes d’onde et de l’aperçu.",
+        "de": "• Vektorpfade mit Zeichenstift und Freihand direkt in der Vorschau zeichnen, bestätigen, abbrechen und rückgängig machen.\n• Erweiterte MCP-Werkzeuge für Stapelbearbeitung, Quellenaustausch und Spuren.\n• Verbesserungen an Inspektor, Wellenform und Vorschau.",
+        "es": "• Dibuja trazados vectoriales en la vista previa con Pluma y Mano alzada, con confirmación, cancelación y deshacer.\n• Nuevas herramientas MCP de edición por lotes, sustitución de fuentes y pistas.\n• Mejoras del inspector, las formas de onda y la vista previa.",
+        "pt": "• Desenhe caminhos vetoriais na prévia com Caneta e Mão livre, com confirmação, cancelamento e desfazer.\n• Ferramentas MCP ampliadas para edição em lote, troca de fontes e gerenciamento de faixas.\n• Melhorias no inspetor, nas formas de onda e na prévia.",
+        "ru": "• Рисование векторных контуров в предпросмотре пером и от руки, с подтверждением, отменой и историей.\n• Расширены инструменты MCP для пакетного редактирования таймлайна, замены источника и дорожек.\n• Улучшены инспектор, форма волны и предпросмотр."
       },
       "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
       "platforms": {
