@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Windows용 MiniCut 다운로드 (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="macOS용 MiniCut 다운로드 (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Linux용 MiniCut 다운로드 (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.1.2</strong> ·
+    <strong>v1.1.3</strong> ·
     <a href="#download">기타 형식 (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">시작하기</a> ·
     <a href="../features.md">전체 기능</a> ·
@@ -86,13 +86,13 @@
 ---
 
 <a id="download"></a>
-## 다운로드 (v1.1.2)
+## 다운로드 (v1.1.3)
 
 | 플랫폼 | 권장 설치 파일 | 기타 형식 | 시스템 요구사항 |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**설치 파일 `.exe`** (53.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-setup.exe) | [포터블 `.zip` (57.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**디스크 이미지 `.dmg`** (60.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.dmg) | [`.pkg` (54.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.pkg) · [포터블 `.zip` (54.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64.deb) | [`.rpm` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64.rpm) · [`setup` (59.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-setup) · [`.tar.zst` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**설치 파일 `.exe`** (53.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-windows-x64-setup.exe) | [포터블 `.zip` (57.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**디스크 이미지 `.dmg`** (60.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-macos-arm64.dmg) | [`.pkg` (54.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-macos-arm64.pkg) · [포터블 `.zip` (54.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-linux-x64.deb) | [`.rpm` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-linux-x64.rpm) · [`setup` (59.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-linux-x64-setup) · [`.tar.zst` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.3/MiniCut-1.1.3-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **첫 실행 보안 알림:** 무료 독립 배포판으로 유료 OS 코드 서명 인증서가 아직 적용되지 않았습니다. Windows에서는 **추가 정보 → 실행**, macOS에서는 **시스템 설정 → 개인정보 보호 및 보안 → 확인 없이 열기** 또는 `xattr -cr /Applications/MiniCut.app`으로 실행할 수 있습니다.
 

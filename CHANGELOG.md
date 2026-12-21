@@ -2,6 +2,15 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.1.3] - 2026-12-21
+
+**Pick up where you left off.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- The editor remembers where you moved the window and how you resized it on Windows and Linux.
+- On macOS, the editor reopens maximized or in full screen when you left it that way.
+
 ## [1.1.2] - 2026-12-21
 
 - Resize selected clips with the trackpad, or zoom the preview when no clip is selected.
