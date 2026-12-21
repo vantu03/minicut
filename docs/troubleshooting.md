@@ -20,9 +20,9 @@ macOS Gatekeeper flags apps that are not signed with a paid Apple Developer ID c
 ### Double-clicking `.deb` on Ubuntu 24.04+ opens Archive Manager
 On Ubuntu 24.04+, GNOME Files opens local `.deb` files in Archive Manager by default. Install cleanly from Terminal:
 ```sh
-sudo apt install ./MiniCut-1.1.0-linux-x64.deb
+sudo apt install ./MiniCut-1.1.1-linux-x64.deb
 ```
-Or use the universal per-user `MiniCut-1.1.0-linux-x64-setup` installer (no `sudo` required).
+Or use the universal per-user `MiniCut-1.1.1-linux-x64-setup` installer (no `sudo` required).
 
 ---
 

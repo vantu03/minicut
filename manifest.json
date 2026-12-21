@@ -2,19 +2,92 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-21T16:56:46+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.0",
+  "updated_at": "2026-12-21T17:30:12+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.1",
   "channels": {
     "stable": {
-      "latest_version": "1.1.0",
+      "latest_version": "1.1.1",
       "min_supported_version": "1.0.8"
     },
     "beta": {
-      "latest_version": "1.1.0",
+      "latest_version": "1.1.1",
       "min_supported_version": "1.0.8"
     }
   },
   "releases": [
+    {
+      "version": "1.1.1",
+      "build_number": 12,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-21T17:30:12+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.1",
+      "notes": {
+        "en": "- Settings now has two tabs, General and Editing.\n- Choose a workspace layout to rearrange the library, preview, inspector, and timeline.\n- Improved restoration of the editor window position on Windows and fullscreen mode on macOS.\n- Fixed a macOS installer issue that sent installed copies to the download page for updates.",
+        "vi": "- Cài đặt gọn hơn với hai tab Chung và Chỉnh sửa.\n- Chọn bố cục phù hợp với công việc. Thư viện, khung xem, thuộc tính và timeline đổi vị trí theo bố cục.\n- Cải thiện việc nhớ vị trí cửa sổ editor trên Windows và trạng thái toàn màn hình trên macOS.\n- Sửa lỗi bộ cài macOS khiến bản đã cài phải mở trang tải để cập nhật."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-full.distpkg",
+          "sha256": "63c1464bcbe7f4c60dfee7305994bf02e487bfee11ac243db4c90e90ac79fa9e",
+          "size": 53040560,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "5Hj2f6j+UHyC1VzUy5azNdn9HZgO5TuYx5edmBmSIt/rSAUdYp9G3XccgKQnd/bQJzIziC8TQF5rAh08StQaCA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.1.0",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-from-1.1.0-windows-x64.distdelta",
+              "sha256": "34b1b7e912fdaff622064c2557eb78cddcc8cf7ad88142a9018bf14532223a2a",
+              "size": 3607816
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64-full.distpkg",
+          "sha256": "49564ac700bd5694764f45ed6638613a7ef59919c3bdeb531e717e6a2f753fd2",
+          "size": 50556831,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "GqPjro4BkEROAb31jhtkJgktPGCoJL/E5c3HynH7AWauTcuARJM50fwK/AgOln/27x7Pi5HRNxEXTKZry9nxAA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.1.0",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-from-1.1.0-macos-arm64.distdelta",
+              "sha256": "b3f3932fbccc989beea4b2b4a9e0a39fb6f32bd0b1fb2876d602b1542ebdd46a",
+              "size": 4262597
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64-full.distpkg",
+          "sha256": "296499d452ae60050afbf6b86bc994317822f2b81bfe1f45fd3e416efc016142",
+          "size": 58665350,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "7O2ku3SeKFVzA6OKbeGRn07qmB5cR10WJTPvm3YHBrFrHgP61Ky+wP62zf4GJp/dy2mMX/6bavUYragf2KHBBA==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.1.0",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-from-1.1.0-linux-x64.distdelta",
+              "sha256": "4880b08d69b908b7700e91b1fd0cdc35c933296a8b6da8feba10a58a6612768d",
+              "size": 3300772
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.1.0",
       "build_number": 11,

@@ -2,6 +2,13 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.1.1] - 2026-12-21
+
+- Settings now has two tabs, General and Editing.
+- Choose a workspace layout to rearrange the library, preview, inspector, and timeline.
+- Improved restoration of the editor window position on Windows and fullscreen mode on macOS.
+- Fixed a macOS installer issue that sent installed copies to the download page for updates.
+
 ## [1.1.0] - 2026-12-21
 
 **Choose a layout for the way you edit.** Use the button next to **Export** to switch between five layouts. Drag the dividers to resize panels. MiniCut remembers your layout when you return.

@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="下载 Windows 版 MiniCut (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="下载 macOS 版 MiniCut (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="下载 Linux 版 MiniCut (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.1.0</strong> ·
+    <strong>v1.1.1</strong> ·
     <a href="#download">其他格式 (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">快速入门</a> ·
     <a href="../features.md">完整功能</a> ·
@@ -90,9 +90,9 @@
 
 | 平台 | 推荐安装包 | 其他格式 | 系统要求 |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**安装程序 `.exe`** (53.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-windows-x64-setup.exe) | [便携版 `.zip` (57.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**磁盘镜像 `.dmg`** (60.5 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-macos-arm64.dmg) | [安装包 `.pkg` (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-macos-arm64.pkg) · [便携版 `.zip` (54.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-linux-x64.deb) | [`.rpm` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-linux-x64.rpm) · [`setup` (59.5 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-linux-x64-setup) · [`.tar.zst` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.0/MiniCut-1.1.0-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**安装程序 `.exe`** (53.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-setup.exe) | [便携版 `.zip` (57.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**磁盘镜像 `.dmg`** (61.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.dmg) | [安装包 `.pkg` (54.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.pkg) · [便携版 `.zip` (54.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64.deb) | [`.rpm` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64.rpm) · [`setup` (59.5 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64-setup) · [`.tar.zst` (55.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **首次启动提示：** MiniCut 目前为免费独立发行版，尚未购买商业代码签名证书。Windows 请点击「更多信息 → 仍要运行」；macOS 请在「系统设置 → 隐私与安全性」点击「仍要打开」或执行 `xattr -cr /Applications/MiniCut.app`。
 
