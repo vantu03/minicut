@@ -2,6 +2,14 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.1.2] - 2026-12-21
+
+- Resize selected clips with the trackpad, or zoom the preview when no clip is selected.
+- Drag clips in from outside the frame and set position keyframes.
+- See an on-screen prompt when you select Freehand.
+- Settings groups now have dividers, and the MCP label is shorter.
+- Catalogue names follow your MiniCut language.
+
 ## [1.1.1] - 2026-12-21
 
 - Settings now has two tabs, General and Editing.

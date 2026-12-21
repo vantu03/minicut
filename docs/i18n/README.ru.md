@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Скачать MiniCut для Windows (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="Скачать MiniCut для macOS (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Скачать MiniCut для Linux (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.1.1</strong> ·
+    <strong>v1.1.2</strong> ·
     <a href="#download">Другие форматы (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">Начало работы</a> ·
     <a href="../features.md">Возможности</a> ·
@@ -86,13 +86,13 @@
 ---
 
 <a id="download"></a>
-## Скачать (v1.1.1)
+## Скачать (v1.1.2)
 
 | Платформа | Рекомендуемый установщик | Другие форматы | Требования |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Setup `.exe`** (53,1 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-setup.exe) | [Portable `.zip` (57,2 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Образ `.dmg`** (60,1 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.dmg) | [`.pkg` (53,6 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64.pkg) · [Portable `.zip` (54,0 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55,6 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64.deb) | [`.rpm` (55,7 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64.rpm) · [`setup` (59,2 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64-setup) · [`.tar.zst` (55,6 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.1/MiniCut-1.1.1-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**Setup `.exe`** (53,1 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-setup.exe) | [Portable `.zip` (57,2 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Образ `.dmg`** (60,1 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.dmg) | [`.pkg` (53,6 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.pkg) · [Portable `.zip` (54,0 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (55,6 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64.deb) | [`.rpm` (55,7 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64.rpm) · [`setup` (59,2 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-setup) · [`.tar.zst` (55,6 МБ)](https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **Уведомление при первом запуске:** MiniCut — бесплатный независимый релиз без платного сертификата подписи ОС. В Windows: **Подробнее → Выполнить в любом случае**. В macOS: **Системные настройки → Конфиденциальность и безопасность → Всё равно открыть** или `xattr -cr /Applications/MiniCut.app`.
 

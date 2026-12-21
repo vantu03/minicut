@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-21T17:30:12+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.1",
+  "updated_at": "2026-12-21T18:42:08+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.2",
   "channels": {
     "stable": {
-      "latest_version": "1.1.1",
-      "min_supported_version": "1.0.8"
+      "latest_version": "1.1.2",
+      "min_supported_version": "1.1.2"
     },
     "beta": {
-      "latest_version": "1.1.1",
-      "min_supported_version": "1.0.8"
+      "latest_version": "1.1.2",
+      "min_supported_version": "1.1.2"
     }
   },
   "releases": [
+    {
+      "version": "1.1.2",
+      "build_number": 13,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "required",
+      "published_at": "2026-12-21T18:42:08+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.2",
+      "notes": {
+        "en": "- Resize selected clips with the trackpad, or zoom the preview when no clip is selected.\n- Drag clips in from outside the frame and set position keyframes.\n- See an on-screen prompt when you select Freehand.\n- Settings groups now have dividers, and the MCP label is shorter.\n- Catalogue names follow your MiniCut language.",
+        "vi": "- Dùng trackpad để thay đổi kích thước clip đang chọn hoặc thu phóng khung xem khi bỏ chọn.\n- Kéo clip từ ngoài khung hình vào và đặt keyframe vị trí.\n- Thêm hướng dẫn khi chọn Freehand.\n- Thêm đường phân cách trong Cài đặt và rút gọn nhãn MCP.\n- Hiển thị tên tài nguyên theo ngôn ngữ đang dùng trong MiniCut."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-full.distpkg",
+          "sha256": "3a74502a6f60a966d04bb7d276ee7c3f13ac39d90ce436bf7aa0fec033342427",
+          "size": 53039096,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "uTOYn9Cq3UiY4TS1WayomFx2Jn0xUu50hj1xQN6nFUDOd+SdkVKTmB5a3IyhogRCxe2j97EHFYBz4wEgr8k4Aw==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.1.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-from-1.1.1-windows-x64.distdelta",
+              "sha256": "6f09674c2303a5e1e423bb213cdd787a3160a3dccd9d4845917602496adbde46",
+              "size": 3212859
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64-full.distpkg",
+          "sha256": "f143424ecb7b8995ae0ce3b6aabd5e068a6e472d3907d2fbaae8385ff219053b",
+          "size": 50569458,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "2u5ekkaOVfc9Z+hbv7iFYFcq7WoIgVIndFHjsfk2IHeEsQKEsumcCC7cqbHKUzdlxMtZluAfrazhUpbpAiGpCw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.1.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-from-1.1.1-macos-arm64.distdelta",
+              "sha256": "26acba5e7495b98363bb919b1cefcb4b5b257677ec470509dc579c3d72de9f3a",
+              "size": 3478285
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-full.distpkg",
+          "sha256": "c474cabea24b22f9a4a73c1881d33b24c831c414b08683a0b5adc67b3b782fc4",
+          "size": 58672651,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "xUfRHkOU1rr80UCb7f/mIksrHYM/b1L6SgO8tHyww54yEa+lRy1nCVnrTTwTt5L/NyaNhe/YEy6z3iOnQBQSBQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.1.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-from-1.1.1-linux-x64.distdelta",
+              "sha256": "a43671aa4531dd002c18ee8a3c24d4af46dd152ad2f3541183a7d477ae0ca377",
+              "size": 2796656
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.1.2",
+      "build_number": 13,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "required",
+      "published_at": "2026-12-21T18:42:08+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.1.2",
+      "notes": {
+        "en": "- Resize selected clips with the trackpad, or zoom the preview when no clip is selected.\n- Drag clips in from outside the frame and set position keyframes.\n- See an on-screen prompt when you select Freehand.\n- Settings groups now have dividers, and the MCP label is shorter.\n- Catalogue names follow your MiniCut language.",
+        "vi": "- Dùng trackpad để thay đổi kích thước clip đang chọn hoặc thu phóng khung xem khi bỏ chọn.\n- Kéo clip từ ngoài khung hình vào và đặt keyframe vị trí.\n- Thêm hướng dẫn khi chọn Freehand.\n- Thêm đường phân cách trong Cài đặt và rút gọn nhãn MCP.\n- Hiển thị tên tài nguyên theo ngôn ngữ đang dùng trong MiniCut."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-full.distpkg",
+          "sha256": "3a74502a6f60a966d04bb7d276ee7c3f13ac39d90ce436bf7aa0fec033342427",
+          "size": 53039096,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "uTOYn9Cq3UiY4TS1WayomFx2Jn0xUu50hj1xQN6nFUDOd+SdkVKTmB5a3IyhogRCxe2j97EHFYBz4wEgr8k4Aw==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.1.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-from-1.1.1-windows-x64.distdelta",
+              "sha256": "6f09674c2303a5e1e423bb213cdd787a3160a3dccd9d4845917602496adbde46",
+              "size": 3212859
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64-full.distpkg",
+          "sha256": "f143424ecb7b8995ae0ce3b6aabd5e068a6e472d3907d2fbaae8385ff219053b",
+          "size": 50569458,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "2u5ekkaOVfc9Z+hbv7iFYFcq7WoIgVIndFHjsfk2IHeEsQKEsumcCC7cqbHKUzdlxMtZluAfrazhUpbpAiGpCw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.1.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-from-1.1.1-macos-arm64.distdelta",
+              "sha256": "26acba5e7495b98363bb919b1cefcb4b5b257677ec470509dc579c3d72de9f3a",
+              "size": 3478285
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-full.distpkg",
+          "sha256": "c474cabea24b22f9a4a73c1881d33b24c831c414b08683a0b5adc67b3b782fc4",
+          "size": 58672651,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "xUfRHkOU1rr80UCb7f/mIksrHYM/b1L6SgO8tHyww54yEa+lRy1nCVnrTTwTt5L/NyaNhe/YEy6z3iOnQBQSBQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.1.1",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.1.2/MiniCut-1.1.2-from-1.1.1-linux-x64.distdelta",
+              "sha256": "a43671aa4531dd002c18ee8a3c24d4af46dd152ad2f3541183a7d477ae0ca377",
+              "size": 2796656
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.1.1",
       "build_number": 12,
