@@ -2,6 +2,16 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.0.8] - 2026-12-21
+
+> **Required update** for Windows, macOS, and Linux. Incremental packages are available from 1.0.7.
+
+- Edit Shape paths directly on the timeline. Group, combine with Boolean operations, extract, and move paths between clips.
+- Browse a localized catalogue that loads more resources as you scroll. MiniCut stores each project in a JSON file alongside its thumbnail.
+- Zoom the Preview, monitor stereo audio levels, and seek directly in media cards.
+- Use MCP to edit Shape paths and inspect the Preview, including its stereo peak levels.
+- Uses MC SDK 1.1.1 with ABI 3.
+
 ## [1.0.7] - 2026-12-20
 
 > **Recommended Update:** Uses the same MC SDK as v1.0.6. Incremental updates are available from v1.0.6 on Windows, macOS, and Linux.
