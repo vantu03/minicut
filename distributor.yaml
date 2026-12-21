@@ -2,7 +2,7 @@
 app:
   id: com.vantu.minicut
   name: MiniCut
-  version: 1.0.9
+  version: 1.1.0
   publisher: Van Tu
   entry: minicut
 

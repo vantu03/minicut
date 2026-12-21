@@ -2,6 +2,16 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.1.0] - 2026-12-21
+
+**Choose a layout for the way you edit.** Use the button next to **Export** to switch between five layouts. Drag the dividers to resize panels. MiniCut remembers your layout when you return.
+
+![Five MiniCut layouts](https://raw.githubusercontent.com/vantu03/minicut/main/assets/workspace-1.1.0.webp)
+
+- Zoom into the center of the preview and pan with a mouse or trackpad.
+- Click the empty space around the picture to deselect a clip.
+- Collapsing the Paths list now shrinks the track too.
+
 ## [1.0.9] - 2026-12-21
 
 - Moved the time display to the left and simplified fullscreen preview controls.
