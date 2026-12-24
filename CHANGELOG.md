@@ -4,15 +4,16 @@ All notable user-facing updates to official **MiniCut** releases are documented 
 
 ## [1.2.0] - 2026-12-24
 
-**Major upgrade to MC Engine 1.2.0 (ABI 5), Shape animation groups, vector point editing, pause/resume updates, and refreshed asset catalogue.**
+**Upgraded editing core, animation groups for shapes, smoother point editing, and pause/resume updates.**
 
 ![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
 
-- **MC Engine 1.2.0 (ABI 5) & Canonical Data Model:** Projects, clips, shapes, effects, masks, animations, and MCP now run directly on the MC 1.2.0 canonical model; existing projects migrate automatically on open with a `.v1` backup.
-- **Shape Animations & independent W/H size:** Create, rename, toggle, and time ShapeClip animation groups, right-click keyframes to assign groups or interpolation, and animate Shape sequence Width/Height independently of Transform scale.
-- **Path editing & Timeline improvements:** Double-click anchor points to toggle Corner ↔ Smooth, right-click points for Corner / Smooth / Delete, expand multiple Shape Paths drawers independently, click Group/Boolean labels or icons to expand, and see consistent fade-in/fade-out cutouts across all clip types.
-- **Upgraded in-app updater (`distributor 1.0.8`):** Adds download pause/resume, preflight disk and permission checks, and binary delta updates from 1.1.4.
-- **UI polish & stability:** Sticky project creation and search header on Home, unified Path Transform controls, and fixes across Canvas selection, Inspector, MCP, and export.
+- **Shape animations:** Create, rename, toggle, and time animation groups directly in the properties panel; right-click keyframes to assign a group or change easing.
+- **Independent shape size:** Adjust and animate a shape's width and height independently from transform scale.
+- **Easier vector point editing:** Double-click an anchor point to switch between corner and smooth, or right-click to choose Corner, Smooth, or Delete.
+- **Clearer timeline controls:** Expand path lists on multiple clips independently, click a group's label or icon to expand or collapse it, and see consistent fade-in and fade-out cutouts across all clip types.
+- **Pause and resume updates:** Pause an in-progress update download and continue whenever you are ready.
+- **Pinned Home header & stability polish:** Keep the New Project button and search bar visible while scrolling, enjoy refreshed built-in effects and assets, and open existing projects with automatic safe upgrades.
 
 ## [1.1.4] - 2026-12-21
 
