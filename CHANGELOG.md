@@ -20,7 +20,7 @@ All notable user-facing updates to official **MiniCut** releases are documented 
 
 ## [1.2.0] - 2026-12-24
 
-**Upgraded editing core, animation groups for shapes, smoother point editing, and pause/resume updates.**
+**Animation groups for shapes, smoother point editing, and pause/resume updates.**
 
 ![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
 
