@@ -2,6 +2,23 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.2] - 2026-12-25
+
+**Slowing a clip is no longer blocked, paths can be duplicated, and exporting several formats is more reliable.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Slower clips:** A clip that grows into the next one moves to a new track by itself; the other clips stay where they are.
+- **Transitions:** When you shorten a clip that has a transition, the transition gets shorter too, or is removed when there is no room left.
+- **Duplicate paths:** Right-click a path in the list and choose Duplicate.
+- **Shape editing:** Delete, choosing keyframes, adding points and resetting parameters now act only on what you selected.
+- **Exporting several formats at once:** If a project has no sound or no picture for a format, that format is left out and named; the others, such as MP4, are still exported.
+- **Missing files:** The playhead can move through a clip whose file is missing. A missing voice file no longer hides its clip, and one damaged file no longer takes away the preview of the whole project.
+- **Importing:** MP4, MOV, MKV and WebM files that contain only sound are recognized as audio.
+- **Sliders and dials:** Undo works even while you are dragging.
+- **Older projects:** Fixed a picture and sound problem in projects saved with 1.2.0.
+- **AI assistants:** Applying presets in a batch of changes works correctly, and you are told when a project could not be saved.
+
 ## [1.2.1] - 2026-12-25
 
 **Steadier preview, and projects that keep working when a file is missing.**
