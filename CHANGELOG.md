@@ -2,6 +2,22 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.1] - 2026-12-25
+
+**Steadier preview, and projects that keep working when a file is missing.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Steadier preview:** On Linux, the picture no longer flickers or loses its background for a moment while you edit or play.
+- **Seeking and playback:** Fixed some cases where seeking and playback stayed stuck until you reopened the editor.
+- **Keep working with missing files:** A clip whose file is gone, or is now shorter than the clip, is marked as missing. The project still opens and exports; the export leaves the missing parts out.
+- **Try items in the Library:** Click any card to play it. Still images, shapes and stickers play for 5 seconds; everything else plays for its own length.
+- **Exact pause:** Pausing stays on the frame you stopped at.
+- **Path editing:** Points that remain after Delete stay selected.
+- **Smoother shapes:** Shapes with gradients or patterns display faster while they move.
+- **AI assistants:** Changing many clips at once through an AI assistant no longer freezes the window.
+- **macOS:** Fixed the portable `.zip`, which was damaged in 1.2.0.
+
 ## [1.2.0] - 2026-12-24
 
 **Upgraded editing core, animation groups for shapes, smoother point editing, and pause/resume updates.**
