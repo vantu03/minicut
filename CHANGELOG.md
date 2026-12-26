@@ -2,6 +2,17 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.5] - 2026-12-27
+
+**Large projects open and close more smoothly, and the preview tells you right away that it is loading.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Opening and closing projects:** The window hardly freezes any more when you open, save or close a project with many clips.
+- **Preview:** A loading icon appears as soon as you open a project, instead of a black frame. Picking a file in the library no longer makes the picture load again.
+- **Memory on Linux:** After you close a large project, MiniCut gives more memory back to your computer.
+- **AI tools:** Capturing many frames needs less memory in large projects. When a tool cancels a command, MiniCut stops it. Horizontal and vertical flip can have keyframes.
+
 ## [1.2.4] - 2026-12-27
 
 **A small map when you zoom into the preview, compound clips you can leave almost instantly, and exports that are seamless with truer colours.**

@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-27T02:43:40+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.4",
+  "updated_at": "2026-12-27T06:47:36+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.5",
   "channels": {
     "stable": {
-      "latest_version": "1.2.4",
+      "latest_version": "1.2.5",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.4",
+      "latest_version": "1.2.5",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.5",
+      "build_number": 21,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-27T06:47:36+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.5",
+      "notes": {
+        "en": "**Large projects open and close more smoothly, and the preview tells you right away that it is loading.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Opening and closing projects:** The window hardly freezes any more when you open, save or close a project with many clips.\n- **Preview:** A loading icon appears as soon as you open a project, instead of a black frame. Picking a file in the library no longer makes the picture load again.\n- **Memory on Linux:** After you close a large project, MiniCut gives more memory back to your computer.\n- **AI tools:** Capturing many frames needs less memory in large projects. When a tool cancels a command, MiniCut stops it. Horizontal and vertical flip can have keyframes.",
+        "vi": "**Mở và đóng dự án lớn mượt hơn, và khung xem trước báo ngay khi đang tải.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Mở và đóng dự án:** Cửa sổ bớt khựng hẳn khi mở, lưu và đóng dự án nhiều clip.\n- **Khung xem trước:** Biểu tượng đang tải hiện ngay khi mở dự án, thay vì một khung đen. Chọn tệp trong thư viện không còn làm hình phải tải lại.\n- **Bộ nhớ trên Linux:** Đóng một dự án lớn xong, MiniCut trả lại nhiều bộ nhớ hơn cho máy.\n- **Công cụ AI:** Chụp nhiều khung hình cần ít bộ nhớ hơn với dự án lớn. Khi công cụ hủy một lệnh, MiniCut dừng lệnh đó. Có thể đặt keyframe cho lật ngang và lật dọc."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-windows-x64-full.distpkg",
+          "sha256": "6bf6a154343cf7fcaf116de7d46d2a5cdd4b14070b12eed400a8284427675434",
+          "size": 53641086,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "uWDrW49vrD5pbCYzrrVNBrRMqkRjS0PJdJVDVbZ1vswXdGNTnqJfAhfNio94KRdWxbapR/6ORmrONAemkPXCDA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-from-1.2.4-windows-x64.distdelta",
+              "sha256": "0cf0f543138f6595d2f69a1c86c11e09f6e0767245e35cb85fd72fe1f0206d23",
+              "size": 4768769
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-macos-arm64-full.distpkg",
+          "sha256": "acd658993e11be1a02ea0f4173889078f75e154c872b6a93d8ce90715f983e5b",
+          "size": 51145841,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "IhMMz2tMLk4oNIRXlREw7cJsMCXm1TrP+7P21IWx5bunAbsbOdlTHIdAtLg83NhiFDerB/xsCZQTORF0vrF1Dw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-from-1.2.4-macos-arm64.distdelta",
+              "sha256": "d49379452a9d4774bd66c16ec607c8845bb269c0515078719962ce68a9c441ca",
+              "size": 5132745
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-linux-x64-full.distpkg",
+          "sha256": "f8200675fd3987cb3f1800d573bc5cf650b45ac946152c241c3488f374e0b3fb",
+          "size": 59472080,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "GENVCwGJgRroKfeYbZHaSSXXVMEguJdjZ7+VchLYIz5IajrhwxH9udCWEFN+SaKP2tkwnsLaEwIHCN9L8UBWCg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-from-1.2.4-linux-x64.distdelta",
+              "sha256": "40f38a15eb0188a52dd4f340bea274398604ad9052477c3af1c1929460a972c8",
+              "size": 5183404
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.5",
+      "build_number": 21,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-27T06:47:36+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.5",
+      "notes": {
+        "en": "**Large projects open and close more smoothly, and the preview tells you right away that it is loading.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Opening and closing projects:** The window hardly freezes any more when you open, save or close a project with many clips.\n- **Preview:** A loading icon appears as soon as you open a project, instead of a black frame. Picking a file in the library no longer makes the picture load again.\n- **Memory on Linux:** After you close a large project, MiniCut gives more memory back to your computer.\n- **AI tools:** Capturing many frames needs less memory in large projects. When a tool cancels a command, MiniCut stops it. Horizontal and vertical flip can have keyframes.",
+        "vi": "**Mở và đóng dự án lớn mượt hơn, và khung xem trước báo ngay khi đang tải.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Mở và đóng dự án:** Cửa sổ bớt khựng hẳn khi mở, lưu và đóng dự án nhiều clip.\n- **Khung xem trước:** Biểu tượng đang tải hiện ngay khi mở dự án, thay vì một khung đen. Chọn tệp trong thư viện không còn làm hình phải tải lại.\n- **Bộ nhớ trên Linux:** Đóng một dự án lớn xong, MiniCut trả lại nhiều bộ nhớ hơn cho máy.\n- **Công cụ AI:** Chụp nhiều khung hình cần ít bộ nhớ hơn với dự án lớn. Khi công cụ hủy một lệnh, MiniCut dừng lệnh đó. Có thể đặt keyframe cho lật ngang và lật dọc."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-windows-x64-full.distpkg",
+          "sha256": "6bf6a154343cf7fcaf116de7d46d2a5cdd4b14070b12eed400a8284427675434",
+          "size": 53641086,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "uWDrW49vrD5pbCYzrrVNBrRMqkRjS0PJdJVDVbZ1vswXdGNTnqJfAhfNio94KRdWxbapR/6ORmrONAemkPXCDA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-from-1.2.4-windows-x64.distdelta",
+              "sha256": "0cf0f543138f6595d2f69a1c86c11e09f6e0767245e35cb85fd72fe1f0206d23",
+              "size": 4768769
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-macos-arm64-full.distpkg",
+          "sha256": "acd658993e11be1a02ea0f4173889078f75e154c872b6a93d8ce90715f983e5b",
+          "size": 51145841,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "IhMMz2tMLk4oNIRXlREw7cJsMCXm1TrP+7P21IWx5bunAbsbOdlTHIdAtLg83NhiFDerB/xsCZQTORF0vrF1Dw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-from-1.2.4-macos-arm64.distdelta",
+              "sha256": "d49379452a9d4774bd66c16ec607c8845bb269c0515078719962ce68a9c441ca",
+              "size": 5132745
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-linux-x64-full.distpkg",
+          "sha256": "f8200675fd3987cb3f1800d573bc5cf650b45ac946152c241c3488f374e0b3fb",
+          "size": 59472080,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "GENVCwGJgRroKfeYbZHaSSXXVMEguJdjZ7+VchLYIz5IajrhwxH9udCWEFN+SaKP2tkwnsLaEwIHCN9L8UBWCg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.4",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.5/MiniCut-1.2.5-from-1.2.4-linux-x64.distdelta",
+              "sha256": "40f38a15eb0188a52dd4f340bea274398604ad9052477c3af1c1929460a972c8",
+              "size": 5183404
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.4",
       "build_number": 20,
