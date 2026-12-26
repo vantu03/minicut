@@ -2,6 +2,28 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.3] - 2026-12-26
+
+**Finds files again after you rename or move them, exports faster, scrubs and scrolls more smoothly, and always exports sound in full, at the right length.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Files linked again by themselves:** Rename a file or move it to a folder nearby, and MiniCut finds it when you open the project. It only takes the exact same file, so nothing gets mixed up.
+- **Find missing files:** For files further away, choose **Locate file** and pick one file or a folder. Other missing files in there are linked at the same time. Open it from the library, the preview, the right-click menu of a clip, or right after an export.
+- **Same name, changed file:** MiniCut only suggests it. It is used when you choose it.
+- **Rename, move or delete videos on Windows:** This works as soon as you close the project. You no longer have to quit MiniCut.
+- **Sound export:** When you choose WAV or another sound format, you always get that file. Gaps, muted tracks and clips whose file is missing become silence.
+- **Exact length:** The sound file is as long as the project and keeps the sample rate and channels you chose.
+- **MP4 together with WAV:** You always get both files.
+- **Projects without sound:** The Audio section in the export window is dimmed and cannot be ticked, since there is nothing to export.
+- **Original sound kept in video exports:** Sound you did not change keeps its quality instead of being compressed again.
+- **Faster export:** Much faster when you only changed the volume, edited a short part of a long video, or export a compound clip with nothing changed inside. GIFs, 10-bit 4K camera files, ProRes and HDR video with colour changes export faster too.
+- **Preview:** The picture follows closely when you drag the playhead. Soft masks and strong blur run lighter, and strong blur no longer leaves stripes on text and thin lines. AV1 video plays on older graphics cards too.
+- **Timeline:** Scrolls more smoothly with many clips. It no longer goes blank when you zoom out near the end of a project. Double clicks are recognized more reliably.
+- **Exports match the preview:** The blend mode of a clip that stands alone, and HDR clips with changed opacity, now come out right.
+- **Music files with a cover:** MP4 or MOV files that hold only music and a cover are recognized as sound.
+- **More reliable:** When the graphics card runs out of memory or cannot read a video, MiniCut keeps playing and exporting instead of showing an error. Some projects with compound clips that could not be exported now can.
+
 ## [1.2.2] - 2026-12-25
 
 **Slowing a clip is no longer blocked, paths can be duplicated, and exporting several formats is more reliable.**

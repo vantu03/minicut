@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-25T23:58:11+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.2",
+  "updated_at": "2026-12-26T18:06:49+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.3",
   "channels": {
     "stable": {
-      "latest_version": "1.2.2",
+      "latest_version": "1.2.3",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.2",
+      "latest_version": "1.2.3",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.3",
+      "build_number": 19,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-26T18:06:49+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.3",
+      "notes": {
+        "en": "**Finds files again after you rename or move them, exports faster, scrubs and scrolls more smoothly, and always exports sound in full, at the right length.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Files linked again by themselves:** Rename a file or move it to a folder nearby, and MiniCut finds it when you open the project. It only takes the exact same file, so nothing gets mixed up.\n- **Find missing files:** For files further away, choose **Locate file** and pick one file or a folder. Other missing files in there are linked at the same time. Open it from the library, the preview, the right-click menu of a clip, or right after an export.\n- **Same name, changed file:** MiniCut only suggests it. It is used when you choose it.\n- **Rename, move or delete videos on Windows:** This works as soon as you close the project. You no longer have to quit MiniCut.\n- **Sound export:** When you choose WAV or another sound format, you always get that file. Gaps, muted tracks and clips whose file is missing become silence.\n- **Exact length:** The sound file is as long as the project and keeps the sample rate and channels you chose.\n- **MP4 together with WAV:** You always get both files.\n- **Projects without sound:** The Audio section in the export window is dimmed and cannot be ticked, since there is nothing to export.\n- **Original sound kept in video exports:** Sound you did not change keeps its quality instead of being compressed again.\n- **Faster export:** Much faster when you only changed the volume, edited a short part of a long video, or export a compound clip with nothing changed inside. GIFs, 10-bit 4K camera files, ProRes and HDR video with colour changes export faster too.\n- **Preview:** The picture follows closely when you drag the playhead. Soft masks and strong blur run lighter, and strong blur no longer leaves stripes on text and thin lines. AV1 video plays on older graphics cards too.\n- **Timeline:** Scrolls more smoothly with many clips. It no longer goes blank when you zoom out near the end of a project. Double clicks are recognized more reliably.\n- **Exports match the preview:** The blend mode of a clip that stands alone, and HDR clips with changed opacity, now come out right.\n- **Music files with a cover:** MP4 or MOV files that hold only music and a cover are recognized as sound.\n- **More reliable:** When the graphics card runs out of memory or cannot read a video, MiniCut keeps playing and exporting instead of showing an error. Some projects with compound clips that could not be exported now can.",
+        "vi": "**Tự tìm lại tệp bị đổi tên hoặc di chuyển, xuất nhanh hơn, tua và cuộn mượt hơn, âm thanh luôn đủ và đúng độ dài.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Tự nối lại tệp:** Đổi tên tệp hoặc chuyển sang thư mục gần đó, MiniCut tự tìm lại khi bạn mở dự án. Chỉ nhận đúng tệp gốc nên không lo nhầm tệp.\n- **Tìm lại tệp bị thiếu:** Tệp ở xa hơn thì bấm **Tìm lại tệp** rồi chọn một tệp hoặc một thư mục, các tệp thiếu khác trong đó được nối lại cùng lúc. Có thể mở từ thư viện, khung xem trước, menu chuột phải của clip hoặc ngay sau khi xuất.\n- **Tệp cùng tên nhưng đã thay đổi:** MiniCut chỉ gợi ý, bạn chọn thì mới dùng.\n- **Đổi tên, di chuyển hoặc xóa video trên Windows:** Làm được ngay sau khi đóng dự án, không cần thoát MiniCut.\n- **Xuất âm thanh:** Đã chọn WAV hoặc định dạng âm thanh khác thì luôn nhận được tệp đó. Đoạn không có tiếng, track đang tắt tiếng hoặc clip thiếu tệp sẽ là khoảng lặng.\n- **Đúng độ dài:** Tệp âm thanh dài đúng bằng dự án, giữ đúng tần số lấy mẫu và số kênh bạn chọn.\n- **Xuất MP4 cùng WAV:** Luôn nhận đủ cả hai tệp.\n- **Dự án không có âm thanh:** Mục Âm thanh trong hộp xuất mờ đi và không tích được, vì không có gì để xuất.\n- **Giữ âm thanh gốc khi xuất video:** Đoạn tiếng bạn không chỉnh được giữ nguyên chất lượng thay vì nén lại.\n- **Xuất nhanh hơn:** Nhanh hơn nhiều khi chỉ chỉnh âm lượng, chỉ sửa một đoạn ngắn trong video dài, hoặc xuất clip gộp chưa sửa gì bên trong. GIF, video 4K 10-bit từ máy quay, ProRes và video HDR có chỉnh màu cũng xuất nhanh hơn.\n- **Xem trước:** Kéo đầu phát thì hình bám sát tay hơn. Mặt nạ viền mềm và làm mờ mạnh chạy nhẹ hơn, chữ và nét mảnh không còn bị sọc khi làm mờ mạnh. Video AV1 xem được cả trên máy có card đồ họa cũ.\n- **Timeline:** Cuộn mượt hơn khi có nhiều clip. Không còn bị trống khi thu nhỏ ở gần cuối dự án. Nhấp đúp nhận ổn định hơn.\n- **Xuất đúng như xem trước:** Chế độ hòa trộn của clip đứng một mình và clip HDR có chỉnh độ mờ giờ được giữ đúng trong video xuất ra.\n- **Tệp nhạc có ảnh bìa:** Tệp MP4 hoặc MOV chỉ có nhạc và ảnh bìa được nhận là âm thanh.\n- **Ổn định hơn:** Khi card đồ họa bị đầy bộ nhớ hoặc không đọc được video, MiniCut vẫn tiếp tục xem trước và xuất thay vì báo lỗi. Sửa lỗi một số dự án có clip gộp không xuất được."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-full.distpkg",
+          "sha256": "2558d5b68ea2808ea7cddef4d6363845d3338894c00657d8dfd0943e0b3d3670",
+          "size": 53614155,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "CpBldQo7KH4QyMil3bVb+mKu01uTTqjyyi/xztJCtPehbNNOgg12WAvp6lwFLBDvLn8PE/is3IOR0jTYvPQXDg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-from-1.2.2-windows-x64.distdelta",
+              "sha256": "20859151fcfd41874edd8eee8dd5db77a19afe17de1f1f80072a17ced12d16d1",
+              "size": 5359384
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64-full.distpkg",
+          "sha256": "0823cb656d72d3607d94cf39061cea7a6364f1939732042f63d1ebe3b6bf7d8f",
+          "size": 51102442,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "EJyGW8Kc+q8/sY/ff7Gt3l4/Bvd1Gt+9GHVp2qjkJFx+IZ80CcE69yUpMIlaxECEZ7WnKDEXxzzr8Xqj33/nCg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-from-1.2.2-macos-arm64.distdelta",
+              "sha256": "677ebee8bbfb8d24abf9312001f29285e8b9e92b55b7812efd33a6754bd625ec",
+              "size": 5684528
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-full.distpkg",
+          "sha256": "4d27aed1fc656f4d1dd40d1340f7755d3c176db1f1ec106ad3a9453573532d61",
+          "size": 59431187,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "nFKZ6wnDMh5IpbbLuXi8LFRHvXIzq05SWreGxWwp5fHE8bhgYoXtpowoBGfCOOXMFt1FXF9eyV1szovNPMrJAQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-from-1.2.2-linux-x64.distdelta",
+              "sha256": "e58d4c79ce79bcec38b4c48679f9a469e6108598bb322be9e0128268c24e479e",
+              "size": 6011690
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.3",
+      "build_number": 19,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-26T18:06:49+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.3",
+      "notes": {
+        "en": "**Finds files again after you rename or move them, exports faster, scrubs and scrolls more smoothly, and always exports sound in full, at the right length.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Files linked again by themselves:** Rename a file or move it to a folder nearby, and MiniCut finds it when you open the project. It only takes the exact same file, so nothing gets mixed up.\n- **Find missing files:** For files further away, choose **Locate file** and pick one file or a folder. Other missing files in there are linked at the same time. Open it from the library, the preview, the right-click menu of a clip, or right after an export.\n- **Same name, changed file:** MiniCut only suggests it. It is used when you choose it.\n- **Rename, move or delete videos on Windows:** This works as soon as you close the project. You no longer have to quit MiniCut.\n- **Sound export:** When you choose WAV or another sound format, you always get that file. Gaps, muted tracks and clips whose file is missing become silence.\n- **Exact length:** The sound file is as long as the project and keeps the sample rate and channels you chose.\n- **MP4 together with WAV:** You always get both files.\n- **Projects without sound:** The Audio section in the export window is dimmed and cannot be ticked, since there is nothing to export.\n- **Original sound kept in video exports:** Sound you did not change keeps its quality instead of being compressed again.\n- **Faster export:** Much faster when you only changed the volume, edited a short part of a long video, or export a compound clip with nothing changed inside. GIFs, 10-bit 4K camera files, ProRes and HDR video with colour changes export faster too.\n- **Preview:** The picture follows closely when you drag the playhead. Soft masks and strong blur run lighter, and strong blur no longer leaves stripes on text and thin lines. AV1 video plays on older graphics cards too.\n- **Timeline:** Scrolls more smoothly with many clips. It no longer goes blank when you zoom out near the end of a project. Double clicks are recognized more reliably.\n- **Exports match the preview:** The blend mode of a clip that stands alone, and HDR clips with changed opacity, now come out right.\n- **Music files with a cover:** MP4 or MOV files that hold only music and a cover are recognized as sound.\n- **More reliable:** When the graphics card runs out of memory or cannot read a video, MiniCut keeps playing and exporting instead of showing an error. Some projects with compound clips that could not be exported now can.",
+        "vi": "**Tự tìm lại tệp bị đổi tên hoặc di chuyển, xuất nhanh hơn, tua và cuộn mượt hơn, âm thanh luôn đủ và đúng độ dài.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Tự nối lại tệp:** Đổi tên tệp hoặc chuyển sang thư mục gần đó, MiniCut tự tìm lại khi bạn mở dự án. Chỉ nhận đúng tệp gốc nên không lo nhầm tệp.\n- **Tìm lại tệp bị thiếu:** Tệp ở xa hơn thì bấm **Tìm lại tệp** rồi chọn một tệp hoặc một thư mục, các tệp thiếu khác trong đó được nối lại cùng lúc. Có thể mở từ thư viện, khung xem trước, menu chuột phải của clip hoặc ngay sau khi xuất.\n- **Tệp cùng tên nhưng đã thay đổi:** MiniCut chỉ gợi ý, bạn chọn thì mới dùng.\n- **Đổi tên, di chuyển hoặc xóa video trên Windows:** Làm được ngay sau khi đóng dự án, không cần thoát MiniCut.\n- **Xuất âm thanh:** Đã chọn WAV hoặc định dạng âm thanh khác thì luôn nhận được tệp đó. Đoạn không có tiếng, track đang tắt tiếng hoặc clip thiếu tệp sẽ là khoảng lặng.\n- **Đúng độ dài:** Tệp âm thanh dài đúng bằng dự án, giữ đúng tần số lấy mẫu và số kênh bạn chọn.\n- **Xuất MP4 cùng WAV:** Luôn nhận đủ cả hai tệp.\n- **Dự án không có âm thanh:** Mục Âm thanh trong hộp xuất mờ đi và không tích được, vì không có gì để xuất.\n- **Giữ âm thanh gốc khi xuất video:** Đoạn tiếng bạn không chỉnh được giữ nguyên chất lượng thay vì nén lại.\n- **Xuất nhanh hơn:** Nhanh hơn nhiều khi chỉ chỉnh âm lượng, chỉ sửa một đoạn ngắn trong video dài, hoặc xuất clip gộp chưa sửa gì bên trong. GIF, video 4K 10-bit từ máy quay, ProRes và video HDR có chỉnh màu cũng xuất nhanh hơn.\n- **Xem trước:** Kéo đầu phát thì hình bám sát tay hơn. Mặt nạ viền mềm và làm mờ mạnh chạy nhẹ hơn, chữ và nét mảnh không còn bị sọc khi làm mờ mạnh. Video AV1 xem được cả trên máy có card đồ họa cũ.\n- **Timeline:** Cuộn mượt hơn khi có nhiều clip. Không còn bị trống khi thu nhỏ ở gần cuối dự án. Nhấp đúp nhận ổn định hơn.\n- **Xuất đúng như xem trước:** Chế độ hòa trộn của clip đứng một mình và clip HDR có chỉnh độ mờ giờ được giữ đúng trong video xuất ra.\n- **Tệp nhạc có ảnh bìa:** Tệp MP4 hoặc MOV chỉ có nhạc và ảnh bìa được nhận là âm thanh.\n- **Ổn định hơn:** Khi card đồ họa bị đầy bộ nhớ hoặc không đọc được video, MiniCut vẫn tiếp tục xem trước và xuất thay vì báo lỗi. Sửa lỗi một số dự án có clip gộp không xuất được."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-full.distpkg",
+          "sha256": "2558d5b68ea2808ea7cddef4d6363845d3338894c00657d8dfd0943e0b3d3670",
+          "size": 53614155,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "CpBldQo7KH4QyMil3bVb+mKu01uTTqjyyi/xztJCtPehbNNOgg12WAvp6lwFLBDvLn8PE/is3IOR0jTYvPQXDg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-from-1.2.2-windows-x64.distdelta",
+              "sha256": "20859151fcfd41874edd8eee8dd5db77a19afe17de1f1f80072a17ced12d16d1",
+              "size": 5359384
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64-full.distpkg",
+          "sha256": "0823cb656d72d3607d94cf39061cea7a6364f1939732042f63d1ebe3b6bf7d8f",
+          "size": 51102442,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "EJyGW8Kc+q8/sY/ff7Gt3l4/Bvd1Gt+9GHVp2qjkJFx+IZ80CcE69yUpMIlaxECEZ7WnKDEXxzzr8Xqj33/nCg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-from-1.2.2-macos-arm64.distdelta",
+              "sha256": "677ebee8bbfb8d24abf9312001f29285e8b9e92b55b7812efd33a6754bd625ec",
+              "size": 5684528
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-full.distpkg",
+          "sha256": "4d27aed1fc656f4d1dd40d1340f7755d3c176db1f1ec106ad3a9453573532d61",
+          "size": 59431187,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "nFKZ6wnDMh5IpbbLuXi8LFRHvXIzq05SWreGxWwp5fHE8bhgYoXtpowoBGfCOOXMFt1FXF9eyV1szovNPMrJAQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.2",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-from-1.2.2-linux-x64.distdelta",
+              "sha256": "e58d4c79ce79bcec38b4c48679f9a469e6108598bb322be9e0128268c24e479e",
+              "size": 6011690
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.2",
       "build_number": 18,
