@@ -2,6 +2,23 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.4] - 2026-12-27
+
+**A small map when you zoom into the preview, compound clips you can leave almost instantly, and exports that are seamless with truer colours.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Small map when zoomed in:** Zoom into the preview and a small frame in the lower right corner shows where you are. Click or drag on it to move around.
+- **Compound clips:** Going back out after an edit inside no longer makes you wait, even in large projects.
+- **Projects with a missing file:** Moving and trimming clips stays smooth when the project uses many files.
+- **Videos joined from several parts:** Pictures after a cut are no longer broken or out of order with some video files.
+- **Sound where parts meet:** Exports no longer have tiny gaps between the parts.
+- **HDR:** HDR clips keep their brightness while they fade in and out. Some exported HDR videos are no longer slightly too dark.
+- **Colours on Mac:** Some videos looked brighter or darker than they are. They now look right in the preview and in exports.
+- **AV1 export:** Needs much less memory on computers whose graphics card cannot make AV1.
+- **Cancelling or quitting during an export:** Cancelling no longer closes MiniCut on some Linux computers. When you quit halfway, MiniCut closes completely and removes the unfinished file.
+- **Thumbnails on the timeline:** Appear faster for 4K video.
+
 ## [1.2.3] - 2026-12-26
 
 **Finds files again after you rename or move them, exports faster, scrubs and scrolls more smoothly, and always exports sound in full, at the right length.**

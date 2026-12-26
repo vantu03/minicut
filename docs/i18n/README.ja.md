@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Windows 版 MiniCut をダウンロード (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="macOS 版 MiniCut をダウンロード (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Linux 版 MiniCut をダウンロード (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.3</strong> ·
+    <strong>v1.2.4</strong> ·
     <a href="#download">その他の形式 (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">はじめに</a> ·
     <a href="../features.md">機能一覧</a> ·
@@ -90,9 +90,9 @@
 
 | プラットフォーム | 推奨インストーラー | その他の形式 | 動作要件 |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**インストーラー `.exe`** (53.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-setup.exe) | [ポータブル `.zip` (58.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**ディスクイメージ `.dmg`** (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.dmg) | [`.pkg` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.pkg) · [ポータブル `.zip` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64.deb) | [`.rpm` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64.rpm) · [`setup` (60.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-setup) · [`.tar.zst` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**インストーラー `.exe`** (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-setup.exe) | [ポータブル `.zip` (58.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**ディスクイメージ `.dmg`** (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.dmg) | [`.pkg` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.pkg) · [ポータブル `.zip` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64.deb) | [`.rpm` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64.rpm) · [`setup` (60.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-setup) · [`.tar.zst` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **初回起動時のセキュリティ警告について：** MiniCut は有料コード署名証明書を未取得の無料リリースです。Windows では「詳細情報 → 実行」、macOS では「システム設定 → プライバシーとセキュリティ → このまま開く」または `xattr -cr /Applications/MiniCut.app` で起動できます。
 

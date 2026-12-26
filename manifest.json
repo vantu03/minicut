@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-26T18:06:49+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.3",
+  "updated_at": "2026-12-27T02:43:40+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.4",
   "channels": {
     "stable": {
-      "latest_version": "1.2.3",
+      "latest_version": "1.2.4",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.3",
+      "latest_version": "1.2.4",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.4",
+      "build_number": 20,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-27T02:43:40+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.4",
+      "notes": {
+        "en": "**A small map when you zoom into the preview, compound clips you can leave almost instantly, and exports that are seamless with truer colours.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Small map when zoomed in:** Zoom into the preview and a small frame in the lower right corner shows where you are. Click or drag on it to move around.\n- **Compound clips:** Going back out after an edit inside no longer makes you wait, even in large projects.\n- **Projects with a missing file:** Moving and trimming clips stays smooth when the project uses many files.\n- **Videos joined from several parts:** Pictures after a cut are no longer broken or out of order with some video files.\n- **Sound where parts meet:** Exports no longer have tiny gaps between the parts.\n- **HDR:** HDR clips keep their brightness while they fade in and out. Some exported HDR videos are no longer slightly too dark.\n- **Colours on Mac:** Some videos looked brighter or darker than they are. They now look right in the preview and in exports.\n- **AV1 export:** Needs much less memory on computers whose graphics card cannot make AV1.\n- **Cancelling or quitting during an export:** Cancelling no longer closes MiniCut on some Linux computers. When you quit halfway, MiniCut closes completely and removes the unfinished file.\n- **Thumbnails on the timeline:** Appear faster for 4K video.",
+        "vi": "**Bản đồ nhỏ khi phóng to khung xem trước, ra khỏi clip gộp gần như ngay lập tức, video xuất ra liền mạch và đúng màu hơn.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Bản đồ nhỏ khi phóng to:** Phóng to khung xem trước thì góc dưới bên phải hiện một khung nhỏ cho biết bạn đang ở đâu. Bấm hoặc kéo trên đó để di chuyển.\n- **Clip gộp:** Sửa bên trong rồi quay ra ngoài không còn phải chờ lâu, kể cả dự án lớn.\n- **Dự án có tệp bị thiếu:** Kéo và cắt clip vẫn mượt khi dự án dùng nhiều tệp.\n- **Video ghép từ nhiều đoạn:** Hình sau điểm cắt không còn bị vỡ hoặc sai thứ tự ở một số tệp video.\n- **Âm thanh ở chỗ nối:** Không còn khoảng hở rất ngắn giữa các đoạn khi xuất.\n- **HDR:** Clip HDR giữ đúng độ sáng trong lúc mờ dần vào và ra. Một số video HDR xuất ra không còn hơi tối.\n- **Màu sắc trên Mac:** Một số video trước đây hiện sáng hoặc tối hơn thật, nay đúng màu khi xem trước và khi xuất.\n- **Xuất AV1:** Cần ít bộ nhớ hơn nhiều trên máy không có card đồ họa hỗ trợ AV1.\n- **Hủy hoặc thoát khi đang xuất:** Hủy xuất không còn làm MiniCut tự tắt trên một số máy Linux. Thoát giữa chừng thì MiniCut đóng hẳn và dọn phần đang xuất dở.\n- **Ảnh thu nhỏ trên timeline:** Hiện nhanh hơn với video 4K."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-full.distpkg",
+          "sha256": "7b6de210ecf7a2639c6fb864baf5b979ab0adc1bcf6edb388b515423a45b56e9",
+          "size": 53634037,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "plzcFcEdBAs2LSY8NOGxaXIr62+onP9+Pcndh1K6+AnkBJsjms63PflRybYBJofd7rfckGcn1ckvXbmmOgpnBg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-from-1.2.3-windows-x64.distdelta",
+              "sha256": "9e2d586ec98b837b57b54b1118e1b2fe144f0ec02d5a0388b6017c663d0901fb",
+              "size": 4817213
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64-full.distpkg",
+          "sha256": "5dc50253629cfe188d1d8a47fa5b2a20c4a38e4f6d77717a6797d653eae52b31",
+          "size": 51132025,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "2aIX7u/GGm5Nt4PLHshWwJPThvjYsafuEf+WPEM0E3N5s5iBxstiSDC63ezMsD5YVdMbNr0YA1rshOhh8XzIDw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-from-1.2.3-macos-arm64.distdelta",
+              "sha256": "059a05ac9c3ffa86a830282b2b9f79c68e06bbc5954dec18dce3bb153893a590",
+              "size": 5041517
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-full.distpkg",
+          "sha256": "37ab55a6c46daec288b250c3855e471cec93b8fc82c7255c696e5342969582f6",
+          "size": 59448988,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "cY2fzzpv4XEucqZlE47+Z7YAQX6/HMgW2QE5++mG3mbcLc3Q9aHXwDT6rFkHuFbkO3oRSCyu5gbgfrcb/pvuDQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-from-1.2.3-linux-x64.distdelta",
+              "sha256": "e2638c72caab7a47ea3e9d2f19a734d686fd8583d04653720c0205717638e89d",
+              "size": 5212590
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.4",
+      "build_number": 20,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-27T02:43:40+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.4",
+      "notes": {
+        "en": "**A small map when you zoom into the preview, compound clips you can leave almost instantly, and exports that are seamless with truer colours.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Small map when zoomed in:** Zoom into the preview and a small frame in the lower right corner shows where you are. Click or drag on it to move around.\n- **Compound clips:** Going back out after an edit inside no longer makes you wait, even in large projects.\n- **Projects with a missing file:** Moving and trimming clips stays smooth when the project uses many files.\n- **Videos joined from several parts:** Pictures after a cut are no longer broken or out of order with some video files.\n- **Sound where parts meet:** Exports no longer have tiny gaps between the parts.\n- **HDR:** HDR clips keep their brightness while they fade in and out. Some exported HDR videos are no longer slightly too dark.\n- **Colours on Mac:** Some videos looked brighter or darker than they are. They now look right in the preview and in exports.\n- **AV1 export:** Needs much less memory on computers whose graphics card cannot make AV1.\n- **Cancelling or quitting during an export:** Cancelling no longer closes MiniCut on some Linux computers. When you quit halfway, MiniCut closes completely and removes the unfinished file.\n- **Thumbnails on the timeline:** Appear faster for 4K video.",
+        "vi": "**Bản đồ nhỏ khi phóng to khung xem trước, ra khỏi clip gộp gần như ngay lập tức, video xuất ra liền mạch và đúng màu hơn.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Bản đồ nhỏ khi phóng to:** Phóng to khung xem trước thì góc dưới bên phải hiện một khung nhỏ cho biết bạn đang ở đâu. Bấm hoặc kéo trên đó để di chuyển.\n- **Clip gộp:** Sửa bên trong rồi quay ra ngoài không còn phải chờ lâu, kể cả dự án lớn.\n- **Dự án có tệp bị thiếu:** Kéo và cắt clip vẫn mượt khi dự án dùng nhiều tệp.\n- **Video ghép từ nhiều đoạn:** Hình sau điểm cắt không còn bị vỡ hoặc sai thứ tự ở một số tệp video.\n- **Âm thanh ở chỗ nối:** Không còn khoảng hở rất ngắn giữa các đoạn khi xuất.\n- **HDR:** Clip HDR giữ đúng độ sáng trong lúc mờ dần vào và ra. Một số video HDR xuất ra không còn hơi tối.\n- **Màu sắc trên Mac:** Một số video trước đây hiện sáng hoặc tối hơn thật, nay đúng màu khi xem trước và khi xuất.\n- **Xuất AV1:** Cần ít bộ nhớ hơn nhiều trên máy không có card đồ họa hỗ trợ AV1.\n- **Hủy hoặc thoát khi đang xuất:** Hủy xuất không còn làm MiniCut tự tắt trên một số máy Linux. Thoát giữa chừng thì MiniCut đóng hẳn và dọn phần đang xuất dở.\n- **Ảnh thu nhỏ trên timeline:** Hiện nhanh hơn với video 4K."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-full.distpkg",
+          "sha256": "7b6de210ecf7a2639c6fb864baf5b979ab0adc1bcf6edb388b515423a45b56e9",
+          "size": 53634037,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "plzcFcEdBAs2LSY8NOGxaXIr62+onP9+Pcndh1K6+AnkBJsjms63PflRybYBJofd7rfckGcn1ckvXbmmOgpnBg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-from-1.2.3-windows-x64.distdelta",
+              "sha256": "9e2d586ec98b837b57b54b1118e1b2fe144f0ec02d5a0388b6017c663d0901fb",
+              "size": 4817213
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64-full.distpkg",
+          "sha256": "5dc50253629cfe188d1d8a47fa5b2a20c4a38e4f6d77717a6797d653eae52b31",
+          "size": 51132025,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "2aIX7u/GGm5Nt4PLHshWwJPThvjYsafuEf+WPEM0E3N5s5iBxstiSDC63ezMsD5YVdMbNr0YA1rshOhh8XzIDw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-from-1.2.3-macos-arm64.distdelta",
+              "sha256": "059a05ac9c3ffa86a830282b2b9f79c68e06bbc5954dec18dce3bb153893a590",
+              "size": 5041517
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-full.distpkg",
+          "sha256": "37ab55a6c46daec288b250c3855e471cec93b8fc82c7255c696e5342969582f6",
+          "size": 59448988,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "cY2fzzpv4XEucqZlE47+Z7YAQX6/HMgW2QE5++mG3mbcLc3Q9aHXwDT6rFkHuFbkO3oRSCyu5gbgfrcb/pvuDQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.3",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-from-1.2.3-linux-x64.distdelta",
+              "sha256": "e2638c72caab7a47ea3e9d2f19a734d686fd8583d04653720c0205717638e89d",
+              "size": 5212590
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.3",
       "build_number": 19,

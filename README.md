@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-setup.exe">
     <img src="assets/download-windows.svg" alt="Download MiniCut for Windows (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.dmg">
     <img src="assets/download-macos.svg" alt="Download MiniCut for macOS (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64.deb">
     <img src="assets/download-linux.svg" alt="Download MiniCut for Linux (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.3</strong> ·
+    <strong>v1.2.4</strong> ·
     <a href="#download">All Formats (.zip / .pkg / .rpm / setup)</a> ·
     <a href="docs/getting-started.md">Getting Started</a> ·
     <a href="docs/features.md">Features</a> ·
@@ -145,15 +145,15 @@ See the full tool list, security controls, and example AI workflows in [docs/mcp
 ---
 
 <a id="download"></a>
-## Download / Tải xuống (v1.2.3)
+## Download / Tải xuống (v1.2.4)
 
 Official builds are distributed through [GitHub Releases](https://github.com/vantu03/minicut/releases). Every installation is self-contained and requires no external runtime or developer dependencies.
 
 | Platform | Recommended Installer | Other Formats | Requirements |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Setup `.exe`** (53.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-setup.exe) | [Portable `.zip` (58.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Disk Image `.dmg`** (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.dmg) | [Installer `.pkg` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64.pkg) · [Portable `.zip` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64.deb) | [Fedora/RHEL `.rpm` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64.rpm) · [Universal `setup` (60.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-setup) · [Portable `.tar.zst` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.3/MiniCut-1.2.3-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04 or equivalent) |
+| **Windows (`x64`)** | [**Setup `.exe`** (54.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-setup.exe) | [Portable `.zip` (58.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Disk Image `.dmg`** (54.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.dmg) | [Installer `.pkg` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64.pkg) · [Portable `.zip` (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64.deb) | [Fedora/RHEL `.rpm` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64.rpm) · [Universal `setup` (60.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-setup) · [Portable `.tar.zst` (56.7 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.4/MiniCut-1.2.4-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04 or equivalent) |
 
 <details>
 <summary><strong>First-run security notice (Windows SmartScreen / macOS Gatekeeper) · Lưu ý khi mở lần đầu</strong></summary>
@@ -161,7 +161,7 @@ Official builds are distributed through [GitHub Releases](https://github.com/van
 Because MiniCut is an independent free release without a paid OS code-signing certificate yet, your operating system may display an "unrecognized app" prompt on first launch:
 - **Windows:** Click **More info** (*Thông tin khác*) → **Run anyway** (*Vẫn chạy*).
 - **macOS:** If macOS blocks opening the app, go to **System Settings → Privacy & Security** and click **Open Anyway**, or run `xattr -cr /Applications/MiniCut.app` in Terminal.
-- **Ubuntu 26.04 (`.deb`):** Install via terminal with `sudo apt install ./MiniCut-1.2.3-linux-x64.deb`, or use the universal `MiniCut-1.2.3-linux-x64-setup` installer (no `sudo` required).
+- **Ubuntu 26.04 (`.deb`):** Install via terminal with `sudo apt install ./MiniCut-1.2.4-linux-x64.deb`, or use the universal `MiniCut-1.2.4-linux-x64-setup` installer (no `sudo` required).
 
 </details>
 
