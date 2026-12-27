@@ -2,6 +2,15 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.6] - 2026-12-27
+
+**The loading icon in the preview is now easy to see on every background.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Loading icon on Linux:** With a checkerboard or white preview background, the loading icon could not be seen and the preview only looked black. This is fixed.
+- **Longer waits:** The preview now also shows the loading icon in some longer waits where it used to show nothing.
+
 ## [1.2.5] - 2026-12-27
 
 **Large projects open and close more smoothly, and the preview tells you right away that it is loading.**

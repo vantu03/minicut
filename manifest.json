@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-27T06:47:36+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.5",
+  "updated_at": "2026-12-27T08:46:08+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.6",
   "channels": {
     "stable": {
-      "latest_version": "1.2.5",
+      "latest_version": "1.2.6",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.5",
+      "latest_version": "1.2.6",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.6",
+      "build_number": 22,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-27T08:46:08+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.6",
+      "notes": {
+        "en": "**The loading icon in the preview is now easy to see on every background.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Loading icon on Linux:** With a checkerboard or white preview background, the loading icon could not be seen and the preview only looked black. This is fixed.\n- **Longer waits:** The preview now also shows the loading icon in some longer waits where it used to show nothing.",
+        "vi": "**Biểu tượng đang tải trong khung xem trước giờ nhìn rõ trên mọi nền.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Biểu tượng đang tải trên Linux:** Khi chọn nền xem trước caro hoặc trắng, biểu tượng đang tải không nhìn thấy được, khung xem trước chỉ hiện một màu đen. Lỗi này đã được sửa.\n- **Những lúc chờ lâu:** Khung xem trước giờ cũng hiện biểu tượng đang tải trong một số lúc chờ lâu mà trước đây không hiện gì."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-windows-x64-full.distpkg",
+          "sha256": "5fa5b90099134a299cad093ce93dd1061762f1946aeb8ce3e1f4e66462f84977",
+          "size": 53641642,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "pd+kmWTnAgOcpIyFoMd+Ya+bFqEhEsFVFPRelk2YAsMa0nWzlaOnHDitES9A43VHKs7EXUER0B+YCg8CFPPNBA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-from-1.2.5-windows-x64.distdelta",
+              "sha256": "f54551e2e60332bb6bb66057c660f340cb4e1129b73cc80e615fe02c2ee7acf8",
+              "size": 2454910
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-macos-arm64-full.distpkg",
+          "sha256": "4e501aaa23d3b3d845875854f924d99503da59492f821b5f2020b3b786405d79",
+          "size": 51154135,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "qB9omO1MWPxm1uKXlzwzq58E97Iv9d80Ql7oth7LRilY4OCZkeou1YqAOomgy8dDokcMB4PqZP3vKZtRQnjEBg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-from-1.2.5-macos-arm64.distdelta",
+              "sha256": "79bee47e178cb6037b97ae78ccc0f2f851bfeb6dc4a746ddd8a8839916b18716",
+              "size": 2453486
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-linux-x64-full.distpkg",
+          "sha256": "71dbd2c0a72acff0fcfb8fda982ef2aa096be52dc6a347b695a66410de4c01be",
+          "size": 59474160,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "Tm6W4JH+9DCuq3ZMkFsEUIwB9GGaiy5ODcHYzdeHU8Dj66zks1asUpnuSMIIFlQ6/YGcnLWsx/5YpjcfTlxnDA==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-from-1.2.5-linux-x64.distdelta",
+              "sha256": "8f8212906e040fa15fd34b5db901356e3aae261437d61653ba7802f196dd0951",
+              "size": 2222298
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.6",
+      "build_number": 22,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-27T08:46:08+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.6",
+      "notes": {
+        "en": "**The loading icon in the preview is now easy to see on every background.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Loading icon on Linux:** With a checkerboard or white preview background, the loading icon could not be seen and the preview only looked black. This is fixed.\n- **Longer waits:** The preview now also shows the loading icon in some longer waits where it used to show nothing.",
+        "vi": "**Biểu tượng đang tải trong khung xem trước giờ nhìn rõ trên mọi nền.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Biểu tượng đang tải trên Linux:** Khi chọn nền xem trước caro hoặc trắng, biểu tượng đang tải không nhìn thấy được, khung xem trước chỉ hiện một màu đen. Lỗi này đã được sửa.\n- **Những lúc chờ lâu:** Khung xem trước giờ cũng hiện biểu tượng đang tải trong một số lúc chờ lâu mà trước đây không hiện gì."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-windows-x64-full.distpkg",
+          "sha256": "5fa5b90099134a299cad093ce93dd1061762f1946aeb8ce3e1f4e66462f84977",
+          "size": 53641642,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "pd+kmWTnAgOcpIyFoMd+Ya+bFqEhEsFVFPRelk2YAsMa0nWzlaOnHDitES9A43VHKs7EXUER0B+YCg8CFPPNBA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-from-1.2.5-windows-x64.distdelta",
+              "sha256": "f54551e2e60332bb6bb66057c660f340cb4e1129b73cc80e615fe02c2ee7acf8",
+              "size": 2454910
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-macos-arm64-full.distpkg",
+          "sha256": "4e501aaa23d3b3d845875854f924d99503da59492f821b5f2020b3b786405d79",
+          "size": 51154135,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "qB9omO1MWPxm1uKXlzwzq58E97Iv9d80Ql7oth7LRilY4OCZkeou1YqAOomgy8dDokcMB4PqZP3vKZtRQnjEBg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-from-1.2.5-macos-arm64.distdelta",
+              "sha256": "79bee47e178cb6037b97ae78ccc0f2f851bfeb6dc4a746ddd8a8839916b18716",
+              "size": 2453486
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-linux-x64-full.distpkg",
+          "sha256": "71dbd2c0a72acff0fcfb8fda982ef2aa096be52dc6a347b695a66410de4c01be",
+          "size": 59474160,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "Tm6W4JH+9DCuq3ZMkFsEUIwB9GGaiy5ODcHYzdeHU8Dj66zks1asUpnuSMIIFlQ6/YGcnLWsx/5YpjcfTlxnDA==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.5",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.6/MiniCut-1.2.6-from-1.2.5-linux-x64.distdelta",
+              "sha256": "8f8212906e040fa15fd34b5db901356e3aae261437d61653ba7802f196dd0951",
+              "size": 2222298
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.5",
       "build_number": 21,
