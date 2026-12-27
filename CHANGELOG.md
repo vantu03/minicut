@@ -2,6 +2,18 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.7] - 2026-12-28
+
+**Export the frame you are looking at as a picture.**
+
+![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
+
+- **Export the current frame:** The ☰ button at the top right of the preview can now save the frame at the playhead as a JPEG or PNG picture, from SD up to 4K.
+- **Straight into the project:** The exported picture can be added to the project library right away, ready to use.
+- **PNG keeps transparency:** Empty areas of the frame stay transparent, handy for reusing the picture elsewhere.
+- **The Export window shows your project:** Its picture is now the project you have open instead of a black box or the first file.
+- **Esc key:** Closes dialog windows even when no field has been clicked.
+
 ## [1.2.6] - 2026-12-27
 
 **The loading icon in the preview is now easy to see on every background.**

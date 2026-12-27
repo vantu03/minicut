@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-27T08:46:08+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.6",
+  "updated_at": "2026-12-28T03:28:00+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.7",
   "channels": {
     "stable": {
-      "latest_version": "1.2.6",
+      "latest_version": "1.2.7",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.6",
+      "latest_version": "1.2.7",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.7",
+      "build_number": 23,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-28T03:28:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.7",
+      "notes": {
+        "en": "**Export the frame you are looking at as a picture.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Export the current frame:** The ☰ button at the top right of the preview can now save the frame at the playhead as a JPEG or PNG picture, from SD up to 4K.\n- **Straight into the project:** The exported picture can be added to the project library right away, ready to use.\n- **PNG keeps transparency:** Empty areas of the frame stay transparent, handy for reusing the picture elsewhere.\n- **The Export window shows your project:** Its picture is now the project you have open instead of a black box or the first file.\n- **Esc key:** Closes dialog windows even when no field has been clicked.",
+        "vi": "**Xuất khung hình đang xem thành ảnh.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Xuất khung hình hiện tại:** Nút ☰ ở góc phải phía trên khung xem trước có thêm mục lưu khung hình tại vị trí con trỏ thành ảnh JPEG hoặc PNG, chọn được độ phân giải từ SD đến 4K.\n- **Đưa luôn vào dự án:** Ảnh vừa xuất có thể được nhập thẳng vào thư viện của dự án để dùng tiếp.\n- **Ảnh PNG giữ nền trong suốt:** Chỗ không có hình trong khung sẽ trong suốt, tiện ghép vào chỗ khác.\n- **Cửa sổ Xuất hiện đúng dự án:** Hình bên trái cửa sổ Xuất nay là hình dự án đang mở, không còn đen hay hiện nhầm tệp đầu tiên.\n- **Phím Esc:** Đóng được các cửa sổ hộp thoại ngay cả khi chưa bấm vào ô nào."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-windows-x64-full.distpkg",
+          "sha256": "5a2126909fa7a2809835d291eeda3a203e30e2f7f4db323ecebf8631accea8b5",
+          "size": 53658625,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yQSL77w0ypDS2YlGvnzadQgjdV7MdPjhvl0KSkJORdbmC7APdK8jzEc5VqzaVSVKCEDtCmBuPb8ALlOMdy9ZCA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-from-1.2.6-windows-x64.distdelta",
+              "sha256": "ea41ec858578ced4af3e99de26524d23b76fbd099983bf2b4767c1bc1799f632",
+              "size": 4787106
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-macos-arm64-full.distpkg",
+          "sha256": "1f8455ef60e7976f2f76765e6dc6fed5e5d453a1a33c2dd5060bf5a00a718c59",
+          "size": 51162279,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "EY2cmhWVgdUiY5M7TA2KSIFA5pb5aDpwT2p4gRTGpROSPSJC2pbbpNTWs9TwIIxPxU3ljETH3W2t6pxHC+6iDQ==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-from-1.2.6-macos-arm64.distdelta",
+              "sha256": "92f826e88fd9f42f81da7d37e9506ace4b3121e69852d77e0ec0b9e3b0aa5b80",
+              "size": 4997106
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-linux-x64-full.distpkg",
+          "sha256": "beab544e26e5a28103954e7628c2986564d957c1a87d5fef717df9c4fcbe4c92",
+          "size": 59507502,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "d7E3D9zL4TSk2yxfOxP579ixa7lAHjBrRdA90SdwS772SGHI4R9MBOKW6XCdog2XaalhuFkl0rXer4GGbBN5Cw==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-from-1.2.6-linux-x64.distdelta",
+              "sha256": "a02cd6cc649100ae8cd06309c4dc5a58380df525536dea3ae72e93354a78add4",
+              "size": 5181763
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.7",
+      "build_number": 23,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-28T03:28:00+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.7",
+      "notes": {
+        "en": "**Export the frame you are looking at as a picture.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Export the current frame:** The ☰ button at the top right of the preview can now save the frame at the playhead as a JPEG or PNG picture, from SD up to 4K.\n- **Straight into the project:** The exported picture can be added to the project library right away, ready to use.\n- **PNG keeps transparency:** Empty areas of the frame stay transparent, handy for reusing the picture elsewhere.\n- **The Export window shows your project:** Its picture is now the project you have open instead of a black box or the first file.\n- **Esc key:** Closes dialog windows even when no field has been clicked.",
+        "vi": "**Xuất khung hình đang xem thành ảnh.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Xuất khung hình hiện tại:** Nút ☰ ở góc phải phía trên khung xem trước có thêm mục lưu khung hình tại vị trí con trỏ thành ảnh JPEG hoặc PNG, chọn được độ phân giải từ SD đến 4K.\n- **Đưa luôn vào dự án:** Ảnh vừa xuất có thể được nhập thẳng vào thư viện của dự án để dùng tiếp.\n- **Ảnh PNG giữ nền trong suốt:** Chỗ không có hình trong khung sẽ trong suốt, tiện ghép vào chỗ khác.\n- **Cửa sổ Xuất hiện đúng dự án:** Hình bên trái cửa sổ Xuất nay là hình dự án đang mở, không còn đen hay hiện nhầm tệp đầu tiên.\n- **Phím Esc:** Đóng được các cửa sổ hộp thoại ngay cả khi chưa bấm vào ô nào."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-windows-x64-full.distpkg",
+          "sha256": "5a2126909fa7a2809835d291eeda3a203e30e2f7f4db323ecebf8631accea8b5",
+          "size": 53658625,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yQSL77w0ypDS2YlGvnzadQgjdV7MdPjhvl0KSkJORdbmC7APdK8jzEc5VqzaVSVKCEDtCmBuPb8ALlOMdy9ZCA==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-from-1.2.6-windows-x64.distdelta",
+              "sha256": "ea41ec858578ced4af3e99de26524d23b76fbd099983bf2b4767c1bc1799f632",
+              "size": 4787106
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-macos-arm64-full.distpkg",
+          "sha256": "1f8455ef60e7976f2f76765e6dc6fed5e5d453a1a33c2dd5060bf5a00a718c59",
+          "size": 51162279,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "EY2cmhWVgdUiY5M7TA2KSIFA5pb5aDpwT2p4gRTGpROSPSJC2pbbpNTWs9TwIIxPxU3ljETH3W2t6pxHC+6iDQ==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-from-1.2.6-macos-arm64.distdelta",
+              "sha256": "92f826e88fd9f42f81da7d37e9506ace4b3121e69852d77e0ec0b9e3b0aa5b80",
+              "size": 4997106
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-linux-x64-full.distpkg",
+          "sha256": "beab544e26e5a28103954e7628c2986564d957c1a87d5fef717df9c4fcbe4c92",
+          "size": 59507502,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "d7E3D9zL4TSk2yxfOxP579ixa7lAHjBrRdA90SdwS772SGHI4R9MBOKW6XCdog2XaalhuFkl0rXer4GGbBN5Cw==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.6",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.7/MiniCut-1.2.7-from-1.2.6-linux-x64.distdelta",
+              "sha256": "a02cd6cc649100ae8cd06309c4dc5a58380df525536dea3ae72e93354a78add4",
+              "size": 5181763
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.6",
       "build_number": 22,
