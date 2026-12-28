@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-28T03:28:00+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.7",
+  "updated_at": "2026-12-28T07:22:51+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.8",
   "channels": {
     "stable": {
-      "latest_version": "1.2.7",
+      "latest_version": "1.2.8",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.7",
+      "latest_version": "1.2.8",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.8",
+      "build_number": 24,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-28T07:22:51+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.8",
+      "notes": {
+        "en": "**Select folders together with files, and zoom the preview with one button.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Folders and files in one selection:** Holding Ctrl (Windows, Linux) or Cmd (macOS) and clicking a folder in the library no longer drops the files you had selected. Several folders and files can be deleted at once.\n- **Zoom button for the preview:** Right before the aspect ratio button, with a slider between − and + buttons and a mark at the fitted size.\n- **Default marks on sliders:** Scale, speed, volume, colors, font size and many other sliders have a mark at their default. While the magnet of the Timeline is on, a slider dragged close to the mark goes right to it; switch the magnet off to drag freely.\n- **Simpler motion durations:** In and Out durations are shown and changed in steps of 0.1 seconds.\n- **Closing a menu keeps your selection:** Clicking elsewhere just to close a menu no longer clears what you selected in the library.\n- **The ⋮ button of folders:** Now visible in the light theme.",
+        "vi": "**Chọn cả thư mục lẫn tệp, thu phóng khung xem trước bằng một nút.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Chọn thư mục cùng với tệp:** Giữ Ctrl (Windows, Linux) hoặc Cmd (macOS) rồi bấm vào thư mục trong thư viện không còn làm mất các tệp đang chọn. Xóa được nhiều thư mục và tệp cùng lúc.\n- **Nút thu phóng khung xem trước:** Nằm ngay trước nút tỉ lệ, có thanh kéo với nút − và + ở hai đầu, cùng một vạch đánh dấu cỡ vừa khung.\n- **Vạch mặc định trên thanh kéo:** Tỉ lệ, tốc độ, âm lượng, màu sắc, cỡ chữ và nhiều thanh kéo khác có vạch ở mức mặc định. Khi nam châm trên Timeline đang bật, kéo tới gần là thanh tự về đúng vạch; tắt nam châm thì kéo tự do.\n- **Thời lượng chuyển động gọn hơn:** Thời lượng Vào và Ra hiển thị và chỉnh theo từng 0,1 giây.\n- **Đóng menu không còn mất lựa chọn:** Bấm ra ngoài chỉ để đóng menu thì các mục đang chọn trong thư viện vẫn giữ nguyên.\n- **Nút ⋮ của thư mục:** Đã nhìn thấy được trong giao diện sáng."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-windows-x64-full.distpkg",
+          "sha256": "88fbc86727bfc90674b61d6bde89f124bfe696b738ccd4597070fa7ff6b7f038",
+          "size": 53667021,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "H8JOQ12C6bEbuwHzEuuo0Q55SanQGfYtOoQ0cDL5h69bEjhYOhuQsWcryZ+JY+yhMbSbHAEOFHEL85YzH/A/DQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.7",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-from-1.2.7-windows-x64.distdelta",
+              "sha256": "1f1f989b1c2dd157e4273851be1a878d17343b4c580ec36b03a6a6793fb4f96d",
+              "size": 4336302
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-macos-arm64-full.distpkg",
+          "sha256": "a5bf2cae9f8494dfe6ad9a45f576b546cec0c157128d7071b2a98637fa1a1513",
+          "size": 51172340,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yQSJE4EA3FCv/PwFPjZBAw2dik3WsaXjxreA4H1wFktqsPgXkQ9qTJgBIRgxElmvDr8WZ6EOrWkSH/NtnLgPCA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.7",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-from-1.2.7-macos-arm64.distdelta",
+              "sha256": "dcf1152dc8ce7a7ea8a37c7f94c0afaeb946f134aa3b31ca56033c4d491829c7",
+              "size": 4732239
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-linux-x64-full.distpkg",
+          "sha256": "465aa68b8d18a77891378675d023d0a07a9bdc7bf571c5a81b930b0082b64225",
+          "size": 59524101,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "rXXEsLdU1lAqBF815RaH4PZmDYsPw/mry6mAYGmxzYsnAG5jU97FcWxYVnbd001Mu5BCmlNNUCzl0xHro0x4Dg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.7",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-from-1.2.7-linux-x64.distdelta",
+              "sha256": "bb733fafabbaeb3cb8c7f64d5b41aca3aaa5ce2334b085f04cae6df7befd74c4",
+              "size": 4855422
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.8",
+      "build_number": 24,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-28T07:22:51+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.8",
+      "notes": {
+        "en": "**Select folders together with files, and zoom the preview with one button.**\n\n![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Folders and files in one selection:** Holding Ctrl (Windows, Linux) or Cmd (macOS) and clicking a folder in the library no longer drops the files you had selected. Several folders and files can be deleted at once.\n- **Zoom button for the preview:** Right before the aspect ratio button, with a slider between − and + buttons and a mark at the fitted size.\n- **Default marks on sliders:** Scale, speed, volume, colors, font size and many other sliders have a mark at their default. While the magnet of the Timeline is on, a slider dragged close to the mark goes right to it; switch the magnet off to drag freely.\n- **Simpler motion durations:** In and Out durations are shown and changed in steps of 0.1 seconds.\n- **Closing a menu keeps your selection:** Clicking elsewhere just to close a menu no longer clears what you selected in the library.\n- **The ⋮ button of folders:** Now visible in the light theme.",
+        "vi": "**Chọn cả thư mục lẫn tệp, thu phóng khung xem trước bằng một nút.**\n\n![Mèo thợ máy cầm cờ lê cập nhật MiniCut](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)\n\n- **Chọn thư mục cùng với tệp:** Giữ Ctrl (Windows, Linux) hoặc Cmd (macOS) rồi bấm vào thư mục trong thư viện không còn làm mất các tệp đang chọn. Xóa được nhiều thư mục và tệp cùng lúc.\n- **Nút thu phóng khung xem trước:** Nằm ngay trước nút tỉ lệ, có thanh kéo với nút − và + ở hai đầu, cùng một vạch đánh dấu cỡ vừa khung.\n- **Vạch mặc định trên thanh kéo:** Tỉ lệ, tốc độ, âm lượng, màu sắc, cỡ chữ và nhiều thanh kéo khác có vạch ở mức mặc định. Khi nam châm trên Timeline đang bật, kéo tới gần là thanh tự về đúng vạch; tắt nam châm thì kéo tự do.\n- **Thời lượng chuyển động gọn hơn:** Thời lượng Vào và Ra hiển thị và chỉnh theo từng 0,1 giây.\n- **Đóng menu không còn mất lựa chọn:** Bấm ra ngoài chỉ để đóng menu thì các mục đang chọn trong thư viện vẫn giữ nguyên.\n- **Nút ⋮ của thư mục:** Đã nhìn thấy được trong giao diện sáng."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-windows-x64-full.distpkg",
+          "sha256": "88fbc86727bfc90674b61d6bde89f124bfe696b738ccd4597070fa7ff6b7f038",
+          "size": 53667021,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "H8JOQ12C6bEbuwHzEuuo0Q55SanQGfYtOoQ0cDL5h69bEjhYOhuQsWcryZ+JY+yhMbSbHAEOFHEL85YzH/A/DQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.7",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-from-1.2.7-windows-x64.distdelta",
+              "sha256": "1f1f989b1c2dd157e4273851be1a878d17343b4c580ec36b03a6a6793fb4f96d",
+              "size": 4336302
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-macos-arm64-full.distpkg",
+          "sha256": "a5bf2cae9f8494dfe6ad9a45f576b546cec0c157128d7071b2a98637fa1a1513",
+          "size": 51172340,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yQSJE4EA3FCv/PwFPjZBAw2dik3WsaXjxreA4H1wFktqsPgXkQ9qTJgBIRgxElmvDr8WZ6EOrWkSH/NtnLgPCA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.7",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-from-1.2.7-macos-arm64.distdelta",
+              "sha256": "dcf1152dc8ce7a7ea8a37c7f94c0afaeb946f134aa3b31ca56033c4d491829c7",
+              "size": 4732239
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-linux-x64-full.distpkg",
+          "sha256": "465aa68b8d18a77891378675d023d0a07a9bdc7bf571c5a81b930b0082b64225",
+          "size": 59524101,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "rXXEsLdU1lAqBF815RaH4PZmDYsPw/mry6mAYGmxzYsnAG5jU97FcWxYVnbd001Mu5BCmlNNUCzl0xHro0x4Dg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.7",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.8/MiniCut-1.2.8-from-1.2.7-linux-x64.distdelta",
+              "sha256": "bb733fafabbaeb3cb8c7f64d5b41aca3aaa5ce2334b085f04cae6df7befd74c4",
+              "size": 4855422
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.7",
       "build_number": 23,
