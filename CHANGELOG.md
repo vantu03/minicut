@@ -4,16 +4,15 @@ All notable user-facing updates to official **MiniCut** releases are documented 
 
 ## [1.2.8] - 2026-12-28
 
-**Select folders together with files, and zoom the preview with one button.**
+**On macOS, playing a project no longer makes memory use grow without end.**
 
 ![A little mechanic cat updating MiniCut with a wrench](https://raw.githubusercontent.com/vantu03/minicut/main/assets/update-1.1.3.webp)
 
-- **Folders and files in one selection:** Holding Ctrl (Windows, Linux) or Cmd (macOS) and clicking a folder in the library no longer drops the files you had selected. Several folders and files can be deleted at once.
-- **Zoom button for the preview:** Right before the aspect ratio button, with a slider between − and + buttons and a mark at the fitted size.
-- **Default marks on sliders:** Scale, speed, volume, colors, font size and many other sliders have a mark at their default. While the magnet of the Timeline is on, a slider dragged close to the mark goes right to it; switch the magnet off to drag freely.
-- **Simpler motion durations:** In and Out durations are shown and changed in steps of 0.1 seconds.
-- **Closing a menu keeps your selection:** Clicking elsewhere just to close a menu no longer clears what you selected in the library.
-- **The ⋮ button of folders:** Now visible in the light theme.
+- **Playback on macOS:** MiniCut used more and more memory for as long as a project was playing. This is fixed.
+- **Folders and files in one selection:** Hold Ctrl or Cmd to select and delete several folders and files at once.
+- **Zoom for the preview:** It has its own button, right before the aspect ratio button.
+- **Default marks on sliders:** While the magnet is on, a slider dragged close to its mark goes right to the default.
+- **Other small fixes** in the library and in motion settings.
 
 ## [1.2.7] - 2026-12-28
 
