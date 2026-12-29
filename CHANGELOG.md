@@ -2,6 +2,14 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.12] - 2026-12-30
+
+**Recover Library shapes and check media through MCP**
+
+- Project scans report affected clip counts and distinguish short media from missing files. You can relink a Library shape before using it on a timeline.
+- MCP tools share the same Shape schema and require an explicit enabled flag for each animation. Pending requests can stop before committing changes when cancelled.
+- MiniCut protects pending drawing edits when closing a window and preserves animation timing during timeline edits. Preview and export refresh relinked resources.
+
 ## [1.2.11] - 2026-12-29
 
 **Edit shapes in the live editor over MCP**

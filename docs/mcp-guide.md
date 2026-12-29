@@ -117,6 +117,14 @@ Use `asset_list` with `type="shape"` to find reusable drawings. Pass the returne
 - For a shared edit, call `asset_shape` with `action="get"` and `assetId`. Submit the complete edited `shape` with `action="update"`, the same `assetId` and the returned `sha256` as `expectedSha256`. If the drawing changed, read it again and merge your edits. Changes affect all projects using this asset.
 - Use `timeline_delete_clip` for one placement. Using `asset_manage` with `action="delete"` removes the source. Find missing references with `action="scan_missing"` and `projectId`. Once the replacement is confirmed, use `action="relink"` with `projectId`, `assetId`, `allowDifferentContent=true` and either the complete `shape` or an absolute `path` to shape.json.
 
+### Recover a missing drawing
+
+Use `asset_manage` with `{"action":"scan_missing"}` for the Library. Include `projectId` to find deleted Library entries referenced by a project. Each project-scoped missing item includes `clipCount` and `tooShort`. A short media file still exists but cannot cover the clip range. Check the replacement before relinking.
+
+For a missing Shape, call `asset_manage` with `action: "relink"`, the original `assetId`, and either an absolute `path` or a complete `shape` from a previous `asset_shape` get. Confirm the replacement before setting `allowDifferentContent: true`. A deleted entry also requires `projectId`. Check `scan_missing` again and read the restored drawing before making further edits.
+
+If a client cancels a request, read the current state before retrying. Cancellation can stop pending work. Changes already published may persist.
+
 ### Live Shape editing over MCP
 
 Use `window_manage` with `action: "list"` to find an open video editor or an existing Shape editor. A Shape window has `kind: "shape"`, a `windowId`, and an `ownerProjectId`. The user and the agent share its selection, preview, history, and unsaved drawing. Check the current selection before changing it.

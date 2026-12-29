@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-29T22:52:30+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.11",
+  "updated_at": "2026-12-30T01:23:19+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.12",
   "channels": {
     "stable": {
-      "latest_version": "1.2.11",
+      "latest_version": "1.2.12",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.11",
+      "latest_version": "1.2.12",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.12",
+      "build_number": 28,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-30T01:23:19+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.12",
+      "notes": {
+        "en": "**Recover Library shapes and check media through MCP**\n\n- Project scans report affected clip counts and distinguish short media from missing files. You can relink a Library shape before using it on a timeline.\n- MCP tools share the same Shape schema and require an explicit enabled flag for each animation. Pending requests can stop before committing changes when cancelled.\n- MiniCut protects pending drawing edits when closing a window and preserves animation timing during timeline edits. Preview and export refresh relinked resources.",
+        "vi": "**Khôi phục Shape và kiểm tra media qua MCP**\n\n- Khi quét dự án, MCP báo số clip bị ảnh hưởng và phân biệt file bị thiếu với file có thời lượng quá ngắn. Bạn có thể liên kết lại Shape trong Library ngay cả khi chưa đưa vào timeline.\n- Các công cụ MCP dùng chung cấu trúc Shape và yêu cầu trạng thái bật/tắt cho từng animation. Yêu cầu bị hủy có thể dừng trước khi ghi thay đổi.\n- MiniCut bảo vệ bản vẽ đang sửa khi đóng cửa sổ và giữ nhịp animation khi chỉnh timeline. Preview và export cập nhật lại tài nguyên sau khi liên kết lại media."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-windows-x64-full.distpkg",
+          "sha256": "ade7f87cf0b88588a989a3edeab5079e68a3baced1fc77ece676da47bc19105c",
+          "size": 53796547,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "UjQ3ioak2rlVZGToM6rz9O0N2saRi1n6hg1F+39Q0mL0BlvCCIk98RoQc6ekDHVUWvxlxSkYHYSviW+U7vFcDg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.11",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-from-1.2.11-windows-x64.distdelta",
+              "sha256": "189c5f6d1fb84480d162f73a5271d6465ceaec2a54ee5336f4a5a17f39da8903",
+              "size": 3981872
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-macos-arm64-full.distpkg",
+          "sha256": "28734b164b8272b2b8969c267f047b5d3d7a63e9c5653412561929c38b77901a",
+          "size": 51276806,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "0jXaoWxZ1vhjLJi7w99eOSq8KTu3EnV4qngCuSDMp4M2ZWHZK/t0doKljcnU9T9+7pWTWBzdpS+ap/mr5S8XBw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.11",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-from-1.2.11-macos-arm64.distdelta",
+              "sha256": "5c7e02f50d159126d9ff0dbb2bc64aedfc08910c9983052b1fe6f562f3bbb35e",
+              "size": 4549957
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-linux-x64-full.distpkg",
+          "sha256": "90b1fba6ace1d14c3f56147b0171b5bb2ea2be3b67cd0051f9046fae88234507",
+          "size": 59687592,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "bNk15kXxpG2i0bkTQWWlKTsto8SjQzVRiJ8QUsSvgiX5RMd3Wk0yaqDYt08xVr5aG8XeLuf0YcrF9HHiqBgtCQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.11",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-from-1.2.11-linux-x64.distdelta",
+              "sha256": "d901e111500515620886e712ba0a86dff44f6c7036a3e66c6bc21231cf98754d",
+              "size": 3759749
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.12",
+      "build_number": 28,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-30T01:23:19+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.12",
+      "notes": {
+        "en": "**Recover Library shapes and check media through MCP**\n\n- Project scans report affected clip counts and distinguish short media from missing files. You can relink a Library shape before using it on a timeline.\n- MCP tools share the same Shape schema and require an explicit enabled flag for each animation. Pending requests can stop before committing changes when cancelled.\n- MiniCut protects pending drawing edits when closing a window and preserves animation timing during timeline edits. Preview and export refresh relinked resources.",
+        "vi": "**Khôi phục Shape và kiểm tra media qua MCP**\n\n- Khi quét dự án, MCP báo số clip bị ảnh hưởng và phân biệt file bị thiếu với file có thời lượng quá ngắn. Bạn có thể liên kết lại Shape trong Library ngay cả khi chưa đưa vào timeline.\n- Các công cụ MCP dùng chung cấu trúc Shape và yêu cầu trạng thái bật/tắt cho từng animation. Yêu cầu bị hủy có thể dừng trước khi ghi thay đổi.\n- MiniCut bảo vệ bản vẽ đang sửa khi đóng cửa sổ và giữ nhịp animation khi chỉnh timeline. Preview và export cập nhật lại tài nguyên sau khi liên kết lại media."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-windows-x64-full.distpkg",
+          "sha256": "ade7f87cf0b88588a989a3edeab5079e68a3baced1fc77ece676da47bc19105c",
+          "size": 53796547,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "UjQ3ioak2rlVZGToM6rz9O0N2saRi1n6hg1F+39Q0mL0BlvCCIk98RoQc6ekDHVUWvxlxSkYHYSviW+U7vFcDg==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.11",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-from-1.2.11-windows-x64.distdelta",
+              "sha256": "189c5f6d1fb84480d162f73a5271d6465ceaec2a54ee5336f4a5a17f39da8903",
+              "size": 3981872
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-macos-arm64-full.distpkg",
+          "sha256": "28734b164b8272b2b8969c267f047b5d3d7a63e9c5653412561929c38b77901a",
+          "size": 51276806,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "0jXaoWxZ1vhjLJi7w99eOSq8KTu3EnV4qngCuSDMp4M2ZWHZK/t0doKljcnU9T9+7pWTWBzdpS+ap/mr5S8XBw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.11",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-from-1.2.11-macos-arm64.distdelta",
+              "sha256": "5c7e02f50d159126d9ff0dbb2bc64aedfc08910c9983052b1fe6f562f3bbb35e",
+              "size": 4549957
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-linux-x64-full.distpkg",
+          "sha256": "90b1fba6ace1d14c3f56147b0171b5bb2ea2be3b67cd0051f9046fae88234507",
+          "size": 59687592,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "bNk15kXxpG2i0bkTQWWlKTsto8SjQzVRiJ8QUsSvgiX5RMd3Wk0yaqDYt08xVr5aG8XeLuf0YcrF9HHiqBgtCQ==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.11",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.12/MiniCut-1.2.12-from-1.2.11-linux-x64.distdelta",
+              "sha256": "d901e111500515620886e712ba0a86dff44f6c7036a3e66c6bc21231cf98754d",
+              "size": 3759749
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.11",
       "build_number": 27,
