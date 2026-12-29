@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Baixar MiniCut para Windows (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="Baixar MiniCut para macOS (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Baixar MiniCut para Linux (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.10</strong> ·
+    <strong>v1.2.11</strong> ·
     <a href="#download">Outros formatos (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">Primeiros passos</a> ·
     <a href="../features.md">Recursos</a> ·
@@ -62,7 +62,7 @@
 - **Formas vetoriais e desenho livre** — Formas multicaminhos, curvas Bézier, pincel livre, gradientes, animação **Trim Path**, **223** formas e **90** stickers.
 - **Texto, legendas e legendas animadas** — Importe `.srt`, `.vtt`, `.ass`, `.ssa`, `.lrc` diretamente para a linha do tempo; **31** fontes para download e **8** estilos animados palavra por palavra.
 - **Efeitos, cor, HDR e áudio** — **93** efeitos, **23** filtros, **37** transições, **248** animações, ajustes Básico/HSL/Curvas, LUT 3D, SDR/HDR e **81** modificadores de voz.
-- **Servidor MCP local integrado** — Ative em **Configurações → MCP** (**29** ferramentas e **4** recursos ao vivo) para conectar Claude, Cursor, Codex ou Antigravity.
+- **Servidor MCP local integrado** — Ative em **Configurações → MCP** (**34** ferramentas e **4** recursos ao vivo) para conectar Claude, Cursor, Codex ou Antigravity.
 - **Exportação flexível e 10 idiomas** — Exporte `MP4`, `MOV`, `WebM`, `MKV` (até 4K 120 fps), áudio, `GIF`/`WebP` animados, 4 temas e 10 idiomas.
 
 ---
@@ -86,13 +86,13 @@ Medidos em estação desktop (**AMD Ryzen 5 5500 · NVIDIA GeForce RTX 5070 · 3
 ---
 
 <a id="download"></a>
-## Download (v1.2.10)
+## Download (v1.2.11)
 
 | Plataforma | Instalador recomendado | Outros formatos | Requisitos |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Setup `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe) | [Portátil `.zip` (58.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Imagem `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg) | [`.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.pkg) · [Portátil `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb) | [`.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.rpm) · [`setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup) · [`.tar.zst` (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**Setup `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe) | [Portátil `.zip` (58.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Imagem `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg) | [`.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.pkg) · [Portátil `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb) | [`.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.rpm) · [`setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup) · [`.tar.zst` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **Aviso de primeira execução:** MiniCut é um lançamento gratuito independente sem certificado pago do SO. No Windows: **Mais informações → Executar mesmo assim**. No macOS: **Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim** ou `xattr -cr /Applications/MiniCut.app`.
 

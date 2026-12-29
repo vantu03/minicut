@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Tải MiniCut cho Windows (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="Tải MiniCut cho macOS (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Tải MiniCut cho Linux (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.10</strong> ·
+    <strong>v1.2.11</strong> ·
     <a href="#tai-xuong">Định dạng khác (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">Hướng dẫn bắt đầu</a> ·
     <a href="../features.md">Tính năng</a> ·
@@ -87,7 +87,7 @@
 - **Kho tài nguyên phong phú tải theo nhu cầu** — **93** hiệu ứng hình ảnh, **23** bộ lọc màu, **37** chuyển cảnh, **248** hoạt ảnh Motion (**169** Vào · **62** Ra · **17** Kết hợp), **90** nhãn dán và **223** hình vector.
 - **Chỉnh màu, HDR & Xử lý âm thanh** — Cân chỉnh **Cơ bản**, **HSL** theo từng tông màu, **Đường cong (Curves)** Luma/R/G/B, 3D LUT và màu SDR/HDR (`Rec.709`, `Rec.2100 HLG`, `Rec.2100 PQ`); chỉnh tốc độ phát, âm lượng, fade và **81** bộ đổi giọng nói.
 - **Xuất linh hoạt** — Xuất video (`MP4`, `MOV`, `WebM`, `MKV` lên tới 4K 120 fps), chỉ âm thanh (`MP3`, `WAV`, `AAC`, `FLAC`, `OGG`) hoặc ảnh động `GIF` / `WebP` với tăng tốc phần cứng và bitrate thích ứng.
-- **Máy chủ MCP tích hợp cho Trợ lý AI** — Tùy chọn bật máy chủ **MCP** cục bộ trong **Cài đặt → MCP** (mặc định tắt) với **29** công cụ, **4** tài nguyên dự án trực tiếp, bảo mật Bearer token và chụp trực tiếp khung hình/cửa sổ PNG để AI cùng dựng video.
+- **Máy chủ MCP tích hợp cho Trợ lý AI** — Tùy chọn bật máy chủ **MCP** cục bộ trong **Cài đặt → MCP** (mặc định tắt) với **34** công cụ, **4** tài nguyên dự án trực tiếp, bảo mật Bearer token và chụp trực tiếp khung hình/cửa sổ PNG để AI cùng dựng video.
 - **Thư viện gọn gàng, 4 giao diện & 10 ngôn ngữ** — Nhập từng tệp hoặc cả thư mục bằng kéo-thả; 4 chủ đề *Light*, *Graphite*, *Midnight*, *Forest* cùng 10 ngôn ngữ đầy đủ.
 
 ---
@@ -118,7 +118,7 @@
 | [**Hướng dẫn tính năng đầy đủ**](../features.md) | Chi tiết timeline, keyframe, Chroma Key, mặt nạ, vẽ vector, phụ đề/captions, chỉnh màu, âm thanh và xuất file. |
 | [**Báo cáo Benchmark hiệu năng**](../benchmarks.md) | Chi tiết tốc độ phát lại, xuất video, đồ họa vector, phụ đề, âm thanh, RAM và dung lượng cập nhật. |
 | [**Bảng phím tắt**](../shortcuts.md) | Danh sách đầy đủ phím tắt biên tập, phát lại và thao tác khung hình trên Windows, Linux và macOS. |
-| [**Hướng dẫn tự động hóa AI (MCP)**](../mcp-guide.md) | Kết nối Claude, Cursor, Codex, Antigravity với 29 công cụ và 4 tài nguyên trực tiếp của MiniCut. |
+| [**Hướng dẫn tự động hóa AI (MCP)**](../mcp-guide.md) | Kết nối Claude, Cursor, Codex, Antigravity với 34 công cụ và 4 tài nguyên trực tiếp của MiniCut. |
 | [**Khắc phục sự cố & Hỏi đáp**](../troubleshooting.md) | Xử lý cảnh báo bảo mật lần đầu mở app, cập nhật, hiệu năng và bảo vệ dữ liệu dự án. |
 
 ---
@@ -143,15 +143,15 @@ Bật máy chủ MCP cục bộ trong **Cài đặt → MCP** (mặc định t�
 ---
 
 <a id="tai-xuong"></a>
-## Tải xuống (v1.2.10)
+## Tải xuống (v1.2.11)
 
 Các bản phát hành chính thức được phân phối tại [GitHub Releases](https://github.com/vantu03/minicut/releases). Mọi bộ cài đều tự chạy độc lập, không yêu cầu cài thêm thư viện ngoài.
 
 | Nền tảng | Bộ cài khuyên dùng | Định dạng khác | Yêu cầu hệ thống |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Bộ cài `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe) | [Bản Portable `.zip` (58.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Ảnh đĩa `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg) | [Bộ cài `.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.pkg) · [Portable `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb) | [Fedora/RHEL `.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.rpm) · [Bộ cài phổ quát `setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup) · [Portable `.tar.zst` (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04 hoặc tương đương) |
+| **Windows (`x64`)** | [**Bộ cài `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe) | [Bản Portable `.zip` (58.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Ảnh đĩa `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg) | [Bộ cài `.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.pkg) · [Portable `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb) | [Fedora/RHEL `.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.rpm) · [Bộ cài phổ quát `setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup) · [Portable `.tar.zst` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04 hoặc tương đương) |
 
 <details>
 <summary><strong>Lưu ý cảnh báo bảo mật khi mở lần đầu (Windows SmartScreen / macOS Gatekeeper)</strong></summary>
@@ -159,7 +159,7 @@ Các bản phát hành chính thức được phân phối tại [GitHub Release
 Do MiniCut là ứng dụng miễn phí độc lập chưa đăng ký chứng chỉ ký số trả phí của hệ điều hành, máy tính có thể hiện cảnh báo ứng dụng chưa xác minh trong lần mở đầu tiên:
 - **Windows:** Bấm **Thông tin khác** (*More info*) → **Vẫn chạy** (*Run anyway*).
 - **macOS:** Nếu bị chặn, mở **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** và bấm **Vẫn mở** (*Open Anyway*), hoặc chạy `xattr -cr /Applications/MiniCut.app` trong Terminal.
-- **Ubuntu 26.04 (`.deb`):** Cài bằng lệnh `sudo apt install ./MiniCut-1.2.10-linux-x64.deb` hoặc dùng bộ cài `MiniCut-1.2.10-linux-x64-setup` (không cần `sudo`).
+- **Ubuntu 26.04 (`.deb`):** Cài bằng lệnh `sudo apt install ./MiniCut-1.2.11-linux-x64.deb` hoặc dùng bộ cài `MiniCut-1.2.11-linux-x64-setup` (không cần `sudo`).
 
 </details>
 

@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-29T15:28:39+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.10",
+  "updated_at": "2026-12-29T22:52:30+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.11",
   "channels": {
     "stable": {
-      "latest_version": "1.2.10",
+      "latest_version": "1.2.11",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.10",
+      "latest_version": "1.2.11",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.11",
+      "build_number": 27,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-29T22:52:30+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.11",
+      "notes": {
+        "en": "**Edit shapes in the live editor over MCP**\n\n- AI assistants can open a shape from a clip or the Library, edit paths, set keyframes and preview changes in the same window you see. Closing the Shape editor saves the drawing.\n- New animations start off. The Animations window sets the switches for new timeline clips. Existing clips keep their own settings.\n- MCP reads each animation switch at the playhead and can set or remove switch keyframes on individual clips. Reuse one drawing with different animation cues across the timeline.",
+        "vi": "**Chỉnh sửa Shape trực tiếp qua MCP**\n\n- Trợ lý AI có thể mở Shape từ clip hoặc Thư viện, sửa các path, đặt keyframe và xem trước trong cùng cửa sổ với bạn. Đóng cửa sổ Shape sẽ lưu thay đổi.\n- Animation mới mặc định tắt. Trạng thái bật/tắt trong cửa sổ Animations được áp dụng khi bạn thêm Shape vào timeline. Các clip đã có giữ thiết lập riêng.\n- MCP đọc trạng thái animation tại playhead và hỗ trợ đặt hoặc xóa keyframe bật/tắt cho từng clip. Bạn có thể dùng cùng một hình ở nhiều đoạn với thời điểm chuyển động khác nhau."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-full.distpkg",
+          "sha256": "4cbb0785b97ff89187b6fc38a97491ecbf373564c2a0af5a0dcacde01738c68a",
+          "size": 53750876,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "XxoxhN4wE/p8qcdEvU/zsDn56+dNOi0RWpczWScbnZRjol9D6IFg0l5E+Shvrak89xjla6Buia1j/eG9ULiGAQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.10",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-from-1.2.10-windows-x64.distdelta",
+              "sha256": "4cdfc37120111373e1bc764570829afa88c11105be5d3682b09389531d2f97ac",
+              "size": 4788949
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-full.distpkg",
+          "sha256": "5b56548402639f3cf7e9a82b457a15faaadd89db2ddee9e81d8e090114f9acce",
+          "size": 51238220,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "Bds+5rCvJRl7ZGA9Vulu1r3zKWpkk/33iZZQpLR39HXkTQ5WFYdgHAZDNcDPrlcUqcl9HjimuWnGS7GdGmenCw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.10",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-from-1.2.10-macos-arm64.distdelta",
+              "sha256": "db659b643a7b5424aab648e2de938ccb5ba6bd99b213dfc42beb34f68f3231f5",
+              "size": 5354604
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-full.distpkg",
+          "sha256": "d84921704983c48d2a2e5d8cb10966bb07156536cad2340fb704b40686f19d5e",
+          "size": 59612002,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "nKzj90xf5v52MaHYy7muQdR4XW5ZcRCH2tCn0ZWvZ7iG4asoL74FT3ZR5zO/IZRM40Uny+BHAhDlziclKcGoCg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.10",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-from-1.2.10-linux-x64.distdelta",
+              "sha256": "89becbc769a668e74556a6e9b9a4fae553c5060a317cbb5e3c623a78e6f1b7a3",
+              "size": 4857117
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.11",
+      "build_number": 27,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-29T22:52:30+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.11",
+      "notes": {
+        "en": "**Edit shapes in the live editor over MCP**\n\n- AI assistants can open a shape from a clip or the Library, edit paths, set keyframes and preview changes in the same window you see. Closing the Shape editor saves the drawing.\n- New animations start off. The Animations window sets the switches for new timeline clips. Existing clips keep their own settings.\n- MCP reads each animation switch at the playhead and can set or remove switch keyframes on individual clips. Reuse one drawing with different animation cues across the timeline.",
+        "vi": "**Chỉnh sửa Shape trực tiếp qua MCP**\n\n- Trợ lý AI có thể mở Shape từ clip hoặc Thư viện, sửa các path, đặt keyframe và xem trước trong cùng cửa sổ với bạn. Đóng cửa sổ Shape sẽ lưu thay đổi.\n- Animation mới mặc định tắt. Trạng thái bật/tắt trong cửa sổ Animations được áp dụng khi bạn thêm Shape vào timeline. Các clip đã có giữ thiết lập riêng.\n- MCP đọc trạng thái animation tại playhead và hỗ trợ đặt hoặc xóa keyframe bật/tắt cho từng clip. Bạn có thể dùng cùng một hình ở nhiều đoạn với thời điểm chuyển động khác nhau."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-full.distpkg",
+          "sha256": "4cbb0785b97ff89187b6fc38a97491ecbf373564c2a0af5a0dcacde01738c68a",
+          "size": 53750876,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "XxoxhN4wE/p8qcdEvU/zsDn56+dNOi0RWpczWScbnZRjol9D6IFg0l5E+Shvrak89xjla6Buia1j/eG9ULiGAQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.10",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-from-1.2.10-windows-x64.distdelta",
+              "sha256": "4cdfc37120111373e1bc764570829afa88c11105be5d3682b09389531d2f97ac",
+              "size": 4788949
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-full.distpkg",
+          "sha256": "5b56548402639f3cf7e9a82b457a15faaadd89db2ddee9e81d8e090114f9acce",
+          "size": 51238220,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "Bds+5rCvJRl7ZGA9Vulu1r3zKWpkk/33iZZQpLR39HXkTQ5WFYdgHAZDNcDPrlcUqcl9HjimuWnGS7GdGmenCw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.10",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-from-1.2.10-macos-arm64.distdelta",
+              "sha256": "db659b643a7b5424aab648e2de938ccb5ba6bd99b213dfc42beb34f68f3231f5",
+              "size": 5354604
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-full.distpkg",
+          "sha256": "d84921704983c48d2a2e5d8cb10966bb07156536cad2340fb704b40686f19d5e",
+          "size": 59612002,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "nKzj90xf5v52MaHYy7muQdR4XW5ZcRCH2tCn0ZWvZ7iG4asoL74FT3ZR5zO/IZRM40Uny+BHAhDlziclKcGoCg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.10",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-from-1.2.10-linux-x64.distdelta",
+              "sha256": "89becbc769a668e74556a6e9b9a4fae553c5060a317cbb5e3c623a78e6f1b7a3",
+              "size": 4857117
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.10",
       "build_number": 26,

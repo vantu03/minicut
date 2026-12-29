@@ -61,7 +61,7 @@ MCP clients can read live MiniCut state directly via resource URIs:
 | `project_close` | Close an open editor window (or all open editor windows), optionally saving or discarding unsaved edits. |
 | `project_save` | Save pending edits for an open project. |
 | `project_manage` | Rename or delete a project. |
-| `window_manage` | List open desktop windows, focus a window, close an editor window, or dismiss open dialogs/modals. |
+| `window_manage` | List or focus windows, open the Shape editor or its Animation Manager, close windows and dismiss dialogs. |
 
 ### Media Library & Asset Catalogue
 | Tool | Description |
@@ -79,7 +79,7 @@ MCP clients can read live MiniCut state directly via resource URIs:
 | `timeline_state` | Inspect tracks, clips, transitions, duration, playhead, aspect ratio, selection, or full timeline state. |
 | `timeline_set` | Replace a root timeline using its current revision and Format 4 document. Use `dryRun` to inspect changes first. |
 | `timeline_shape_paths` | Read a shape’s path tree or edit paths on a project-local drawing. |
-| `timeline_shape_animations` | List animations, switch clip playback or edit animation definitions on local drawings. |
+| `timeline_shape_animations` | Inspect and edit source animations or set and delete playback switch keyframes per clip. |
 | `timeline_add_clip` | Add a media, text, shape, sticker, effect, or filter clip to the active timeline. |
 | `timeline_edit_clip` | Edit clip timing, trim, transform, `pivotX`/`pivotY`, opacity, audio, text, word timings, shape geometry, or appearance. |
 | `timeline_split_clip` | Split a clip at an exact timeline position. |
@@ -116,6 +116,66 @@ Use `asset_list` with `type="shape"` to find reusable drawings. Pass the returne
 - To save an existing timeline drawing to the Library, call `asset_shape` with `action="from_clip"`, `projectId` and `clipId`. Repeating this action returns the same link.
 - For a shared edit, call `asset_shape` with `action="get"` and `assetId`. Submit the complete edited `shape` with `action="update"`, the same `assetId` and the returned `sha256` as `expectedSha256`. If the drawing changed, read it again and merge your edits. Changes affect all projects using this asset.
 - Use `timeline_delete_clip` for one placement. Using `asset_manage` with `action="delete"` removes the source. Find missing references with `action="scan_missing"` and `projectId`. Once the replacement is confirmed, use `action="relink"` with `projectId`, `assetId`, `allowDifferentContent=true` and either the complete `shape` or an absolute `path` to shape.json.
+
+### Live Shape editing over MCP
+
+Use `window_manage` with `action: "list"` to find an open video editor or an existing Shape editor. A Shape window has `kind: "shape"`, a `windowId`, and an `ownerProjectId`. The user and the agent share its selection, preview, history, and unsaved drawing. Check the current selection before changing it.
+
+#### Open a drawing
+
+Call `window_manage` with the video project ID and exactly one of `clipId` or `assetId`. Use a ShapeClip in the active video timeline or a shape from `asset_list`. You can substitute the video window ID for the project ID.
+
+```json
+{"action":"open_shape","projectId":"VIDEO_PROJECT","clipId":"SHAPE_CLIP"}
+```
+
+Use the returned Shape `windowId` for subsequent calls. Omit `projectId` and `clipId`. Reopening the same target reuses the window. If another drawing is open for that video, check with the user before closing it. Closing saves changes.
+
+#### Work in the draft
+
+The following example uses one call per row. Replace the placeholders with IDs from the responses.
+
+| Tool | Arguments |
+| --- | --- |
+| timeline_shape_paths | `{"windowId":"SHAPE","action":"list"}` |
+| timeline_shape_paths | `{"windowId":"SHAPE","action":"select","pathIds":["PATH"]}` |
+| timeline_shape_paths | `{"windowId":"SHAPE","action":"edit","pathIds":["PATH"],"name":"Arm"}` |
+| window_manage | `{"windowId":"SHAPE","action":"open_animations"}` |
+| timeline_shape_animations | `{"windowId":"SHAPE","action":"create","name":"Turn"}` |
+| timeline_keyframe | `{"windowId":"SHAPE","action":"set","pathId":"PATH","property":"transform.rotation","at":{"value":0,"timescale":1},"value":0}` |
+| timeline_keyframe | `{"windowId":"SHAPE","action":"set","pathId":"PATH","property":"transform.rotation","at":{"value":2,"timescale":1},"value":40}` |
+| timeline_state | `{"windowId":"SHAPE"}` |
+| preview_control | `{"windowId":"SHAPE","action":"seek","at":{"value":1,"timescale":1}}` |
+| preview_capture_frame | `{"windowId":"SHAPE"}` |
+| editor_screenshot | `{"windowId":"SHAPE"}` |
+
+- `timeline_state` reports `selectedPathIds`, `activeAnimationId`, `previewAnimationIds`, `cursor`, `duration`, and history. Preview supports status, play, pause, and seek. Seeking stops at the last keyframe. Adding a later keyframe extends the active layer. A layer without keys has zero duration.
+- `timeline_shape_paths` supports group, boolean, separate, reorder, delete, and import by `presetId`. To clear selection, call select without `pathIds`. Extract and cross-clip imports require the video editor.
+- `timeline_shape_animations` supports list, create, select, rename, enable, set_timing, and delete. Creation selects the new animation and starts it off unless explicitly enabled. Each animation in a full `shape.json` payload requires a boolean `enabled`. Select with an `animationId` to switch layers or omit it to return to the base pose. Keys default to the active layer. In Shape, enable updates the preview and saves `enabled` for new clips. Existing clips keep their own playback switches and keyframes. Video clip playback switches belong to the video timeline.
+- `timeline_manage` supports undo, redo, and zoom in Shape. The owner video is disabled during editing. Keep video edits and batch operations outside the draft.
+
+#### Close and verify
+
+Close the optional Animation Manager independently with `window_manage` using `action: "close"` and its `animationWindowId` as `windowId`. Keep targeting the Shape window for editing.
+
+To save, call `window_manage` with `{"action":"close","windowId":"SHAPE"}`. The editor uses the same save operation as the native close button. Discard is unavailable. On a save error, inspect the still-open draft before retrying. Never reuse a closed window ID.
+
+For an edited local clip, read `libraryAssetId` from the video timeline after closing. Edits to a shared asset affect clips using that asset. `asset_shape` get reads the saved drawing. Direct asset updates and deletion are blocked while that asset is being edited.
+
+### Keyframe playback on one video clip
+
+With a video project and clip ID, `timeline_shape_animations` returns `scope: "clip"`, the current clip-local `at`, and each switch's sampled `enabled` and `switchKeyframes`. The drawing's `keyframeCount` describes animation content. Only `switchKeyframes` belong to the clip toggle. With a Shape window ID the same list returns `scope: "shape"`, the saved defaults in the draft and the duration of each layer through its last keyframe.
+
+These calls use `timeline_shape_animations` on a video clip. The offsets are measured from the start of the clip, even when the source animation loops. Use an initial key at zero to hold a specific state before the first change.
+
+```json
+{"projectId":"VIDEO_PROJECT","clipId":"SHAPE_CLIP","action":"set_keyframe","animationId":"TURN","at":{"value":0,"timescale":1},"enabled":false}
+{"projectId":"VIDEO_PROJECT","clipId":"SHAPE_CLIP","action":"set_keyframe","animationId":"TURN","at":{"value":2,"timescale":1},"enabled":true}
+{"projectId":"VIDEO_PROJECT","clipId":"SHAPE_CLIP","action":"list"}
+{"projectId":"VIDEO_PROJECT","clipId":"SHAPE_CLIP","action":"delete_keyframe","animationId":"TURN","at":{"value":2,"timescale":1}}
+```
+
+Writing twice at the same offset updates one key. The `enable` action follows the Inspector at the playhead when the switch already has keys. On an unkeyed clip it changes the constant value. Clip edits leave the Library drawing and other clips intact.
 
 ## 5. Example AI Prompts
 

@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="Windows 版 MiniCut をダウンロード (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="macOS 版 MiniCut をダウンロード (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="Linux 版 MiniCut をダウンロード (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.10</strong> ·
+    <strong>v1.2.11</strong> ·
     <a href="#download">その他の形式 (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">はじめに</a> ·
     <a href="../features.md">機能一覧</a> ·
@@ -62,7 +62,7 @@
 - **ベクターシェイプ＆フリーハンド描画** — マルチパス編集、ベジェ曲線、フリーハンド描画、グラデーション塗り、**Trim Path** アニメーション、**223** 種のシェイプ、**90** 種のステッカー。
 - **テキスト・字幕インポート・単語連動キャプション** — `.srt` / `.vtt` / `.ass` / `.ssa` / `.lrc` を取り込み、タイムラインへドラッグするだけで連続字幕を展開。**31** 種のフォントと **8** 種のアニメーション字幕スタイルを収録。
 - **エフェクト・カラーグレーディング・オーディオ** — **93** 種のエフェクト、**23** 種のフィルター、**37** 種のトランジション、**248** 種のモーション、基本/HSL/カーブ調整、3D LUT、SDR/HDR 出力、**81** 種のボイスチェンジャー。
-- **内蔵ローカル MCP サーバー** — **設定 → MCP** から有効化（デフォルト無効）し、**29** 種類のツールと **4** 種のライブリソースで Claude・Cursor・Codex・Antigravity などと連携可能。
+- **内蔵ローカル MCP サーバー** — **設定 → MCP** から有効化（デフォルト無効）し、**34** 種類のツールと **4** 種のライブリソースで Claude・Cursor・Codex・Antigravity などと連携可能。
 - **柔軟な書き出し＆多言語対応** — `MP4` / `MOV` / `WebM` / `MKV`（最大 4K 120 fps）、音声のみ、アニメーション `GIF` / `WebP` 書き出し、4 テーマ、10 言語に対応。
 
 ---
@@ -90,9 +90,9 @@
 
 | プラットフォーム | 推奨インストーラー | その他の形式 | 動作要件 |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**インストーラー `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe) | [ポータブル `.zip` (58.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**ディスクイメージ `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg) | [`.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.pkg) · [ポータブル `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb) | [`.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.rpm) · [`setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup) · [`.tar.zst` (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**インストーラー `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe) | [ポータブル `.zip` (58.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**ディスクイメージ `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg) | [`.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.pkg) · [ポータブル `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb) | [`.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.rpm) · [`setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup) · [`.tar.zst` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **初回起動時のセキュリティ警告について：** MiniCut は有料コード署名証明書を未取得の無料リリースです。Windows では「詳細情報 → 実行」、macOS では「システム設定 → プライバシーとセキュリティ → このまま開く」または `xattr -cr /Applications/MiniCut.app` で起動できます。
 

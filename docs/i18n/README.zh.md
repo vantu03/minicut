@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe">
     <img src="../../assets/download-windows.svg" alt="下载 Windows 版 MiniCut (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg">
     <img src="../../assets/download-macos.svg" alt="下载 macOS 版 MiniCut (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb">
     <img src="../../assets/download-linux.svg" alt="下载 Linux 版 MiniCut (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.10</strong> ·
+    <strong>v1.2.11</strong> ·
     <a href="#download">其他格式 (.zip / .pkg / .rpm / setup)</a> ·
     <a href="../getting-started.md">快速入门</a> ·
     <a href="../features.md">完整功能</a> ·
@@ -62,7 +62,7 @@
 - **矢量图形与手绘工具** — 内置多路径矢量编辑、贝塞尔曲线、自由画笔、渐变填充、自定义画布宽高与 **Trim Path** 路径描边动画，含 **223** 款预置图形与 **90** 款贴纸。
 - **富文本、字幕导入与逐词动态字幕** — 支持导入 `.srt`、`.vtt`、`.ass`、`.ssa`、`.lrc` 字幕并拖入时间线自动展开；提供 **31** 款可下载字体与 **8** 款逐词高亮动态字幕样式。
 - **特效、滤镜、转场、动效与调色** — 内置 **93** 款视觉特效、**23** 款滤镜、**37** 款转场、**248** 款入场/出场/组合动效、基础/HSL/曲线调色、3D LUT、SDR/HDR 输出及 **81** 款变声器。
-- **内置本地 MCP 服务器** — 在 **设置 → MCP** 中按需开启（默认关闭），通过 **29** 个工具与 **4** 项实时资源让 Claude、Cursor、Codex、Antigravity 等 AI 助手协同剪辑与预览。
+- **内置本地 MCP 服务器** — 在 **设置 → MCP** 中按需开启（默认关闭），通过 **34** 个工具与 **4** 项实时资源让 Claude、Cursor、Codex、Antigravity 等 AI 助手协同剪辑与预览。
 - **灵活导出与多语言体验** — 支持 `MP4`、`MOV`、`WebM`、`MKV`（最高 4K 120 fps）、纯音频及动态 `GIF`/`WebP`；提供 4 套主题与 10 种界面语言。
 
 ---
@@ -90,9 +90,9 @@
 
 | 平台 | 推荐安装包 | 其他格式 | 系统要求 |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**安装程序 `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe) | [便携版 `.zip` (58.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**磁盘镜像 `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg) | [安装包 `.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.pkg) · [便携版 `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb) | [`.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.rpm) · [`setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup) · [`.tar.zst` (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
+| **Windows (`x64`)** | [**安装程序 `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe) | [便携版 `.zip` (58.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**磁盘镜像 `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg) | [安装包 `.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.pkg) · [便携版 `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb) | [`.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.rpm) · [`setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup) · [`.tar.zst` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04+) |
 
 > **首次启动提示：** MiniCut 目前为免费独立发行版，尚未购买商业代码签名证书。Windows 请点击「更多信息 → 仍要运行」；macOS 请在「系统设置 → 隐私与安全性」点击「仍要打开」或执行 `xattr -cr /Applications/MiniCut.app`。
 

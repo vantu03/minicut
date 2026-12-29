@@ -2,6 +2,14 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.11] - 2026-12-29
+
+**Edit shapes in the live editor over MCP**
+
+- AI assistants can open a shape from a clip or the Library, edit paths, set keyframes and preview changes in the same window you see. Closing the Shape editor saves the drawing.
+- New animations start off. The Animations window sets the switches for new timeline clips. Existing clips keep their own settings.
+- MCP reads each animation switch at the playhead and can set or remove switch keyframes on individual clips. Reuse one drawing with different animation cues across the timeline.
+
 ## [1.2.10] - 2026-12-29
 
 **Manage shapes in the Library and through MCP**

@@ -22,22 +22,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe">
     <img src="assets/download-windows.svg" alt="Download MiniCut for Windows (.exe x64)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg">
     <img src="assets/download-macos.svg" alt="Download MiniCut for macOS (.dmg Apple Silicon)" width="236">
   </a>
   &nbsp;
-  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb">
+  <a href="https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb">
     <img src="assets/download-linux.svg" alt="Download MiniCut for Linux (.deb x64)" width="236">
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>v1.2.10</strong> ·
+    <strong>v1.2.11</strong> ·
     <a href="#download">All Formats (.zip / .pkg / .rpm / setup)</a> ·
     <a href="docs/getting-started.md">Getting Started</a> ·
     <a href="docs/features.md">Features</a> ·
@@ -87,7 +87,7 @@
 - **Effects, Filters, Transitions, Motion & Stickers** — Built-in on-demand asset library with **93** visual effects, **23** color filters, **37** transitions, **248** In/Out/Combo animations, **90** stickers, and **223** vector shapes.
 - **Color Grading, HDR & Audio Suite** — Adjust **Basic** exposure/tone controls, **HSL** per-color sliders, **Curves** (Luma/R/G/B), 3D LUTs, and SDR/HDR output (`Rec.709`, `Rec.2100 HLG`, `Rec.2100 PQ`); control clip speed, fade audio, and apply **81** voice changers.
 - **Flexible Export** — Export video (`MP4`, `MOV`, `WebM`, `MKV` up to 4K 120 fps), standalone audio, or animated `GIF` / `WebP` with hardware-accelerated encoding and adaptive bitrate options.
-- **Built-In MCP Server for AI Assistants** — Opt-in local **Model Context Protocol (MCP)** server in **Settings → MCP** with **29** tools, **4** live project/timeline resources, Bearer token security, and inline PNG frame/window capture for AI-assisted editing.
+- **Built-In MCP Server for AI Assistants** — Opt-in local **Model Context Protocol (MCP)** server in **Settings → MCP** with **34** tools, **4** live project/timeline resources, Bearer token security, and inline PNG frame/window capture for AI-assisted editing.
 - **Organized Media Library, Themes & 10 Languages** — Import individual files or entire folders via picker or drag-and-drop; customize with *Light*, *Graphite*, *Midnight*, and *Forest* themes across **10 languages**: English, Tiếng Việt, 中文, 日本語, 한국어, Français, Deutsch, Español, Português, and Русский.
 
 ---
@@ -118,7 +118,7 @@ Measured on a desktop workstation (**AMD Ryzen 5 5500 · NVIDIA GeForce RTX 5070
 | [**Complete Feature Guide**](docs/features.md) | Detailed walkthrough of timeline editing, keyframes, Chroma Key, matte masks, vector drawing, subtitles/captions, color grading, audio, and export settings. |
 | [**Performance Benchmarks**](docs/benchmarks.md) | Full measured playback, export, vector, caption, audio, memory, and update-size benchmarks with test workloads. |
 | [**Keyboard Shortcuts**](docs/shortcuts.md) | Complete reference of timeline, transport, selection, editing, and dialog keyboard shortcuts for Windows, Linux, and macOS. |
-| [**AI Automation (MCP) Guide**](docs/mcp-guide.md) | Connecting Claude, Cursor, Codex, Antigravity, or any MCP client to MiniCut's 29 tools and 4 live resources. |
+| [**AI Automation (MCP) Guide**](docs/mcp-guide.md) | Connecting Claude, Cursor, Codex, Antigravity, or any MCP client to MiniCut's 34 tools and 4 live resources. |
 | [**Troubleshooting & FAQ**](docs/troubleshooting.md) | First-run OS security prompts, update tips, playback/export guidance, MCP connection fixes, and user data safety. |
 
 ---
@@ -145,15 +145,15 @@ See the full tool list, security controls, and example AI workflows in [docs/mcp
 ---
 
 <a id="download"></a>
-## Download / Tải xuống (v1.2.10)
+## Download / Tải xuống (v1.2.11)
 
 Official builds are distributed through [GitHub Releases](https://github.com/vantu03/minicut/releases). Every installation is self-contained and requires no external runtime or developer dependencies.
 
 | Platform | Recommended Installer | Other Formats | Requirements |
 | --- | --- | --- | --- |
-| **Windows (`x64`)** | [**Setup `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe) | [Portable `.zip` (58.3 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
-| **macOS (`arm64`)** | [**Disk Image `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg) | [Installer `.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.pkg) · [Portable `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
-| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.deb) | [Fedora/RHEL `.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64.rpm) · [Universal `setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup) · [Portable `.tar.zst` (56.8 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04 or equivalent) |
+| **Windows (`x64`)** | [**Setup `.exe`** (54.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-setup.exe) | [Portable `.zip` (58.4 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-windows-x64-portable.zip) | Windows 10 (19041+) / 11 (`x64`) |
+| **macOS (`arm64`)** | [**Disk Image `.dmg`** (55.0 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.dmg) | [Installer `.pkg` (55.1 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64.pkg) · [Portable `.zip` (55.2 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-macos-arm64-portable.zip) | macOS 13.3+ (Apple Silicon M1/M2/M3/M4) |
+| **Linux (`x64`)** | [**Ubuntu/Debian `.deb`** (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.deb) | [Fedora/RHEL `.rpm` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64.rpm) · [Universal `setup` (60.6 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-setup) · [Portable `.tar.zst` (56.9 MB)](https://github.com/vantu03/minicut/releases/download/v1.2.11/MiniCut-1.2.11-linux-x64-portable.tar.zst) | Linux `x64` (Ubuntu 26.04 or equivalent) |
 
 <details>
 <summary><strong>First-run security notice (Windows SmartScreen / macOS Gatekeeper) · Lưu ý khi mở lần đầu</strong></summary>
@@ -161,7 +161,7 @@ Official builds are distributed through [GitHub Releases](https://github.com/van
 Because MiniCut is an independent free release without a paid OS code-signing certificate yet, your operating system may display an "unrecognized app" prompt on first launch:
 - **Windows:** Click **More info** (*Thông tin khác*) → **Run anyway** (*Vẫn chạy*).
 - **macOS:** If macOS blocks opening the app, go to **System Settings → Privacy & Security** and click **Open Anyway**, or run `xattr -cr /Applications/MiniCut.app` in Terminal.
-- **Ubuntu 26.04 (`.deb`):** Install via terminal with `sudo apt install ./MiniCut-1.2.10-linux-x64.deb`, or use the universal `MiniCut-1.2.10-linux-x64-setup` installer (no `sudo` required).
+- **Ubuntu 26.04 (`.deb`):** Install via terminal with `sudo apt install ./MiniCut-1.2.11-linux-x64.deb`, or use the universal `MiniCut-1.2.11-linux-x64-setup` installer (no `sudo` required).
 
 </details>
 
