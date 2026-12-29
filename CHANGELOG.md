@@ -2,6 +2,14 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.10] - 2026-12-29
+
+**Manage shapes in the Library and through MCP**
+
+- Find edited shapes in the main Library, rename them, move them into folders and reuse them across projects.
+- Removing a Library shape keeps its clips in place with their original timing. Relink the missing source with a shape.json file.
+- The new MCP tool `asset_shape` lets AI assistants create drawings, save timeline shapes to the Library and edit shared sources. MiniCut checks the source version before saving to protect newer edits.
+
 ## [1.2.9] - 2026-12-29
 
 **Edit shapes and animate their paths in a dedicated window.**

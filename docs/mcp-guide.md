@@ -50,7 +50,7 @@ MCP clients can read live MiniCut state directly via resource URIs:
 
 ---
 
-## 4. Available MCP Tools (29)
+## 4. Available MCP Tools (34)
 
 ### Projects & Windows
 | Tool | Description |
@@ -66,9 +66,10 @@ MCP clients can read live MiniCut state directly via resource URIs:
 ### Media Library & Asset Catalogue
 | Tool | Description |
 | --- | --- |
-| `asset_list` | List media assets in the library or inside a project/folder. |
+| `asset_list` | List Library, project or folder assets. Use `type="shape"` to find editable drawings. |
 | `asset_import` | Import local video, audio, image, subtitle files, or folders into a project. |
-| `asset_manage` | Rename, delete, or move library assets and folders. |
+| `asset_shape` | Create a Library shape, link an existing clip, read a drawing, or update a shared source. |
+| `asset_manage` | Rename, delete, move or relink assets and scan for missing files. |
 | `asset_folder` | List, create, rename, or delete library folders. |
 | `catalogue_search` | Search available effects, transitions, filters, stickers, shapes, fonts, mattes, captions, motions, voice changers, and mask presets. |
 
@@ -76,6 +77,9 @@ MCP clients can read live MiniCut state directly via resource URIs:
 | Tool | Description |
 | --- | --- |
 | `timeline_state` | Inspect tracks, clips, transitions, duration, playhead, aspect ratio, selection, or full timeline state. |
+| `timeline_set` | Replace a root timeline using its current revision and Format 4 document. Use `dryRun` to inspect changes first. |
+| `timeline_shape_paths` | Read a shape’s path tree or edit paths on a project-local drawing. |
+| `timeline_shape_animations` | List animations, switch clip playback or edit animation definitions on local drawings. |
 | `timeline_add_clip` | Add a media, text, shape, sticker, effect, or filter clip to the active timeline. |
 | `timeline_edit_clip` | Edit clip timing, trim, transform, `pivotX`/`pivotY`, opacity, audio, text, word timings, shape geometry, or appearance. |
 | `timeline_split_clip` | Split a clip at an exact timeline position. |
@@ -90,6 +94,7 @@ MCP clients can read live MiniCut state directly via resource URIs:
 ### Live Preview & Visual Inspection
 | Tool | Description |
 | --- | --- |
+| `preview_diagnostics` | Check playback, frame delivery and preview state. |
 | `preview_control` | Seek the playhead or play/pause live preview. |
 | `preview_capture_frame` | Render a timeline frame and return it directly as an inline PNG image (or export multiple inspection frames). |
 | `editor_screenshot` | Capture the live MiniCut editor window as an inline PNG image. |
@@ -102,6 +107,15 @@ MCP clients can read live MiniCut state directly via resource URIs:
 | `export_control` | Check export progress/status or cancel an active export job. |
 
 ---
+
+### Working with Library shapes
+
+Use `asset_list` with `type="shape"` to find reusable drawings. Pass the returned `id` as `assetId` to `timeline_add_clip` with the destination `projectId`. Each placement gets its own clip ID. Check `libraryAssetId` on the clip in `timeline_state` to identify its shared source.
+
+- To create a new drawing, call `asset_shape` with `{"action":"create","name":"Badge","shapePreset":"rectangle"}`. You can include a `folderId` or supply a complete `shape` instead of a preset.
+- To save an existing timeline drawing to the Library, call `asset_shape` with `action="from_clip"`, `projectId` and `clipId`. Repeating this action returns the same link.
+- For a shared edit, call `asset_shape` with `action="get"` and `assetId`. Submit the complete edited `shape` with `action="update"`, the same `assetId` and the returned `sha256` as `expectedSha256`. If the drawing changed, read it again and merge your edits. Changes affect all projects using this asset.
+- Use `timeline_delete_clip` for one placement. Using `asset_manage` with `action="delete"` removes the source. Find missing references with `action="scan_missing"` and `projectId`. Once the replacement is confirmed, use `action="relink"` with `projectId`, `assetId`, `allowDifferentContent=true` and either the complete `shape` or an absolute `path` to shape.json.
 
 ## 5. Example AI Prompts
 

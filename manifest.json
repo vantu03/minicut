@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-29T08:15:40+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.9",
+  "updated_at": "2026-12-29T15:28:39+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.10",
   "channels": {
     "stable": {
-      "latest_version": "1.2.9",
+      "latest_version": "1.2.10",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.9",
+      "latest_version": "1.2.10",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.10",
+      "build_number": 26,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-29T15:28:39+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.10",
+      "notes": {
+        "en": "**Manage shapes in the Library and through MCP**\n\n- Find edited shapes in the main Library, rename them, move them into folders and reuse them across projects.\n- Removing a Library shape keeps its clips in place with their original timing. Relink the missing source with a shape.json file.\n- The new MCP tool `asset_shape` lets AI assistants create drawings, save timeline shapes to the Library and edit shared sources. MiniCut checks the source version before saving to protect newer edits.",
+        "vi": "**Quản lý Shape trong Thư viện và qua MCP**\n\n- Sau khi chỉnh sửa một Shape, bạn có thể tìm lại hình trong Thư viện chính, đổi tên, chuyển thư mục và dùng lại ở nhiều dự án.\n- Khi xóa Shape khỏi Thư viện, các clip vẫn giữ vị trí và thời lượng. Bạn có thể liên kết lại nguồn bị thiếu bằng tệp shape.json.\n- Công cụ MCP `asset_shape` cho phép trợ lý AI tạo hình, đưa hình từ timeline vào Thư viện, đọc và sửa nguồn dùng chung. MiniCut kiểm tra phiên bản trước khi ghi để tránh mất thay đổi mới hơn."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-full.distpkg",
+          "sha256": "3e9f977ebc616b90ddc58046cd188839f4d775ded697fc824cc6238a7bbaef14",
+          "size": 53738310,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "AePH+rcOL0apjfxuK74O3axRJeNPaWw1lsUjkVPaKic/qoO0JBjFHZjP4PacfMsIJlw5Yc3bYfQIcwdI1iqCDw==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.9",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-from-1.2.9-windows-x64.distdelta",
+              "sha256": "88e1b4806eb89f3d17bd78797b1bdb42efe078867c0c4cc25dc03c3ca2de60b8",
+              "size": 3643910
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-full.distpkg",
+          "sha256": "5cb54a95d6d5cb893a3ef643f69a879665eda8235c14ec0416597e07ffbf817d",
+          "size": 51243286,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "g4oZni35oHWowanLyjIOSs7SCDQVTZCD3yrviFWb+N35MK4Qp52rWEGHHx1CKbhfvw68sajWnJSNZzBuDEZ2AA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.9",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-from-1.2.9-macos-arm64.distdelta",
+              "sha256": "74edcd75e95f7178636d57d695040cf6757b28b837f7db97b268deb7244d781a",
+              "size": 3989167
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-full.distpkg",
+          "sha256": "16188fc8c6dfa01049d150d8bd7eda99a9d7eb2bd82eb99c06209483b9532ad7",
+          "size": 59596519,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "0dBgmsPUx6LiQNdxltwevjN1MTyhupQ6XysDGkRuRm0sTYSr/WSoZGqW/OzZZlfHEhDWo+M+ghML+8FS7LnnCA==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.9",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-from-1.2.9-linux-x64.distdelta",
+              "sha256": "03fe7eb158bc37860ef6f446dd29b02eb01dd85011a72dc776b015f5bf0ac34d",
+              "size": 3262875
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.10",
+      "build_number": 26,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-29T15:28:39+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.10",
+      "notes": {
+        "en": "**Manage shapes in the Library and through MCP**\n\n- Find edited shapes in the main Library, rename them, move them into folders and reuse them across projects.\n- Removing a Library shape keeps its clips in place with their original timing. Relink the missing source with a shape.json file.\n- The new MCP tool `asset_shape` lets AI assistants create drawings, save timeline shapes to the Library and edit shared sources. MiniCut checks the source version before saving to protect newer edits.",
+        "vi": "**Quản lý Shape trong Thư viện và qua MCP**\n\n- Sau khi chỉnh sửa một Shape, bạn có thể tìm lại hình trong Thư viện chính, đổi tên, chuyển thư mục và dùng lại ở nhiều dự án.\n- Khi xóa Shape khỏi Thư viện, các clip vẫn giữ vị trí và thời lượng. Bạn có thể liên kết lại nguồn bị thiếu bằng tệp shape.json.\n- Công cụ MCP `asset_shape` cho phép trợ lý AI tạo hình, đưa hình từ timeline vào Thư viện, đọc và sửa nguồn dùng chung. MiniCut kiểm tra phiên bản trước khi ghi để tránh mất thay đổi mới hơn."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-full.distpkg",
+          "sha256": "3e9f977ebc616b90ddc58046cd188839f4d775ded697fc824cc6238a7bbaef14",
+          "size": 53738310,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "AePH+rcOL0apjfxuK74O3axRJeNPaWw1lsUjkVPaKic/qoO0JBjFHZjP4PacfMsIJlw5Yc3bYfQIcwdI1iqCDw==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.9",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-from-1.2.9-windows-x64.distdelta",
+              "sha256": "88e1b4806eb89f3d17bd78797b1bdb42efe078867c0c4cc25dc03c3ca2de60b8",
+              "size": 3643910
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64-full.distpkg",
+          "sha256": "5cb54a95d6d5cb893a3ef643f69a879665eda8235c14ec0416597e07ffbf817d",
+          "size": 51243286,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "g4oZni35oHWowanLyjIOSs7SCDQVTZCD3yrviFWb+N35MK4Qp52rWEGHHx1CKbhfvw68sajWnJSNZzBuDEZ2AA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.9",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-from-1.2.9-macos-arm64.distdelta",
+              "sha256": "74edcd75e95f7178636d57d695040cf6757b28b837f7db97b268deb7244d781a",
+              "size": 3989167
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-full.distpkg",
+          "sha256": "16188fc8c6dfa01049d150d8bd7eda99a9d7eb2bd82eb99c06209483b9532ad7",
+          "size": 59596519,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "0dBgmsPUx6LiQNdxltwevjN1MTyhupQ6XysDGkRuRm0sTYSr/WSoZGqW/OzZZlfHEhDWo+M+ghML+8FS7LnnCA==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.9",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.10/MiniCut-1.2.10-from-1.2.9-linux-x64.distdelta",
+              "sha256": "03fe7eb158bc37860ef6f446dd29b02eb01dd85011a72dc776b015f5bf0ac34d",
+              "size": 3262875
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.9",
       "build_number": 25,
