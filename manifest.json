@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-30T01:23:19+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.12",
+  "updated_at": "2026-12-30T02:56:06+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.13",
   "channels": {
     "stable": {
-      "latest_version": "1.2.12",
+      "latest_version": "1.2.13",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.12",
+      "latest_version": "1.2.13",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.13",
+      "build_number": 29,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-30T02:56:06+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.13",
+      "notes": {
+        "en": "**Organize animations in the Shape Editor**\n\n- Create an empty animation in the Animations window. It starts disabled and leaves existing keyframes in place. To assign one or more keyframes, select them on the timeline, right-click, and choose the destination under Animation.\n- Groups and Path properties start collapsed. The delete button now sits on the right of the animation header and stays accessible when collapsed.\n- On Windows, MiniCut stays in the taskbar and Task View while the Shape Editor is open. Switching back brings the active editor forward.",
+        "vi": "**Sắp xếp animation trong Shape Editor**\n\n- Tạo animation trống ngay trong cửa sổ Animations. Animation mới mặc định tắt và giữ nguyên các keyframe đã có. Để gán một hoặc nhiều keyframe, chọn chúng trên timeline, bấm chuột phải rồi chọn Animation và tên đích.\n- Khi mở Shape Editor, các nhóm và thuộc tính Path được thu gọn. Nút xóa nằm ở góc phải của hàng tiêu đề animation, kể cả khi thu gọn.\n- Trên Windows, MiniCut vẫn xuất hiện trên thanh tác vụ và trong Task View khi Shape Editor đang mở. Chuyển về MiniCut sẽ đưa bạn đến cửa sổ đang chỉnh sửa."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-windows-x64-full.distpkg",
+          "sha256": "0838ec185aa28f83d26d8b755eb60b2cadb75d57c539c5703b372bde70658c93",
+          "size": 53795682,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "kPWdEKPdOsJH98Ef4pmpyDpVsw0ReJb+GbgvKZR80pEZdbww9UuqiSI2JXyDSULJHgZ9fryllaxho5H6BbC0AQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.12",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-from-1.2.12-windows-x64.distdelta",
+              "sha256": "cfbe002492e16503c367e6daf8bad9f9fc74ae520d486c0b43144938fd1f204c",
+              "size": 3118661
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-macos-arm64-full.distpkg",
+          "sha256": "fc2c35709b5381dbe071a6b0c643bf15186338a794eb9c9071f06b115e8b00d4",
+          "size": 51277627,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yVk7e/GkwJM2RZJOSuKzP0Z23RyivTUBizX/7ta29Yr4a9JPA5QJF2m7dgCcaV9WuzYqzZ2Lr2Hq+8Guer5jCw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.12",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-from-1.2.12-macos-arm64.distdelta",
+              "sha256": "4696ca07ac4a609f676deaac7573bdffa5ebea8bd8817e312f262da7f9003993",
+              "size": 3581944
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-linux-x64-full.distpkg",
+          "sha256": "26e0ec7437d220445c16c517de1c89e1d855f7beb6ae04588bf71a9ebcf23462",
+          "size": 59687723,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "17EQPYpsajW9WdGv9+kNwOF3F0mhCEPfGUqioNuOd/XPrZNy9dy+MZh6PdVKF57BXiuM1M891lNCMTyGSs/7Bg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.12",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-from-1.2.12-linux-x64.distdelta",
+              "sha256": "ac5af841ddf72cb5a54b6050e8752b6d9614498deed01f117c8775ae99dd24f6",
+              "size": 2447924
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.13",
+      "build_number": 29,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-30T02:56:06+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.13",
+      "notes": {
+        "en": "**Organize animations in the Shape Editor**\n\n- Create an empty animation in the Animations window. It starts disabled and leaves existing keyframes in place. To assign one or more keyframes, select them on the timeline, right-click, and choose the destination under Animation.\n- Groups and Path properties start collapsed. The delete button now sits on the right of the animation header and stays accessible when collapsed.\n- On Windows, MiniCut stays in the taskbar and Task View while the Shape Editor is open. Switching back brings the active editor forward.",
+        "vi": "**Sắp xếp animation trong Shape Editor**\n\n- Tạo animation trống ngay trong cửa sổ Animations. Animation mới mặc định tắt và giữ nguyên các keyframe đã có. Để gán một hoặc nhiều keyframe, chọn chúng trên timeline, bấm chuột phải rồi chọn Animation và tên đích.\n- Khi mở Shape Editor, các nhóm và thuộc tính Path được thu gọn. Nút xóa nằm ở góc phải của hàng tiêu đề animation, kể cả khi thu gọn.\n- Trên Windows, MiniCut vẫn xuất hiện trên thanh tác vụ và trong Task View khi Shape Editor đang mở. Chuyển về MiniCut sẽ đưa bạn đến cửa sổ đang chỉnh sửa."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-windows-x64-full.distpkg",
+          "sha256": "0838ec185aa28f83d26d8b755eb60b2cadb75d57c539c5703b372bde70658c93",
+          "size": 53795682,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "kPWdEKPdOsJH98Ef4pmpyDpVsw0ReJb+GbgvKZR80pEZdbww9UuqiSI2JXyDSULJHgZ9fryllaxho5H6BbC0AQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.12",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-from-1.2.12-windows-x64.distdelta",
+              "sha256": "cfbe002492e16503c367e6daf8bad9f9fc74ae520d486c0b43144938fd1f204c",
+              "size": 3118661
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-macos-arm64-full.distpkg",
+          "sha256": "fc2c35709b5381dbe071a6b0c643bf15186338a794eb9c9071f06b115e8b00d4",
+          "size": 51277627,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "yVk7e/GkwJM2RZJOSuKzP0Z23RyivTUBizX/7ta29Yr4a9JPA5QJF2m7dgCcaV9WuzYqzZ2Lr2Hq+8Guer5jCw==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.12",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-from-1.2.12-macos-arm64.distdelta",
+              "sha256": "4696ca07ac4a609f676deaac7573bdffa5ebea8bd8817e312f262da7f9003993",
+              "size": 3581944
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-linux-x64-full.distpkg",
+          "sha256": "26e0ec7437d220445c16c517de1c89e1d855f7beb6ae04588bf71a9ebcf23462",
+          "size": 59687723,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "17EQPYpsajW9WdGv9+kNwOF3F0mhCEPfGUqioNuOd/XPrZNy9dy+MZh6PdVKF57BXiuM1M891lNCMTyGSs/7Bg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.12",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.13/MiniCut-1.2.13-from-1.2.12-linux-x64.distdelta",
+              "sha256": "ac5af841ddf72cb5a54b6050e8752b6d9614498deed01f117c8775ae99dd24f6",
+              "size": 2447924
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.12",
       "build_number": 28,

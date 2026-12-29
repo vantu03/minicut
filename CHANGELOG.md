@@ -2,6 +2,14 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.13] - 2026-12-30
+
+**Organize animations in the Shape Editor**
+
+- Create an empty animation in the Animations window. It starts disabled and leaves existing keyframes in place. To assign one or more keyframes, select them on the timeline, right-click, and choose the destination under Animation.
+- Groups and Path properties start collapsed. The delete button now sits on the right of the animation header and stays accessible when collapsed.
+- On Windows, MiniCut stays in the taskbar and Task View while the Shape Editor is open. Switching back brings the active editor forward.
+
 ## [1.2.12] - 2026-12-30
 
 **Recover Library shapes and check media through MCP**
