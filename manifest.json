@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-30T02:56:06+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.13",
+  "updated_at": "2026-12-30T06:56:47+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.14",
   "channels": {
     "stable": {
-      "latest_version": "1.2.13",
+      "latest_version": "1.2.14",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.13",
+      "latest_version": "1.2.14",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.14",
+      "build_number": 30,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-30T06:56:47+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.14",
+      "notes": {
+        "en": "**Paste clips from empty timeline space**\n\n- After copying clips, right-click empty timeline space and choose Paste to insert at the playhead. In the Library, choose Return to go up one folder.\n- In the Shape Editor, click the timeline to clear a Draw or Library preview and return to the drawing.\n- MiniCut rechecks framing, audio and pattern images after you relink media before export. This update also improves how editor windows release resources on close.\n- Web preview reduces transfers between the GPU and CPU and falls back to FFmpeg if WebCodecs fails.",
+        "vi": "**Dán clip từ vùng trống trên timeline**\n\n- Sau khi sao chép clip, bấm chuột phải vào vùng trống trên timeline và chọn Paste để dán tại playhead. Trong Library, lệnh Return đưa bạn lên thư mục cha.\n- Trong Shape Editor, bấm vào timeline để bỏ chọn thẻ Draw hoặc Library và trở về bản vẽ đang chỉnh sửa.\n- Khi liên kết lại media trước khi xuất, MiniCut kiểm tra lại khung hình, âm thanh và các ảnh dùng làm Pattern. Bản cập nhật cũng cải thiện việc giải phóng tài nguyên khi đóng cửa sổ editor.\n- Bản Web giảm số lần chuyển dữ liệu giữa GPU và CPU khi xem trước và tự chuyển sang FFmpeg nếu WebCodecs gặp lỗi."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-windows-x64-full.distpkg",
+          "sha256": "14c9a53b6c7bea33679275b288c22905b1d3d544278d5fc790bd65eec82beb4a",
+          "size": 53795859,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "upktuLBIpXQGFE85nziPM7Befy/e1Fggi32xcddaV1yzrtwnX0aqB/3UTsYKlkKsGwuXYqEk9732vjH3EmyCDQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.13",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-from-1.2.13-windows-x64.distdelta",
+              "sha256": "67745e8ff74fadc6846b350116ca0db1fd6a646d39989b4fee34abff90c16941",
+              "size": 3238856
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-macos-arm64-full.distpkg",
+          "sha256": "af1c95d05a5e4219bff4970bbeecdca367e89f11cbd2c56016adeaa6fc4625c4",
+          "size": 51288645,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "MMfRga3h2uDTbXgRZqblipGEAEGWg9qUlH/wFzTyaQQZrmFbzV+Kg77ljqCikW4bhkfaYVf15kdV0moYtXH0BA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.13",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-from-1.2.13-macos-arm64.distdelta",
+              "sha256": "84741b9da0f2af58a32f9323a040b42b5e888ec1a379fc32d4fcf3dda2bc30cb",
+              "size": 3528898
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-linux-x64-full.distpkg",
+          "sha256": "3ca4a120f4f53c71d80f079ea4bee01408e5bdbfca2c874e292f46fdce5de418",
+          "size": 59691751,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "UPA5J/H1XW1BYtZRatfKZeJhJ28QeBekNQdlKhBPp6iuZhbrRwwQd0O+J5JqcoA1sYgfAlR2HobJNh2keSlTBg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.13",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-from-1.2.13-linux-x64.distdelta",
+              "sha256": "bcd80408ab8c4c4618777ff7b94e38e2b0ea2b7a79233e44618f67075caf911b",
+              "size": 2871130
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.14",
+      "build_number": 30,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-30T06:56:47+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.14",
+      "notes": {
+        "en": "**Paste clips from empty timeline space**\n\n- After copying clips, right-click empty timeline space and choose Paste to insert at the playhead. In the Library, choose Return to go up one folder.\n- In the Shape Editor, click the timeline to clear a Draw or Library preview and return to the drawing.\n- MiniCut rechecks framing, audio and pattern images after you relink media before export. This update also improves how editor windows release resources on close.\n- Web preview reduces transfers between the GPU and CPU and falls back to FFmpeg if WebCodecs fails.",
+        "vi": "**Dán clip từ vùng trống trên timeline**\n\n- Sau khi sao chép clip, bấm chuột phải vào vùng trống trên timeline và chọn Paste để dán tại playhead. Trong Library, lệnh Return đưa bạn lên thư mục cha.\n- Trong Shape Editor, bấm vào timeline để bỏ chọn thẻ Draw hoặc Library và trở về bản vẽ đang chỉnh sửa.\n- Khi liên kết lại media trước khi xuất, MiniCut kiểm tra lại khung hình, âm thanh và các ảnh dùng làm Pattern. Bản cập nhật cũng cải thiện việc giải phóng tài nguyên khi đóng cửa sổ editor.\n- Bản Web giảm số lần chuyển dữ liệu giữa GPU và CPU khi xem trước và tự chuyển sang FFmpeg nếu WebCodecs gặp lỗi."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-windows-x64-full.distpkg",
+          "sha256": "14c9a53b6c7bea33679275b288c22905b1d3d544278d5fc790bd65eec82beb4a",
+          "size": 53795859,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "upktuLBIpXQGFE85nziPM7Befy/e1Fggi32xcddaV1yzrtwnX0aqB/3UTsYKlkKsGwuXYqEk9732vjH3EmyCDQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.13",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-from-1.2.13-windows-x64.distdelta",
+              "sha256": "67745e8ff74fadc6846b350116ca0db1fd6a646d39989b4fee34abff90c16941",
+              "size": 3238856
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-macos-arm64-full.distpkg",
+          "sha256": "af1c95d05a5e4219bff4970bbeecdca367e89f11cbd2c56016adeaa6fc4625c4",
+          "size": 51288645,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "MMfRga3h2uDTbXgRZqblipGEAEGWg9qUlH/wFzTyaQQZrmFbzV+Kg77ljqCikW4bhkfaYVf15kdV0moYtXH0BA==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.13",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-from-1.2.13-macos-arm64.distdelta",
+              "sha256": "84741b9da0f2af58a32f9323a040b42b5e888ec1a379fc32d4fcf3dda2bc30cb",
+              "size": 3528898
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-linux-x64-full.distpkg",
+          "sha256": "3ca4a120f4f53c71d80f079ea4bee01408e5bdbfca2c874e292f46fdce5de418",
+          "size": 59691751,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "UPA5J/H1XW1BYtZRatfKZeJhJ28QeBekNQdlKhBPp6iuZhbrRwwQd0O+J5JqcoA1sYgfAlR2HobJNh2keSlTBg==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.13",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.14/MiniCut-1.2.14-from-1.2.13-linux-x64.distdelta",
+              "sha256": "bcd80408ab8c4c4618777ff7b94e38e2b0ea2b7a79233e44618f67075caf911b",
+              "size": 2871130
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.13",
       "build_number": 29,

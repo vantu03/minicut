@@ -58,7 +58,7 @@ MCP clients can read live MiniCut state directly via resource URIs:
 | `project_list` | List local MiniCut projects (with optional search filter). |
 | `project_create` | Create and open a new project in the desktop editor. |
 | `project_open` | Open an existing project in the editor. |
-| `project_close` | Close an open editor window (or all open editor windows), optionally saving or discarding unsaved edits. |
+| `project_close` | Close one or all video editors. Edits are saved by default. Before using `save=false` to discard video edits, close the Shape editor with `window_manage`. Closing it saves the drawing. |
 | `project_save` | Save pending edits for an open project. |
 | `project_manage` | Rename or delete a project. |
 | `window_manage` | List or focus windows, open the Shape editor or its Animation Manager, close windows and dismiss dialogs. |

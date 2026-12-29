@@ -2,6 +2,15 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.14] - 2026-12-30
+
+**Paste clips from empty timeline space**
+
+- After copying clips, right-click empty timeline space and choose Paste to insert at the playhead. In the Library, choose Return to go up one folder.
+- In the Shape Editor, click the timeline to clear a Draw or Library preview and return to the drawing.
+- MiniCut rechecks framing, audio and pattern images after you relink media before export. This update also improves how editor windows release resources on close.
+- Web preview reduces transfers between the GPU and CPU and falls back to FFmpeg if WebCodecs fails.
+
 ## [1.2.13] - 2026-12-30
 
 **Organize animations in the Shape Editor**
