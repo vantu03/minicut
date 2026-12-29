@@ -2,6 +2,15 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.9] - 2026-12-29
+
+**Edit shapes and animate their paths in a dedicated window.**
+
+- Right-click a shape clip and choose **Edit**. Closing the shape editor saves your changes and refreshes the video preview.
+- Use **Draw** and **Library** to add paths. Group them, combine them with Boolean operations, or use the timeline toolbar to flip and rotate them by 90°.
+- Select keyframes and open **Animations** next to the layout button to create an animation. The last keyframe sets the duration. Dragging the playhead keeps it within that range.
+- On the video timeline, use the clip’s own keyframes to turn animations on and off.
+
 ## [1.2.8] - 2026-12-28
 
 **On macOS, playing a project no longer makes memory use grow without end.**

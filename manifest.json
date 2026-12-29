@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-28T07:22:51+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.8",
+  "updated_at": "2026-12-29T08:15:40+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.9",
   "channels": {
     "stable": {
-      "latest_version": "1.2.8",
+      "latest_version": "1.2.9",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.8",
+      "latest_version": "1.2.9",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "version": "1.2.9",
+      "build_number": 25,
+      "channel": "stable",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-29T08:15:40+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.9",
+      "notes": {
+        "en": "**Edit shapes and animate their paths in a dedicated window.**\n\n- Right-click a shape clip and choose **Edit**. Closing the shape editor saves your changes and refreshes the video preview.\n- Use **Draw** and **Library** to add paths. Group them, combine them with Boolean operations, or use the timeline toolbar to flip and rotate them by 90°.\n- Select keyframes and open **Animations** next to the layout button to create an animation. The last keyframe sets the duration. Dragging the playhead keeps it within that range.\n- On the video timeline, use the clip’s own keyframes to turn animations on and off.",
+        "vi": "**Chỉnh sửa hình và tạo chuyển động cho từng đường nét trong cửa sổ riêng.**\n\n- Nhấp chuột phải vào clip hình và chọn **Chỉnh sửa**. Khi đóng cửa sổ, MiniCut lưu thay đổi và cập nhật bản xem trước của video.\n- Dùng **Vẽ** và **Thư viện** để thêm đường nét. Bạn có thể nhóm, kết hợp các đường nét bằng phép Boolean, lật hoặc xoay 90° ngay trên thanh công cụ timeline.\n- Chọn các keyframe rồi mở **Hoạt ảnh** cạnh nút bố cục để tạo hoạt ảnh. Keyframe cuối cùng quyết định thời lượng. Khi kéo, đầu phát dừng ở mốc này.\n- Trên timeline video, bạn có thể dùng keyframe của từng clip để bật hoặc tắt hoạt ảnh."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-windows-x64-full.distpkg",
+          "sha256": "7e4ba22b5861f7cac9665a8bdf81d6d73985f651749b697726b99e8736ca879c",
+          "size": 53714028,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "To4lG5eVxTxdwb0y2SO8bcEde0fUYSUuOgxKwG4OfC9dJ/CE+5NfjcEtvGAM2dcJZabxzkGyF8Dg+Fg+NkkTAQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-from-1.2.8-windows-x64.distdelta",
+              "sha256": "904a5f35b7757c96a59e430f786bfcc1599b48ff53fabeb633ab56ca0ddf3a9c",
+              "size": 5984719
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-macos-arm64-full.distpkg",
+          "sha256": "f33c652b54ead079689f24e10977d878051452b8a3858d5b5a7ce79a51b64393",
+          "size": 51227651,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "VxFhjtvbS2E1iSUGxua0+pbGadyniQyeRhx3lW4Iv5kivJg1xDlUwUWmkndSq0oW5MWoCRoU1JZfdN9FADuKBg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-from-1.2.8-macos-arm64.distdelta",
+              "sha256": "37f2c47d836b315199dd59b3d314035491218c15cfe5af848d0d986471b01e65",
+              "size": 6683757
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-linux-x64-full.distpkg",
+          "sha256": "0109d51cdd23f961104d8c579517466489f8a32aedd0b3ce8fd6dab23ff5ded3",
+          "size": 59582405,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "tbJWvJZ3JV2tkLg+TFfn3neccekWFwre+ME2kAhDnNnWEzOXyJ9daQLJ0kwUefL0G3K1LKbcpU5bXzSQNJHpCw==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-from-1.2.8-linux-x64.distdelta",
+              "sha256": "af726a4cfaf03e33b735bb3dec08d61d23cc595cc5c5a65d2dd8d4c68f13c982",
+              "size": 7034571
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.2.9",
+      "build_number": 25,
+      "channel": "beta",
+      "status": "active",
+      "update_mode": "optional",
+      "published_at": "2026-12-29T08:15:40+07:00",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.9",
+      "notes": {
+        "en": "**Edit shapes and animate their paths in a dedicated window.**\n\n- Right-click a shape clip and choose **Edit**. Closing the shape editor saves your changes and refreshes the video preview.\n- Use **Draw** and **Library** to add paths. Group them, combine them with Boolean operations, or use the timeline toolbar to flip and rotate them by 90°.\n- Select keyframes and open **Animations** next to the layout button to create an animation. The last keyframe sets the duration. Dragging the playhead keeps it within that range.\n- On the video timeline, use the clip’s own keyframes to turn animations on and off.",
+        "vi": "**Chỉnh sửa hình và tạo chuyển động cho từng đường nét trong cửa sổ riêng.**\n\n- Nhấp chuột phải vào clip hình và chọn **Chỉnh sửa**. Khi đóng cửa sổ, MiniCut lưu thay đổi và cập nhật bản xem trước của video.\n- Dùng **Vẽ** và **Thư viện** để thêm đường nét. Bạn có thể nhóm, kết hợp các đường nét bằng phép Boolean, lật hoặc xoay 90° ngay trên thanh công cụ timeline.\n- Chọn các keyframe rồi mở **Hoạt ảnh** cạnh nút bố cục để tạo hoạt ảnh. Keyframe cuối cùng quyết định thời lượng. Khi kéo, đầu phát dừng ở mốc này.\n- Trên timeline video, bạn có thể dùng keyframe của từng clip để bật hoặc tắt hoạt ảnh."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "windows-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-windows-x64-full.distpkg",
+          "sha256": "7e4ba22b5861f7cac9665a8bdf81d6d73985f651749b697726b99e8736ca879c",
+          "size": 53714028,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-windows-x64-setup.exe",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "To4lG5eVxTxdwb0y2SO8bcEde0fUYSUuOgxKwG4OfC9dJ/CE+5NfjcEtvGAM2dcJZabxzkGyF8Dg+Fg+NkkTAQ==",
+          "in_app_install": true,
+          "min_os_version": "10.0.19041",
+          "deltas": [
+            {
+              "from_version": "1.2.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-from-1.2.8-windows-x64.distdelta",
+              "sha256": "904a5f35b7757c96a59e430f786bfcc1599b48ff53fabeb633ab56ca0ddf3a9c",
+              "size": 5984719
+            }
+          ]
+        },
+        "macos-arm64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-macos-arm64-full.distpkg",
+          "sha256": "f33c652b54ead079689f24e10977d878051452b8a3858d5b5a7ce79a51b64393",
+          "size": 51227651,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-macos-arm64.dmg",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "VxFhjtvbS2E1iSUGxua0+pbGadyniQyeRhx3lW4Iv5kivJg1xDlUwUWmkndSq0oW5MWoCRoU1JZfdN9FADuKBg==",
+          "in_app_install": true,
+          "min_os_version": "13.3",
+          "deltas": [
+            {
+              "from_version": "1.2.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-from-1.2.8-macos-arm64.distdelta",
+              "sha256": "37f2c47d836b315199dd59b3d314035491218c15cfe5af848d0d986471b01e65",
+              "size": 6683757
+            }
+          ]
+        },
+        "linux-x64": {
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-linux-x64-full.distpkg",
+          "sha256": "0109d51cdd23f961104d8c579517466489f8a32aedd0b3ce8fd6dab23ff5ded3",
+          "size": 59582405,
+          "format": "distpkg",
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-linux-x64-setup",
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "signature": "tbJWvJZ3JV2tkLg+TFfn3neccekWFwre+ME2kAhDnNnWEzOXyJ9daQLJ0kwUefL0G3K1LKbcpU5bXzSQNJHpCw==",
+          "in_app_install": true,
+          "min_os_version": "",
+          "deltas": [
+            {
+              "from_version": "1.2.8",
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.9/MiniCut-1.2.9-from-1.2.8-linux-x64.distdelta",
+              "sha256": "af726a4cfaf03e33b735bb3dec08d61d23cc595cc5c5a65d2dd8d4c68f13c982",
+              "size": 7034571
+            }
+          ]
+        }
+      }
+    },
     {
       "version": "1.2.8",
       "build_number": 24,
