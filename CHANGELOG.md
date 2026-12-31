@@ -2,6 +2,15 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.15] - 2026-12-31
+
+**Smoother reverse scrubbing and safer project saves**
+
+- Drag the playhead backward across several video layers with fewer pauses. On Windows, MiniCut keeps more decoded frames in the same cache on supported GPUs.
+- If you open the same project in two editors, an older copy can no longer overwrite newer saved edits. Timeline thumbnails now refresh when you edit a linked Library shape.
+- Windows checks reserved file names before export. MiniCut also handles Vietnamese and other Unicode characters in image paths more reliably.
+- Web preview uses a smaller image while you play or scrub and restores full resolution when you pause.
+
 ## [1.2.14] - 2026-12-30
 
 **Paste clips from empty timeline space**

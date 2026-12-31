@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-30T06:56:47+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.14",
+  "updated_at": "2026-12-31T08:31:52+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.15",
   "channels": {
     "stable": {
-      "latest_version": "1.2.14",
+      "latest_version": "1.2.15",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.14",
+      "latest_version": "1.2.15",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "build_number": 31,
+      "channel": "stable",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.15",
+      "notes": {
+        "en": "**Smoother reverse scrubbing and safer project saves**\n\n- Drag the playhead backward across several video layers with fewer pauses. On Windows, MiniCut keeps more decoded frames in the same cache on supported GPUs.\n- If you open the same project in two editors, an older copy can no longer overwrite newer saved edits. Timeline thumbnails now refresh when you edit a linked Library shape.\n- Windows checks reserved file names before export. MiniCut also handles Vietnamese and other Unicode characters in image paths more reliably.\n- Web preview uses a smaller image while you play or scrub and restores full resolution when you pause.",
+        "vi": "**Tua lùi mượt hơn và bảo vệ bản lưu dự án**\n\n- Khi kéo playhead lùi qua nhiều lớp video, hình xem trước ít bị khựng hơn. Trên Windows, MiniCut giữ được nhiều khung hình đã giải mã hơn trong cùng dung lượng cache trên GPU được hỗ trợ.\n- Khi mở cùng một dự án ở hai cửa sổ, bản cũ không thể ghi đè các chỉnh sửa mới đã lưu. Ảnh thu nhỏ trên timeline cũng cập nhật khi bạn sửa Shape liên kết trong Library.\n- Trên Windows, MiniCut kiểm tra tên file dành riêng trước khi xuất. Ứng dụng cũng xử lý tốt hơn đường dẫn ảnh có tiếng Việt và các ký tự Unicode khác.\n- Bản Web giảm độ phân giải xem trước khi phát hoặc tua và khôi phục độ phân giải đầy đủ khi tạm dừng."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "linux-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-from-1.2.14-linux-x64.distdelta",
+              "from_version": "1.2.14",
+              "sha256": "9203aa5aeb6188bd2d91f9aada8c16a1caae4c22ed70756965e78a2a9c4965a3",
+              "size": 5312104
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-linux-x64-setup",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-linux-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "",
+          "sha256": "26d2fb6389c1fcf24043bbc88c92fdad00bdfa4c18f749d62b34bacd97471ccf",
+          "signature": "gEWCWCkvkFTyD1glwkZzsUDqnlPMUQqqDQT24ZmrqUQl8nXEAg1+aKTJTJd3VVF3kIFZyaA2Cv6rp7Q2rjTGCQ==",
+          "size": 59695551
+        },
+        "macos-arm64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-from-1.2.14-macos-arm64.distdelta",
+              "from_version": "1.2.14",
+              "sha256": "4950542fbe302d7c5b3ece0695eb8c2571b7ee5c42c10fd5fa27294906a359d2",
+              "size": 5114903
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-macos-arm64.dmg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-macos-arm64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "13.3",
+          "sha256": "6543876b5eec662bfd07d7efbe7f81314c8f9853e6b634078b00cb13ce1832cc",
+          "signature": "97npg5okenfw3+Qtibf82j6euFiP/0SATCkJmIZIxY6Ryi9g2VSlU6INRVze3ZziO1O3Xfl3v/jD9yu1FqrMBg==",
+          "size": 51295874
+        },
+        "windows-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-from-1.2.14-windows-x64.distdelta",
+              "from_version": "1.2.14",
+              "sha256": "f7dc54d0c658fb2b93eca310ae7ebdf12a6eefa343b6ba177a4e1908b0a39464",
+              "size": 7310889
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-windows-x64-setup.exe",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-windows-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "10.0.19041",
+          "sha256": "717e9466dd65fd9cbf8bba4773292e248b7704b9b9cf9016123784df201f09ef",
+          "signature": "AUbet2DedymmhbyAObZN1PUjTs0WuOIlU1c2TCUhR2xxdL+PaeGHJzqT4K3HYGrs96dB0wvfwkXMxVgTm0s9BA==",
+          "size": 55957493
+        }
+      },
+      "published_at": "2026-12-31T08:31:52+07:00",
+      "status": "active",
+      "update_mode": "optional",
+      "version": "1.2.15"
+    },
+    {
+      "build_number": 31,
+      "channel": "beta",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.15",
+      "notes": {
+        "en": "**Smoother reverse scrubbing and safer project saves**\n\n- Drag the playhead backward across several video layers with fewer pauses. On Windows, MiniCut keeps more decoded frames in the same cache on supported GPUs.\n- If you open the same project in two editors, an older copy can no longer overwrite newer saved edits. Timeline thumbnails now refresh when you edit a linked Library shape.\n- Windows checks reserved file names before export. MiniCut also handles Vietnamese and other Unicode characters in image paths more reliably.\n- Web preview uses a smaller image while you play or scrub and restores full resolution when you pause.",
+        "vi": "**Tua lùi mượt hơn và bảo vệ bản lưu dự án**\n\n- Khi kéo playhead lùi qua nhiều lớp video, hình xem trước ít bị khựng hơn. Trên Windows, MiniCut giữ được nhiều khung hình đã giải mã hơn trong cùng dung lượng cache trên GPU được hỗ trợ.\n- Khi mở cùng một dự án ở hai cửa sổ, bản cũ không thể ghi đè các chỉnh sửa mới đã lưu. Ảnh thu nhỏ trên timeline cũng cập nhật khi bạn sửa Shape liên kết trong Library.\n- Trên Windows, MiniCut kiểm tra tên file dành riêng trước khi xuất. Ứng dụng cũng xử lý tốt hơn đường dẫn ảnh có tiếng Việt và các ký tự Unicode khác.\n- Bản Web giảm độ phân giải xem trước khi phát hoặc tua và khôi phục độ phân giải đầy đủ khi tạm dừng."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "linux-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-from-1.2.14-linux-x64.distdelta",
+              "from_version": "1.2.14",
+              "sha256": "9203aa5aeb6188bd2d91f9aada8c16a1caae4c22ed70756965e78a2a9c4965a3",
+              "size": 5312104
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-linux-x64-setup",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-linux-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "",
+          "sha256": "26d2fb6389c1fcf24043bbc88c92fdad00bdfa4c18f749d62b34bacd97471ccf",
+          "signature": "gEWCWCkvkFTyD1glwkZzsUDqnlPMUQqqDQT24ZmrqUQl8nXEAg1+aKTJTJd3VVF3kIFZyaA2Cv6rp7Q2rjTGCQ==",
+          "size": 59695551
+        },
+        "macos-arm64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-from-1.2.14-macos-arm64.distdelta",
+              "from_version": "1.2.14",
+              "sha256": "4950542fbe302d7c5b3ece0695eb8c2571b7ee5c42c10fd5fa27294906a359d2",
+              "size": 5114903
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-macos-arm64.dmg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-macos-arm64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "13.3",
+          "sha256": "6543876b5eec662bfd07d7efbe7f81314c8f9853e6b634078b00cb13ce1832cc",
+          "signature": "97npg5okenfw3+Qtibf82j6euFiP/0SATCkJmIZIxY6Ryi9g2VSlU6INRVze3ZziO1O3Xfl3v/jD9yu1FqrMBg==",
+          "size": 51295874
+        },
+        "windows-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-from-1.2.14-windows-x64.distdelta",
+              "from_version": "1.2.14",
+              "sha256": "f7dc54d0c658fb2b93eca310ae7ebdf12a6eefa343b6ba177a4e1908b0a39464",
+              "size": 7310889
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-windows-x64-setup.exe",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.15/MiniCut-1.2.15-windows-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "10.0.19041",
+          "sha256": "717e9466dd65fd9cbf8bba4773292e248b7704b9b9cf9016123784df201f09ef",
+          "signature": "AUbet2DedymmhbyAObZN1PUjTs0WuOIlU1c2TCUhR2xxdL+PaeGHJzqT4K3HYGrs96dB0wvfwkXMxVgTm0s9BA==",
+          "size": 55957493
+        }
+      },
+      "published_at": "2026-12-31T08:31:52+07:00",
+      "status": "active",
+      "update_mode": "optional",
+      "version": "1.2.15"
+    },
     {
       "version": "1.2.14",
       "build_number": 30,
