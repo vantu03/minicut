@@ -2,19 +2,165 @@
   "schema_version": 1,
   "app_id": "com.vantu.minicut",
   "app_name": "MiniCut",
-  "updated_at": "2026-12-31T08:31:52+07:00",
-  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.15",
+  "updated_at": "2027-01-02T04:53:50+07:00",
+  "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.16",
   "channels": {
     "stable": {
-      "latest_version": "1.2.15",
+      "latest_version": "1.2.16",
       "min_supported_version": "1.2.0"
     },
     "beta": {
-      "latest_version": "1.2.15",
+      "latest_version": "1.2.16",
       "min_supported_version": "1.2.0"
     }
   },
   "releases": [
+    {
+      "build_number": 32,
+      "channel": "stable",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.16",
+      "notes": {
+        "en": "**More undo history and smoother timeline navigation**\n\n- Undo up to 100 recent edits, including changes made through MCP.\n- Scroll more smoothly across desktop panels and the timeline. The playhead now stays at the exact end of a project when you scrub or play to the end.\n- Connect an MCP client from another device on a trusted local network. LAN access is off by default. HTTP sends the access token and project data without encryption.\n- MP4 exports can keep compatible AAC audio when video needs re-encoding. On macOS, MiniCut releases unused image memory more promptly.",
+        "vi": "**Hoàn tác tới 100 bước và cuộn timeline mượt hơn**\n\n- Hoàn tác tối đa 100 chỉnh sửa gần nhất, kể cả các thay đổi qua MCP.\n- Cuộn mượt hơn trong các bảng công cụ và trên timeline. Khi phát hoặc tua đến cuối dự án, con trỏ dừng đúng ở điểm cuối.\n- Kết nối MCP từ thiết bị khác trong mạng nội bộ tin cậy. Truy cập LAN mặc định tắt. HTTP truyền mã truy cập và dữ liệu dự án mà không mã hóa.\n- Khi xuất MP4, MiniCut có thể giữ nguyên âm thanh AAC tương thích ngay cả khi cần mã hóa lại video. Trên macOS, ứng dụng giải phóng bộ nhớ ảnh không còn dùng sớm hơn."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "linux-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-from-1.2.15-linux-x64.distdelta",
+              "from_version": "1.2.15",
+              "sha256": "f0f599de96f3f62c19848572d911ae14c9357dbb775396ba04c46e7f629a98d1",
+              "size": 6582677
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-linux-x64-setup",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-linux-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "",
+          "sha256": "ead6f82c10e1868fd8638f5570eec6fb842ec43d324f152081b9c62ed524885f",
+          "signature": "rdkn/vTU8tFH79jDPljFVyuiz+z284GkzhTPW+JDeOG0BEOH9VTRY8pwL3vH50E1ULvLVwd0Dy6DMepQSS5xAg==",
+          "size": 59829559
+        },
+        "macos-arm64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-from-1.2.15-macos-arm64.distdelta",
+              "from_version": "1.2.15",
+              "sha256": "4e2fddfafa80ca4d829a25f0b3f1ee2994fce59082c8e6afa799a6924b234aea",
+              "size": 7081900
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-macos-arm64.dmg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-macos-arm64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "13.3",
+          "sha256": "e3558a009589f35a079156f63ac0758b6a2cce26cc871103bd98b2fd053f4ed3",
+          "signature": "hn1/HeEGXsGFUiRor+bjkR1n9rl3iXocwwOcNWZc8DVgSH24pTRhxSxfNR0RWiHo+qgAgdEItZSZgEIgJ/yZAQ==",
+          "size": 51514698
+        },
+        "windows-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-from-1.2.15-windows-x64.distdelta",
+              "from_version": "1.2.15",
+              "sha256": "0fd65f90d3101bdf1c0826107aa06e220909d33efc959ebd717e6e03ff8f06ee",
+              "size": 6265936
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-windows-x64-setup.exe",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-windows-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "10.0.19041",
+          "sha256": "23646d7904be294880c4730887b35e2e3c54b509da89eedea5952c62024f499f",
+          "signature": "LOcQHLhfapXePwjUWui0fgkMzAw7d21nsRXSWGflmUnLGgvecKXZ+D9WqFM9LOoLZ8Su1OcqBcg89XBEK8HIBQ==",
+          "size": 56096553
+        }
+      },
+      "published_at": "2027-01-02T04:53:50+07:00",
+      "status": "active",
+      "update_mode": "optional",
+      "version": "1.2.16"
+    },
+    {
+      "build_number": 32,
+      "channel": "beta",
+      "download_page_url": "https://github.com/vantu03/minicut/releases/tag/v1.2.16",
+      "notes": {
+        "en": "**More undo history and smoother timeline navigation**\n\n- Undo up to 100 recent edits, including changes made through MCP.\n- Scroll more smoothly across desktop panels and the timeline. The playhead now stays at the exact end of a project when you scrub or play to the end.\n- Connect an MCP client from another device on a trusted local network. LAN access is off by default. HTTP sends the access token and project data without encryption.\n- MP4 exports can keep compatible AAC audio when video needs re-encoding. On macOS, MiniCut releases unused image memory more promptly.",
+        "vi": "**Hoàn tác tới 100 bước và cuộn timeline mượt hơn**\n\n- Hoàn tác tối đa 100 chỉnh sửa gần nhất, kể cả các thay đổi qua MCP.\n- Cuộn mượt hơn trong các bảng công cụ và trên timeline. Khi phát hoặc tua đến cuối dự án, con trỏ dừng đúng ở điểm cuối.\n- Kết nối MCP từ thiết bị khác trong mạng nội bộ tin cậy. Truy cập LAN mặc định tắt. HTTP truyền mã truy cập và dữ liệu dự án mà không mã hóa.\n- Khi xuất MP4, MiniCut có thể giữ nguyên âm thanh AAC tương thích ngay cả khi cần mã hóa lại video. Trên macOS, ứng dụng giải phóng bộ nhớ ảnh không còn dùng sớm hơn."
+      },
+      "notes_url": "https://github.com/vantu03/minicut/blob/main/CHANGELOG.md",
+      "platforms": {
+        "linux-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-from-1.2.15-linux-x64.distdelta",
+              "from_version": "1.2.15",
+              "sha256": "f0f599de96f3f62c19848572d911ae14c9357dbb775396ba04c46e7f629a98d1",
+              "size": 6582677
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-linux-x64-setup",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-linux-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "",
+          "sha256": "ead6f82c10e1868fd8638f5570eec6fb842ec43d324f152081b9c62ed524885f",
+          "signature": "rdkn/vTU8tFH79jDPljFVyuiz+z284GkzhTPW+JDeOG0BEOH9VTRY8pwL3vH50E1ULvLVwd0Dy6DMepQSS5xAg==",
+          "size": 59829559
+        },
+        "macos-arm64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-from-1.2.15-macos-arm64.distdelta",
+              "from_version": "1.2.15",
+              "sha256": "4e2fddfafa80ca4d829a25f0b3f1ee2994fce59082c8e6afa799a6924b234aea",
+              "size": 7081900
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-macos-arm64.dmg",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-macos-arm64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "13.3",
+          "sha256": "e3558a009589f35a079156f63ac0758b6a2cce26cc871103bd98b2fd053f4ed3",
+          "signature": "hn1/HeEGXsGFUiRor+bjkR1n9rl3iXocwwOcNWZc8DVgSH24pTRhxSxfNR0RWiHo+qgAgdEItZSZgEIgJ/yZAQ==",
+          "size": 51514698
+        },
+        "windows-x64": {
+          "deltas": [
+            {
+              "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-from-1.2.15-windows-x64.distdelta",
+              "from_version": "1.2.15",
+              "sha256": "0fd65f90d3101bdf1c0826107aa06e220909d33efc959ebd717e6e03ff8f06ee",
+              "size": 6265936
+            }
+          ],
+          "download_page_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-windows-x64-setup.exe",
+          "download_url": "https://github.com/vantu03/minicut/releases/download/v1.2.16/MiniCut-1.2.16-windows-x64-full.distpkg",
+          "format": "distpkg",
+          "in_app_install": true,
+          "key_id": "326b4444ef6cb2f41808ec2c3ba997d45497c4d0a4697aeadd815cf33a3d1d59",
+          "min_os_version": "10.0.19041",
+          "sha256": "23646d7904be294880c4730887b35e2e3c54b509da89eedea5952c62024f499f",
+          "signature": "LOcQHLhfapXePwjUWui0fgkMzAw7d21nsRXSWGflmUnLGgvecKXZ+D9WqFM9LOoLZ8Su1OcqBcg89XBEK8HIBQ==",
+          "size": 56096553
+        }
+      },
+      "published_at": "2027-01-02T04:53:50+07:00",
+      "status": "active",
+      "update_mode": "optional",
+      "version": "1.2.16"
+    },
     {
       "build_number": 31,
       "channel": "stable",

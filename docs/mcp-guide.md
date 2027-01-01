@@ -6,7 +6,7 @@ MiniCut Desktop includes a built-in **Model Context Protocol (MCP)** Streamable 
 
 ## 1. Enable & Connect
 
-The MCP server is **disabled by default** and listens strictly on your local machine (`127.0.0.1`).
+The MCP server is **disabled by default** and initially listens on your local machine (`127.0.0.1`).
 
 1. Open MiniCut and go to **Settings → MCP**.
 2. Toggle **Enable MCP server** on (MiniCut remembers your preference across restarts).
@@ -31,7 +31,7 @@ The MCP server is **disabled by default** and listens strictly on your local mac
 ## 2. Security & Privacy
 
 - **Opt-in only:** Disabled until you explicitly turn it on in **Settings → MCP**.
-- **Localhost only (`127.0.0.1`):** Never exposed to your local network or the internet.
+- To connect from another device, enable LAN access in **Settings → MCP** and copy the LAN configuration. Use a trusted network. HTTP sends your token and project data without encryption. Turn off LAN access to return to local connections only.
 - **Token-protected:** Every request requires your `Authorization: Bearer <token>` header, which you can rotate at any time with one click.
 - **Strict origin validation:** Rejects unauthorized cross-origin browser requests.
 

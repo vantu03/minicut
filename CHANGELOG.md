@@ -2,6 +2,15 @@
 
 All notable user-facing updates to official **MiniCut** releases are documented in this file.
 
+## [1.2.16] - 2027-01-02
+
+**More undo history and smoother timeline navigation**
+
+- Undo up to 100 recent edits, including changes made through MCP.
+- Scroll more smoothly across desktop panels and the timeline. The playhead now stays at the exact end of a project when you scrub or play to the end.
+- Connect an MCP client from another device on a trusted local network. LAN access is off by default. HTTP sends the access token and project data without encryption.
+- MP4 exports can keep compatible AAC audio when video needs re-encoding. On macOS, MiniCut releases unused image memory more promptly.
+
 ## [1.2.15] - 2026-12-31
 
 **Smoother reverse scrubbing and safer project saves**

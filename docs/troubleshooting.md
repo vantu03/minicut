@@ -20,9 +20,9 @@ macOS Gatekeeper flags apps that are not signed with a paid Apple Developer ID c
 ### Double-clicking `.deb` on Ubuntu 24.04+ opens Archive Manager
 On Ubuntu 24.04+, GNOME Files opens local `.deb` files in Archive Manager by default. Install cleanly from Terminal:
 ```sh
-sudo apt install ./MiniCut-1.2.15-linux-x64.deb
+sudo apt install ./MiniCut-1.2.16-linux-x64.deb
 ```
-Or use the universal per-user `MiniCut-1.2.15-linux-x64-setup` installer (no `sudo` required).
+Or use the universal per-user `MiniCut-1.2.16-linux-x64-setup` installer (no `sudo` required).
 
 ---
 
@@ -57,7 +57,7 @@ If you run a portable copy from a read-only folder or cannot apply an update in-
 1. Verify **Settings → MCP** is turned **ON** (it is disabled by default) and MiniCut Desktop is currently running.
 2. Confirm the port in your AI client config matches the port shown in **Settings → MCP**.
 3. If you clicked **Rotate token**, click **Copy MCP config** again and update the `Authorization: Bearer ...` header in your client config.
-4. Make sure your client connects to `http://127.0.0.1:<port>/mcp` (loopback only).
+4. On the same computer, connect to `http://127.0.0.1:<port>/mcp`. For another device on a trusted local network, enable LAN access and copy the LAN configuration from **Settings → MCP**.
 
 ---
 
